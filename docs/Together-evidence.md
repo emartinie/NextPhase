@@ -58,3 +58,21 @@ Group and household checks used the repository test rules with the local Firesto
 - app.js lines 1094–1120 support sharing a link. No evidence here of streaming pixels. The older HGBibleApp js/fellowship-shared-reader.js opens a local reader.
 - Prior evidence is in FELLOWSHIP-PILOT.md lines 68–70 and 96, COMMUNICATOR-PRESENTATION.md lines 5–12 and docs/group-invitations.md lines 43–59.
 - Still unverified across two physical devices: live enrollment, opt-in continuous following, independent detour and return to the latest shared position, presenter handoff, voice, video and desktop-to-phone screen sharing while navigating. Check local or unpublished Together experiments before labeling any of those as unbuilt.
+
+## Host-controlled presentation history
+
+The January work establishes local presentation controls. The older sources and later NextPhase game flow share a design goal. Direct code inheritance and a remote presenter session remain unconfirmed.
+
+| Evidence | Verified behavior and limits |
+| --- | --- |
+| [January 6 Bingo change](https://github.com/emartinie/MainStage/commit/bb01ee2d04ef8f985eb3dae78efe0767679e181d) and [call event](https://github.com/emartinie/MainStage/blob/5766768580e6252f81a49df18f1218d94a645052/js/bibleBingo.js#L81-L88) | An isolated Chromium check observed the letter, number and call history on the current window. No remote delivery was demonstrated. |
+| [January 8 hostCard](https://github.com/emartinie/MainStage/blob/abfe414c4c273454419b1c92312c6e600fc7e227/index.html#L1943-L2091) | Bingo and Trivia occupy a common container. This establishes a reusable layout idea. |
+| [HostMode](https://github.com/emartinie/MainStage/blob/5766768580e6252f81a49df18f1218d94a645052/js/hostMode.js) and [presentation screen](https://github.com/emartinie/MainStage/blob/5766768580e6252f81a49df18f1218d94a645052/index.dev.html#L3474-L3506) | Start and stop change local visibility. In an isolated Chromium check duplicate overlay IDs caused Start to show only Exit. Calling Bingo left the separate presentation screen hidden. |
+| [Trivia Arena](https://github.com/emartinie/HGBibleApp/blob/98e9b8c239c8aceab985b40f9d6a7fa7b7c2d6a2/index.html#L1552) and [Echad Standard](https://github.com/emartinie/HGBibleApp/blob/98e9b8c239c8aceab985b40f9d6a7fa7b7c2d6a2/cards/biblebingo.html#L4) | Navigation and shared visual conventions survive. No distinct Echad Card Shell controller or HostSession implementation was located under those names. |
+| [NextPhase game flow](../games.js) and [rules](../game-rules.js) | Local invitations and turns use a simulated opponent. The existing game check passed rules and phone-sized Trivia and Bingo completion, then stopped when the floating player intercepted the archive click. The full suite remains unverified. |
+
+## Open recovery work
+
+Check the original development workspace when available for HostSession, Echad Card Shell, presentation listeners, Jitsi, JaaS, WebRTC and screen capture. Preserve unpushed files and record the revision and actual behavior before proposing replacements. No local Windows development drive was mounted in the review environment.
+
+Keep NextPhase Fellowship and the corpus as the baseline. During the two-device check, have one participant explore independently while the other keeps presenting. Verify that they can return to the current view and continue talking after screen sharing stops. Record voice, screen visibility, independent exploration and synchronized following separately.
