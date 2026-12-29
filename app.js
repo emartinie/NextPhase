@@ -36,7 +36,7 @@ if (studyInvite) history.replaceState(history.state, '', location.pathname + loc
 let togetherPanel;
 async function showTogether() {
   try {
-    const { mountTogether } = await import('./together.js?v=words13a');
+    const { mountTogether } = await import('./together.js?v=reader13b');
     togetherPanel ??= mountTogether({
       invitation: studyInvite,
       current: () => currentShareContext()?.ref,
