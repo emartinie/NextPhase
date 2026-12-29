@@ -1,3 +1,4 @@
+import { portions, original, transliterate } from './together-languages.js';
 import * as model from './together-model.js';
 export function together(render,notify){
  const random=()=>crypto.randomUUID().replaceAll('-','');
@@ -80,6 +81,17 @@ export function mountTogether({invitation,current,read,validate}) {
       <div><input id="room-ref" required maxlength="60" placeholder="John 3:16" autocomplete="off">
       <button type="submit" id="room-read" class="quiet">Read</button></div>
     </form>
+    <div id="room-week">
+      <label for="room-reading">Week 13 · Shemot</label>
+      <select id="room-reading" aria-label="Read privately from Week 13">
+        <option value="">Choose a reading…</option>
+      </select>
+      <div id="room-options" hidden>
+        <label><input type="checkbox" id="room-original" checked> <span id="room-language">Original</span></label>
+        <label><input type="checkbox" id="room-latin" checked> Transliteration</label>
+      </div>
+      <small id="room-source"></small>
+    </div>
     <article aria-labelledby="room-title">
       <h3 id="room-title"></h3>
       <div id="room-verses"></div>
@@ -89,7 +101,30 @@ export function mountTogether({invitation,current,read,validate}) {
   const el = id => panel.querySelector('#room-' + id);
   const say = message => { el('status').textContent = message; };
   let state = {}, paused = false, busy = false, selected, displayed;
+  const picker = el('reading');
+  for (const [label, ref] of portions) {
+    const option = document.createElement('option');
+    option.value = ref;
+    option.textContent = label + ' · ' + ref;
+    picker.append(option);
+  }
+  picker.onchange = () => {
+    if (!picker.value || busy) return;
+    el('ref').value = picker.value;
+    picker.value = '';
+    el('form').requestSubmit();
+  };
+  function preferences() {
+    el('verses').className = (el('original').checked ? '' : 'hide-source ') +
+      (el('latin').checked ? '' : 'hide-latin');
+  }
+  el('original').onchange = el('latin').onchange = preferences;
+  let generation = 0;
   function display(ref, groups) {
+    const version = ++generation;
+    const rows = [];
+    el('options').hidden = true;
+    el('source').textContent = '';
     const verses = document.createDocumentFragment();
     for (const group of groups) for (const chapter of group.chapters) {
       for (const verse of chapter.verses) {
@@ -98,16 +133,47 @@ export function mountTogether({invitation,current,read,validate}) {
         number.textContent = chapter.chapter + ':' + verse.verse;
         line.append(number, verse.text);
         verses.append(line);
+        rows.push({line, book:group.book, key:group.book+' '+chapter.chapter+':'+verse.verse});
       }
     }
     el('verses').replaceChildren(verses);
+    preferences();
+    Promise.all([...new Set(rows.map(row=>row.book))].map(original)).then(maps=>{
+      if(version!==generation)return;
+      const languages = new Set();
+      let count = 0;
+      for(const {line,book,key} of rows){
+        const source = maps.find(map=>map.has(key))?.get(key);
+        if(!source)continue;
+        const greek = book==='I Peter';
+        languages.add(greek?'Greek':'Hebrew');
+        const script = document.createElement('span');
+        script.className = 'original-text';
+        script.dir = greek?'ltr':'rtl';
+        script.lang = greek?'grc':'he';
+        script.textContent = source;
+        const latin = document.createElement('span');
+        latin.className = 'latin-text';
+        latin.dir = 'ltr';
+        latin.textContent = transliterate(source);
+        line.append(script,latin);
+        count++;
+      }
+      el('options').hidden = !count;
+      el('language').textContent = [...languages].join(' / ');
+      el('source').textContent = count ?
+        (count<rows.length?'Only Week 13 verses include original text. ':'') +
+        (languages.has('Hebrew')?'WLC Hebrew. ':'') + (languages.has('Greek')?'SBL Greek New Testament. ':'') +
+        'Transliteration is a generated reading aid.' :
+        'English only here. Choose a Week 13 reading for Hebrew or Greek.';
+    }).catch(()=>{ if(version===generation) el('source').textContent='Original text could not load. English remains available.'; });
     el('title').textContent = ref + ' · KJV';
     el('ref').value = ref;
     displayed = selected = ref;
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=8d995c2e#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=shemot13a#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     el('start').hidden = !!room;
@@ -125,7 +191,7 @@ export function mountTogether({invitation,current,read,validate}) {
     el('follow').hidden = !room || !latest.reference || latest.mine;
     el('follow').textContent = study?.following ? 'Explore' : paused ? 'Rejoin' : 'Follow';
     el('share').hidden = !room || !selected;
-    el('read').disabled = busy;
+    el('read').disabled = picker.disabled = busy;
     el('share').textContent = selected ? 'Share ' + selected : '';
     for (const b of panel.querySelectorAll('section button')) b.disabled = busy;
     for (const b of document.querySelectorAll('#together-home,.together-reader'))
