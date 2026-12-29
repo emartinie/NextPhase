@@ -1,0 +1,13 @@
+Week 13 — private word study
+
+Definitions, headwords, transliterations and derivations are excerpts from James Strong's Hebrew and Greek dictionaries, via Open Scriptures. JSON copyright 2010 and 2009 Open Scriptures, CC BY-SA. Hebrew editing by David Troidl from David Instone-Brewer's data. Greek XML by Ulrik Petersen. Dictionary excerpts retain the original CC BY-SA terms.
+https://github.com/openscriptures/strongs/tree/0acd2f251c2d35ff8db2dece4e0593979d3ac223
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Hebrew tags and references adapted from the Open Scriptures Hebrew Bible Project (CC BY 4.0), WLC text public domain.
+https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901
+Greek tags and references adapted from the Translators Amalgamated Greek New Testament (TAGNT), STEPBible.org, Tyndale House, Cambridge, CC BY 4.0.
+https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c
+https://creativecommons.org/licenses/by/4.0/
+
+HomeGroups adaptations: align source words with Week 13 text, reduce augmented numbers to Strong's entries, retain Hebrew written and read variants at Exodus 4:2 and Judges 4:11, group references by entry and verse. Hebrew uses OSHB VerseMap to match KJV numbering where available. Greek uses SBL-tagged rows. References are indexed by original word, not English spelling. Edition differences and homonyms can affect results. Root or origin reports Strong’s historical analysis, including uncertainties. No lookup is sent to a study partner.
