@@ -48,6 +48,13 @@ export function together(render,notify){
 }
 
 
+// Weekly readings may repeat the chapter at the end of a same-chapter range.
+export function sharedReference(value) {
+  return value?.trim().replace(/\s+/g, ' ')
+    .replace(/ (\d+):(\d+)\s*[-–—]\s*(\d+):(\d+)$/, (all, start, verse, end, last) =>
+      start === end ? ' ' + start + ':' + verse + '–' + last : all);
+}
+
 export function mountTogether({invitation,current,read,validate}) {
   const panel = document.createElement('dialog');
   panel.id = 'study-room';
@@ -129,6 +136,10 @@ export function mountTogether({invitation,current,read,validate}) {
   action('send', () => navigator.share({title:'HomeGroups Together',url:link()}));
   action('share', async () => {
     const ref = selected;
+    if (!ref || ref.length > 60 || !/^([1-3] |I{1,3} )?[a-zA-Z ]{2,30} [0-9]{1,3}(:[0-9]{1,3}([–-][0-9]{1,3})?)?$/.test(ref)) {
+      say('Open one chapter or select verses from a single chapter to share.');
+      return;
+    }
     await validate(ref);
     await session.share(ref);
     paused = false;
@@ -147,7 +158,7 @@ export function mountTogether({invitation,current,read,validate}) {
     await session.end(); paused = false; say('Study ended.');
   });
   return { explore, open() {
-    selected = current(); draw();
+    selected = sharedReference(current()); draw();
     if (!panel.open) panel.showModal();
   }};
 }
