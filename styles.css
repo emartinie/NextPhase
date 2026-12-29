@@ -446,3 +446,15 @@ dialog[data-workspace=true] .panel{height:100%;max-height:100%}
 #room-verses sup{font:600 .85rem system-ui;margin-right:10px}
 #study-room small{font-size:14px}
 @media(max-width:480px){#study-room{padding:14px}#study-room section button{font-size:15px;padding:8px 10px}}
+
+#room-week{margin:16px 0 8px;font-size:15px}
+#room-week select{box-sizing:border-box;width:100%;min-height:44px;padding:8px;border-radius:10px;color:inherit;background:var(--dialog-surface,#1b261d);border:1px solid #8293a7;font:inherit;font-size:16px;margin-top:5px}
+#room-options{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px}
+#room-options label{display:flex;min-height:44px;align-items:center;gap:7px}
+#room-options input{width:19px;height:19px;min-height:0;margin:0;appearance:auto}
+#room-verses .original-text,#room-verses .latin-text{display:block;margin-top:8px;overflow-wrap:anywhere}
+#room-verses .original-text{font:1.28rem/1.65 Georgia,serif}
+#room-verses [lang="he"]{font:1.55rem/1.75 "Times New Roman",serif;text-align:right}
+#room-verses .latin-text{font:italic 1.08rem/1.55 Georgia,serif}
+#room-verses.hide-source .original-text,#room-verses.hide-latin .latin-text{display:none}
+#room-verses p:has(.original-text){border-bottom:1px solid #8293a755;padding-bottom:16px}
