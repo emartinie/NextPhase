@@ -1,11 +1,20 @@
-import { wordStudy } from './together-word-study.js?v=bible66a';
+import { getAncientText } from './corpus.js';
+const pilot = 'Didache 1';
+import { wordStudy } from './together-word-study.js?v=study29';
 import { portions, transliterate } from './together-languages.js';
 import { bookText } from './together-library.js';
 import * as model from './together-model.js';
 export function together(render,notify){
  const random=()=>crypto.randomUUID().replaceAll('-','');
  let room='',user='',latest=null,study=model.initialStudy(null),timer,epoch=0,serial=0;
- const push=()=>notify({room,latest,study});
+ const push=()=>{
+   try {
+     const key='nextphase.together.v1';
+     if (room && latest) sessionStorage.setItem(key,JSON.stringify({room,reference:study.reference,following:study.following}));
+     else if (!room) sessionStorage.removeItem(key);
+   } catch { /* Recovery is optional when storage is unavailable. */ }
+   notify({room,latest,study});
+ };
  async function api(op,ref){
  const res=await fetch('https://homegroups-together-study.coralcornbread3.chatgpt.site/study',{credentials:'omit',referrerPolicy:'no-referrer',method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify({op,ref,user,room}),signal:AbortSignal.timeout(12000)});
  if(!res.ok)throw Error('Connection interrupted. Try again.');
@@ -32,14 +41,29 @@ export function together(render,notify){
  push();
  }
  return {
- async start(invite){
+ async start(invite,saved){
+ if(saved){
+   room=saved.room;
+   user=localStorage.getItem('hg-'+room);
+   if(!user){stop();throw Error('Reopen your invitation in the original browser.');}
+   study=model.initialStudy(saved.reference);
+ }else{
  user=random();
  if(!invite){invite=(await api('start')).room;localStorage.setItem('hg-'+invite,user)}
  room=invite;user=localStorage.getItem('hg-'+room)||user;
  localStorage.setItem('hg-'+room,user);
- try{await refresh('join')}catch(e){stop();throw e}
+ }
+ try{await refresh(saved?'poll':'join')}catch(e){
+   if(room && saved){ room=''; latest=null; throw Error('Could not reconnect. Reload to retry.'); }
+   stop();throw e
+ }
  
  clearInterval(timer);timer=setInterval(()=>{if(!document.hidden)refresh().catch(e=>notify({error:e.message}))},4000);
+ if(saved){
+   if(saved.following && latest.reference && !latest.mine)study=model.follow(study,latest);
+   push();
+   await show(study.reference || latest.reference || 'James 1:19');
+ }
  },
  async read(ref){study=model.explore(study,ref);push();await show(ref)},
  async share(ref){serial++;study=model.independent(study);await refresh('share',ref)},
@@ -58,7 +82,7 @@ export function sharedReference(value) {
       start === end ? ' ' + start + ':' + verse + '–' + last : all);
 }
 
-export function mountTogether({invitation,current,read,validate}) {
+export function mountTogether({invitation,resume,current,read,validate}) {
   const panel = document.createElement('dialog');
   panel.id = 'study-room';
   panel.setAttribute('aria-labelledby','room-heading');
@@ -83,6 +107,7 @@ export function mountTogether({invitation,current,read,validate}) {
       <div><input id="room-ref" required maxlength="60" placeholder="John 3:16" autocomplete="off">
       <button type="submit" id="room-read" class="quiet">Read</button></div>
     </form>
+    <button type="button" class="quiet" id="room-didache">Read Didache 1 · Extra-biblical</button>
     <div id="room-week">
       <label for="room-reading">Week 13 shortcuts · Shemot</label>
       <select id="room-reading" aria-label="Read privately from Week 13">
@@ -117,6 +142,21 @@ export function mountTogether({invitation,current,read,validate}) {
     picker.value = '';
     el('form').requestSubmit();
   };
+  el('didache').onclick = () => {
+    if (busy) return;
+    el('ref').value = pilot;
+    el('form').requestSubmit();
+  };
+  async function resource(ref) {
+    if (ref !== pilot) return validate(ref);
+    const book = await getAncientText('didache');
+    const first = book.chapters.find(chapter => chapter.number === 1);
+    if (!first?.verses.length) throw Error('Didache 1 unavailable. Please retry.');
+    return [{
+      book: 'Didache', attribution: [book.author,book.originalPublication].join(', ') + '. ' + book.authorityNotice,
+      chapters: [{chapter:1, verses:first.verses.map(line=>({verse:line.number,text:line.text}))}]
+    }];
+  }
   let hasOriginal = false;
   let leading = !invitation;
   function preferences() {
@@ -150,7 +190,9 @@ export function mountTogether({invitation,current,read,validate}) {
     }
     el('verses').replaceChildren(verses);
     preferences();
-    Promise.all([...new Set(rows.map(row=>row.book))].map(bookText)).then(maps=>{
+    if (ref === pilot) {
+      el('source').textContent = groups[0].attribution;
+    } else Promise.all([...new Set(rows.map(row=>row.book))].map(bookText)).then(maps=>{
       if(version!==generation)return;
       const languages = new Set();
       let count = 0;
@@ -183,13 +225,13 @@ export function mountTogether({invitation,current,read,validate}) {
         languages.has('Greek') ? 'STEPBible TAGNT · TR readings' : ''
       ].filter(Boolean).join(' ');
     }).catch(()=>{ if(version===generation) el('source').textContent='Original text could not load. English remains available.'; });
-    el('title').textContent = ref + ' · KJV';
+    el('title').textContent = ref === pilot ? 'Didache 1 · Extra-biblical literature' : ref + ' · KJV Scripture';
     el('ref').value = ref;
     displayed = selected = ref;
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=bible66a#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=study29#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     // The host leads until the first share. After that, the latest sender leads.
@@ -207,22 +249,25 @@ export function mountTogether({invitation,current,read,validate}) {
     if (el('copy').hidden) el('link').hidden = true;
     el('end').hidden = !room;
     el('shared').textContent = !room ? '' : !latest.reference ? 'No passage shared yet.' :
-      (latest.mine ? 'You shared ' : study.following ? 'Following ' : 'Shared passage · ') + latest.reference;
+      (latest.mine ? 'You shared ' : study.following ? 'Following ' : 'Shared passage · ') + latest.reference + (latest.reference === pilot ? ' · Extra-biblical' : '');
     el('follow').hidden = !room || !latest.reference || latest.mine;
     el('follow').textContent = study?.following ? 'Explore' : paused ? 'Rejoin' : 'Follow';
     el('share').hidden = !room || !selected;
-    el('read').disabled = picker.disabled = busy;
+    el('didache').disabled = el('read').disabled = picker.disabled = busy;
     el('share').textContent = selected ? 'Share ' + selected : '';
     for (const b of panel.querySelectorAll('section button')) b.disabled = busy;
     for (const b of document.querySelectorAll('#together-home,.together-reader'))
       b.textContent = study?.following ? 'Following' : 'Together';
   }
   const session = together(async (ref,valid) => {
-    const groups = await validate(ref);
+    const groups = await resource(ref);
     if (!valid()) return;
     display(ref, groups);
     say(state.study?.following ? 'Following shared passages.' : 'Reading privately.');
-    if (!panel.open && state.study?.following) read(ref);
+    if (!panel.open && state.study?.following) {
+      if (ref === pilot) panel.showModal();
+      else read(ref);
+    }
   }, s => {
     if (s.error) { say(s.error); return; }
     state = s;
@@ -244,7 +289,7 @@ export function mountTogether({invitation,current,read,validate}) {
     const ref = sharedReference(el('ref').value);
     busy = true; draw();
     try {
-      await validate(ref);
+      await resource(ref);
       paused = !!state.latest?.reference;
       await session.read(ref);
       el('ref').blur();
@@ -268,7 +313,7 @@ export function mountTogether({invitation,current,read,validate}) {
       say('Open one chapter or select verses from a single chapter to share.');
       return;
     }
-    const groups = await validate(ref);
+    const groups = await resource(ref);
     await session.share(ref);
     display(ref, groups);
     paused = false;
@@ -290,6 +335,16 @@ export function mountTogether({invitation,current,read,validate}) {
     const ref = sharedReference(current());
     if (!panel.open) panel.showModal();
     draw();
+    if (resume) {
+      const saved=resume;
+      resume=null;
+      busy=true; draw(); say('Reconnecting…');
+      session.start(saved.room,saved).then(()=>{
+        paused=!!state.latest?.reference && !state.study.following && !state.latest.mine;
+        say(state.study.following?'Reconnected and following.':'Reconnected. Reading privately.');
+      }).catch(e=>say(e.message)).finally(()=>{busy=false;draw();});
+      return;
+    }
     if (!displayed || (ref && !state.study?.following && document.querySelector('#dialog[open] .verse') && ref !== displayed)) {
       const initial = ref || 'James 1:19';
       session.read(initial).catch(error => say(error.message));

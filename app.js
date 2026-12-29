@@ -32,13 +32,24 @@ const study = $('study');
 const fellowship = $('fellowship');
 // Remove the invitation before routing, sharing links or saving navigation history.
 const studyInvite = /^#together=([a-f0-9]{32})$/.exec(location.hash)?.[1];
+const resumeStudy = (() => {
+  try {
+    const key = 'nextphase.together.v1';
+    if (studyInvite || performance.getEntriesByType('navigation')[0]?.type !== 'reload') {
+      sessionStorage.removeItem(key);
+      return null;
+    }
+    const saved = JSON.parse(sessionStorage.getItem(key));
+    if (saved && /^[a-f0-9]{32}$/.test(saved.room) && localStorage.getItem('hg-'+saved.room)) return saved;
+  } catch { /* Storage may be disabled. */ }
+})();
 if (studyInvite) history.replaceState(history.state, '', location.pathname + location.search);
 let togetherPanel;
 async function showTogether() {
   try {
-    const { mountTogether } = await import('./together.js?v=bible66a');
+    const { mountTogether } = await import('./together.js?v=study29');
     togetherPanel ??= mountTogether({
-      invitation: studyInvite,
+      invitation: studyInvite, resume: resumeStudy,
       current: () => currentShareContext()?.ref,
       read: passage, validate: readPassage
     });
@@ -1905,4 +1916,4 @@ bindThemeDiagnostic(() => {
   else open('themeManager', { diagnostic: true });
 });
 $('together-home')?.addEventListener('click', showTogether);
-boot().then(() => { if (studyInvite) showTogether(); });
+boot().then(() => { if (studyInvite || resumeStudy) showTogether(); });
