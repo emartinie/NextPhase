@@ -1,6 +1,6 @@
 import { getAncientText } from './corpus.js';
 const pilot = 'Didache 1';
-import { wordStudy } from './together-word-study.js?v=study29';
+import { wordStudy } from './together-word-study.js?v=invite29';
 import { portions, transliterate } from './together-languages.js';
 import { bookText } from './together-library.js';
 import * as model from './together-model.js';
@@ -15,11 +15,12 @@ export function together(render,notify){
    } catch { /* Recovery is optional when storage is unavailable. */ }
    notify({room,latest,study});
  };
- async function api(op,ref){
- const res=await fetch('https://homegroups-together-study.coralcornbread3.chatgpt.site/study',{credentials:'omit',referrerPolicy:'no-referrer',method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify({op,ref,user,room}),signal:AbortSignal.timeout(12000)});
+ async function api(op,ref,target=room,identity=user){
+ const requestEpoch=epoch;
+ const res=await fetch('https://homegroups-together-study.coralcornbread3.chatgpt.site/study',{credentials:'omit',referrerPolicy:'no-referrer',method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify({op,ref,user:identity,room:target}),signal:AbortSignal.timeout(12000)});
  if(!res.ok)throw Error('Connection interrupted. Try again.');
  const result=await res.json();
- if(result.error){if(result.error.startsWith('Room full'))stop();throw Error(result.error);}
+ if(result.error){if(requestEpoch===epoch && target===room && result.error.startsWith('Room full'))stop();throw Error(result.error);}
  return result;
  }
  async function show(ref){
@@ -41,6 +42,16 @@ export function together(render,notify){
  push();
  }
  return {
+ // Keep polling the original room until the new seat is confirmed.
+ async switchRoom(target){
+   const identity=localStorage.getItem('hg-'+target)||random();
+   localStorage.setItem('hg-'+target,identity);
+   const next=await api('join',undefined,target,identity);
+   epoch++;serial++;
+   room=target;user=identity;latest=next;
+   study=model.initialStudy(study.reference);
+   push();
+ },
  async start(invite,saved){
  if(saved){
    room=saved.room;
@@ -88,13 +99,22 @@ export function mountTogether({invitation,resume,current,read,validate}) {
   panel.setAttribute('aria-labelledby','room-heading');
   panel.innerHTML = `
     <header><h2 id="room-heading">Together</h2><button class="quiet" id="room-close">Close</button></header>
+    <div id="room-offer" hidden>
+      <p role="alert">Another study invitation arrived. Switching leaves this study open for your partner. Keep the original link to return.</p>
+      <section>
+        <button type="button" id="room-stay">Stay here</button>
+        <button type="button" id="room-switch" class="quiet">Switch study</button>
+      </section>
+    </div>
     <p id="room-info"></p>
     <section>
       <button id="room-start"></button>
       <button id="room-copy" class="quiet">Copy invitation</button>
       <button id="room-send" class="quiet">Send link</button>
     </section>
-    <input id="room-link" aria-label="Invitation link" readonly hidden>
+    <label id="room-link-label" hidden>Private invitation link
+      <input id="room-link" type="text" readonly autocomplete="off" spellcheck="false">
+    </label>
     <p id="room-shared"></p>
     <section>
       <button id="room-follow"></button>
@@ -158,6 +178,8 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     }];
   }
   let hasOriginal = false;
+  let pending = resume && invitation !== resume.room ? invitation : null;
+  if (resume) invitation = null;
   let leading = !invitation;
   function preferences() {
     el('options').hidden = !leading || !hasOriginal;
@@ -231,7 +253,7 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=study29#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=invite29#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     // The host leads until the first share. After that, the latest sender leads.
@@ -246,12 +268,15 @@ export function mountTogether({invitation,resume,current,read,validate}) {
       latest.online ? 'Both readers connected' : 'Your partner is away';
     el('copy').hidden = !room || latest.joined;
     el('send').hidden = el('copy').hidden || !navigator.share;
-    if (el('copy').hidden) el('link').hidden = true;
+    el('offer').hidden = !pending;
+    el('link-label').hidden = el('copy').hidden;
+    const url = el('copy').hidden ? '' : link();
+    if (el('link').value !== url) el('link').value = url;
     el('end').hidden = !room;
     el('shared').textContent = !room ? '' : !latest.reference ? 'No passage shared yet.' :
       (latest.mine ? 'You shared ' : study.following ? 'Following ' : 'Shared passage · ') + latest.reference + (latest.reference === pilot ? ' · Extra-biblical' : '');
     el('follow').hidden = !room || !latest.reference || latest.mine;
-    el('follow').textContent = study?.following ? 'Explore' : paused ? 'Rejoin' : 'Follow';
+    el('follow').textContent = study?.following ? 'Explore' : paused && latest?.reference ? 'Rejoin ' + latest.reference : 'Follow';
     el('share').hidden = !room || !selected;
     el('didache').disabled = el('read').disabled = picker.disabled = busy;
     el('share').textContent = selected ? 'Share ' + selected : '';
@@ -302,9 +327,21 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     invitation = null;
     say(key ? 'Joined. Choose Follow to open the shared passage.' : 'Study started. Copy the invitation for your partner.');
   });
+  el('link').onclick = () => el('link').select();
+  el('link').onfocus = () => el('link').select();
+  action('stay', async () => { pending=null; say('Invitation dismissed.'); });
+  action('switch', async () => {
+    const target=pending;
+    if (!target) return;
+    if (state.room) await session.switchRoom(target);
+    else await session.start(target);
+    if (pending===target) pending=null;
+    invitation=null; paused=false;
+    say('Joined. Choose Follow to open the shared reading.');
+  });
   action('copy', async () => {
     try { await navigator.clipboard.writeText(link()); say('Invitation copied.'); }
-    catch { el('link').value = link(); el('link').hidden = false; el('link').select(); say('Copy the selected link.'); }
+    catch { el('link').focus(); el('link').select(); say('Copy the selected link.'); }
   });
   action('send', () => navigator.share({title:'HomeGroups Together',url:link()}));
   action('share', async () => {
@@ -331,7 +368,18 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     if (!confirm('End this study for both readers?')) return;
     await session.end(); paused = false; say('Study ended.');
   });
-  return { explore, open() {
+  function offer(key) {
+    if (key === state.room) {
+      pending=null; say('You are already in this study.');
+    } else if (state.room || busy) {
+      pending=key;
+    } else {
+      pending=null; invitation=key; say('');
+    }
+    draw();
+    panel.scrollTop=0;
+  }
+  return { explore, offer, open() {
     const ref = sharedReference(current());
     if (!panel.open) panel.showModal();
     draw();
