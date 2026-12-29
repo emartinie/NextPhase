@@ -1,5 +1,6 @@
-import { wordStudy } from './together-word-study.js';
-import { portions, original, transliterate } from './together-languages.js';
+import { wordStudy } from './together-word-study.js?v=bible66a';
+import { portions, transliterate } from './together-languages.js';
+import { bookText } from './together-library.js';
 import * as model from './together-model.js';
 export function together(render,notify){
  const random=()=>crypto.randomUUID().replaceAll('-','');
@@ -78,12 +79,12 @@ export function mountTogether({invitation,current,read,validate}) {
     </section>
     <p role="status" id="room-status"></p>
     <form id="room-form">
-      <label for="room-ref">Find a passage</label>
+      <label for="room-ref">Find a passage · All 66 books</label>
       <div><input id="room-ref" required maxlength="60" placeholder="John 3:16" autocomplete="off">
       <button type="submit" id="room-read" class="quiet">Read</button></div>
     </form>
     <div id="room-week">
-      <label for="room-reading">Week 13 · Shemot</label>
+      <label for="room-reading">Week 13 shortcuts · Shemot</label>
       <select id="room-reading" aria-label="Read privately from Week 13">
         <option value="">Choose a reading…</option>
       </select>
@@ -149,20 +150,23 @@ export function mountTogether({invitation,current,read,validate}) {
     }
     el('verses').replaceChildren(verses);
     preferences();
-    Promise.all([...new Set(rows.map(row=>row.book))].map(original)).then(maps=>{
+    Promise.all([...new Set(rows.map(row=>row.book))].map(bookText)).then(maps=>{
       if(version!==generation)return;
       const languages = new Set();
       let count = 0;
       for(const {line,book,key} of rows){
-        const source = maps.find(map=>map.has(key))?.get(key);
-        if(!source)continue;
-        const greek = book==='I Peter';
-        languages.add(greek?'Greek':'Hebrew');
+        const entry = maps.find(map=>map.has(key))?.get(key);
+        if(!entry)continue;
+        const [source,codes,lang] = entry;
+        const greek = lang==='G';
+        if (greek) languages.add('Greek');
+        if (lang.includes('H')) languages.add('Hebrew');
+        if (lang.includes('A')) languages.add('Aramaic');
         const script = document.createElement('span');
         script.className = 'original-text';
         script.dir = greek?'ltr':'rtl';
-        script.lang = greek?'grc':'he';
-        words.add(script,source,key);
+        script.lang = greek?'grc':lang==='A'?'arc':'he';
+        words.add(script,source,key,codes);
         const latin = document.createElement('span');
         latin.className = 'latin-text';
         latin.dir = 'ltr';
@@ -173,10 +177,11 @@ export function mountTogether({invitation,current,read,validate}) {
       hasOriginal = count > 0;
       preferences();
       el('language').textContent = [...languages].join(' / ');
-      el('source').textContent = count ?
-        (count<rows.length?'Only Week 13 verses include original text. ':'') +
-        (languages.has('Hebrew')?'WLC Hebrew. ':'') + (languages.has('Greek')?'SBL Greek New Testament. ':'') :
-        'English only here. Choose a Week 13 reading for Hebrew or Greek.';
+      el('source').textContent = [
+        count < rows.length ? 'Nehemiah 7:68 has no corresponding verse in this Hebrew edition.' : '',
+        languages.has('Hebrew') || languages.has('Aramaic') ? 'WLC · Open Scriptures' : '',
+        languages.has('Greek') ? 'STEPBible TAGNT · TR readings' : ''
+      ].filter(Boolean).join(' ');
     }).catch(()=>{ if(version===generation) el('source').textContent='Original text could not load. English remains available.'; });
     el('title').textContent = ref + ' · KJV';
     el('ref').value = ref;
@@ -184,7 +189,7 @@ export function mountTogether({invitation,current,read,validate}) {
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=reader13b#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=bible66a#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     // The host leads until the first share. After that, the latest sender leads.

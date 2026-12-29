@@ -1,0 +1,15 @@
+Together · 66 books — private word study
+
+Definitions, headwords, transliterations and derivations are excerpts from James Strong's Hebrew and Greek dictionaries, via Open Scriptures. JSON copyright 2010 and 2009 Open Scriptures, CC BY-SA. Hebrew editing by David Troidl from David Instone-Brewer's data. Greek XML by Ulrik Petersen. Dictionary excerpts retain the original CC BY-SA terms.
+https://github.com/openscriptures/strongs/tree/0acd2f251c2d35ff8db2dece4e0593979d3ac223
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Hebrew tags and references adapted from the Open Scriptures Hebrew Bible Project (CC BY 4.0), WLC text public domain.
+https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901
+Greek tags and references adapted from the Translators Amalgamated Greek New Testament (TAGNT), STEPBible.org, Tyndale House, Cambridge, CC BY 4.0.
+https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c
+https://creativecommons.org/licenses/by/4.0/
+
+HomeGroups uses the WLC written text with vowel points, without cantillation, alternate readings or separately numbered Psalm titles. Hebrew and Aramaic follow OSHB VerseMap with local verse splits and joins for KJV numbering. Nehemiah 7:68 has no equivalent in this WLC source. Greek uses STEPBible TAGNT TR-tagged readings in source order with KJV verse overrides. This is a study aid. Textual variants, numbering, headings and word order may differ from the English. Transliterations are generated approximations.
+
+Numbered lexical tags are reduced to Strong's entries. Words without a matching dictionary number are plain text. References group verses by indexed entry, including inflections. Homonyms and source tagging affect results. Origins reflect Strong’s historical analysis. Word lookups are private to the reader.
