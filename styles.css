@@ -458,3 +458,24 @@ dialog[data-workspace=true] .panel{height:100%;max-height:100%}
 #room-verses .latin-text{font:italic 1.08rem/1.55 Georgia,serif}
 #room-verses.hide-source .original-text,#room-verses.hide-latin .latin-text{display:none}
 #room-verses p:has(.original-text){border-bottom:1px solid #8293a755;padding-bottom:16px}
+
+#study-room #room-word-hint{font-size:15px;font-weight:600}
+#study-room:has(#room-original:not(:checked)) #room-word-hint{display:none}
+#room-verses .original-text button.study-term{
+  display:inline;min-width:0;min-height:0;width:auto;padding:0 2px;margin:0;border:0;
+  color:inherit;background:transparent;font:inherit;letter-spacing:normal;
+  text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:5px;
+  cursor:pointer;white-space:nowrap;box-shadow:none
+}
+#room-verses .study-term:is(:focus-visible,:hover){outline:2px solid currentColor;border-radius:5px}
+#word-study{box-sizing:border-box;inset:0;margin:auto;width:min(530px,calc(100vw - 24px));padding:0 18px 18px;
+  max-height:88dvh;overscroll-behavior:contain;overflow:auto;line-height:1.55;overflow-wrap:anywhere}
+#word-study::backdrop{background:#030914bb}
+#word-study header{display:flex;position:sticky;top:0;padding:14px 0;align-items:center;justify-content:space-between;background:inherit;border-bottom:1px solid #8293a766}
+#word-study h2{font:2rem/1.5 Georgia,serif;margin:12px 0 0}
+#word-study h3{font-size:1rem;margin:20px 0 4px}
+#word-study p{font-size:1rem;margin:4px 0 10px}
+#word-study .word-lemma{font:1.4rem/1.6 Georgia,serif}
+#word-study summary{padding:11px 2px;cursor:pointer;border-top:1px solid #8293a744}
+#word-study small{display:block;margin-top:16px;font-size:14px}
+#word-study a{color:inherit;text-decoration:underline}

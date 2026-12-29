@@ -1,3 +1,4 @@
+import { wordStudy } from './together-word-study.js';
 import { portions, original, transliterate } from './together-languages.js';
 import * as model from './together-model.js';
 export function together(render,notify){
@@ -90,7 +91,7 @@ export function mountTogether({invitation,current,read,validate}) {
         <label><input type="checkbox" id="room-original" checked> <span id="room-language">Original</span></label>
         <label><input type="checkbox" id="room-latin" checked> Transliteration</label>
       </div>
-      <small id="room-source"></small>
+      <small id="room-source"></small><p id="room-word-hint" hidden></p>
     </div>
     <article aria-labelledby="room-title">
       <h3 id="room-title"></h3>
@@ -101,6 +102,7 @@ export function mountTogether({invitation,current,read,validate}) {
   const el = id => panel.querySelector('#room-' + id);
   const say = message => { el('status').textContent = message; };
   let state = {}, paused = false, busy = false, selected, displayed;
+  const words = wordStudy(panel,el('word-hint'),validate);
   const picker = el('reading');
   for (const [label, ref] of portions) {
     const option = document.createElement('option');
@@ -121,6 +123,7 @@ export function mountTogether({invitation,current,read,validate}) {
   el('original').onchange = el('latin').onchange = preferences;
   let generation = 0;
   function display(ref, groups) {
+    words.reset();
     const version = ++generation;
     const rows = [];
     el('options').hidden = true;
@@ -151,7 +154,7 @@ export function mountTogether({invitation,current,read,validate}) {
         script.className = 'original-text';
         script.dir = greek?'ltr':'rtl';
         script.lang = greek?'grc':'he';
-        script.textContent = source;
+        words.add(script,source,key);
         const latin = document.createElement('span');
         latin.className = 'latin-text';
         latin.dir = 'ltr';
@@ -173,9 +176,11 @@ export function mountTogether({invitation,current,read,validate}) {
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=shemot13a#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=words13a#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
+    // The host leads until the first share. After that, the latest sender leads.
+    words.leader(!room || !!(latest.reference ? latest.mine : latest.host));
     el('start').hidden = !!room;
     el('start').textContent = invitation ? 'Join study' : 'Start a study';
     el('info').textContent = !room ? (invitation ? 'Join this two-person study in this browser?' :
