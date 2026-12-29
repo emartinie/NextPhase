@@ -31,11 +31,16 @@ const $ = (id) => document.getElementById(id);
 const study = $('study');
 const fellowship = $('fellowship');
 // Remove the invitation before routing, sharing links or saving navigation history.
-const studyInvite = /^#together=([a-f0-9]{32})$/.exec(location.hash)?.[1];
+function takeInvitation() {
+  const key = /^#together=([a-f0-9]{32})$/.exec(location.hash)?.[1];
+  if (key) history.replaceState(history.state, '', location.pathname + location.search);
+  return key;
+}
+const studyInvite = takeInvitation();
 const resumeStudy = (() => {
   try {
     const key = 'nextphase.together.v1';
-    if (studyInvite || performance.getEntriesByType('navigation')[0]?.type !== 'reload') {
+    if (!studyInvite && performance.getEntriesByType('navigation')[0]?.type !== 'reload') {
       sessionStorage.removeItem(key);
       return null;
     }
@@ -43,11 +48,16 @@ const resumeStudy = (() => {
     if (saved && /^[a-f0-9]{32}$/.test(saved.room) && localStorage.getItem('hg-'+saved.room)) return saved;
   } catch { /* Storage may be disabled. */ }
 })();
-if (studyInvite) history.replaceState(history.state, '', location.pathname + location.search);
+window.addEventListener('hashchange', async () => {
+  const key = takeInvitation();
+  if (!key) return;
+  await showTogether();
+  togetherPanel?.offer(key);
+});
 let togetherPanel;
 async function showTogether() {
   try {
-    const { mountTogether } = await import('./together.js?v=study29');
+    const { mountTogether } = await import('./together.js?v=invite29');
     togetherPanel ??= mountTogether({
       invitation: studyInvite, resume: resumeStudy,
       current: () => currentShareContext()?.ref,
