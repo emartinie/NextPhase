@@ -429,3 +429,20 @@ dialog[data-workspace=true] .panel{height:100%;max-height:100%}
 #study-room input{width:100%;font-size:16px}
 #study-room [hidden]{display:none!important}
 .together-reader{margin-block:6px}
+
+/* Keep the Scripture and study actions in one scrollable reading surface. */
+#study-room{width:min(680px,calc(100vw - 24px));max-height:92dvh;overscroll-behavior:contain}
+#study-room section button{padding:9px 13px;border-radius:12px;background:#8cd5ff;color:#092033;border:1px solid transparent;font:inherit;font-weight:650;cursor:pointer}
+#study-room section .quiet{background:transparent;color:var(--ink);border-color:currentColor}
+#study-room section button:disabled{opacity:.65}
+#study-room p{margin:10px 0}
+#study-room :is(section,p):empty{display:none}
+#room-form{margin-top:16px;padding-top:12px;border-top:1px solid #8293a766}
+#room-form label{font-weight:600;font-size:15px}
+#room-form div{display:flex;gap:8px;margin-top:6px}
+#room-form input{min-width:0;flex:1;padding:10px;border:1px solid #8293a7;border-radius:10px;color:inherit;background:transparent}
+#room-title{font:600 1.65rem/1.25 Georgia,serif;margin:18px 0 10px}
+#room-verses p{font:1.3rem/1.65 Georgia,serif;margin:0 0 14px}
+#room-verses sup{font:600 .85rem system-ui;margin-right:10px}
+#study-room small{font-size:14px}
+@media(max-width:480px){#study-room{padding:14px}#study-room section button{font-size:15px;padding:8px 10px}}

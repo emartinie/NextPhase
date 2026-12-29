@@ -39,9 +39,9 @@ export function together(render,notify){
  clearInterval(timer);timer=setInterval(()=>{if(!document.hidden)refresh().catch(e=>notify({error:e.message}))},4000);
  },
  async read(ref){study=model.explore(study,ref);push();await show(ref)},
- async share(ref){study=model.independent(study);await refresh('share',ref)},
+ async share(ref){serial++;study=model.independent(study);await refresh('share',ref)},
  async follow(){await refresh();if(!latest?.reference)return;study=model.follow(study,latest);push();await show(study.reference)},
- explore(){study=model.independent(study);push()},
+ explore(){serial++;study=model.independent(study);push()},
  async end(){await api('end');localStorage.removeItem('hg-'+room);stop()},
  leave:stop
  };
@@ -75,11 +75,38 @@ export function mountTogether({invitation,current,read,validate}) {
       <button id="room-end" class="quiet">End study</button>
     </section>
     <p role="status" id="room-status"></p>
-    <p>Only passages you share move the shared position. Close this panel to keep reading. Use a separate call for voice.</p>`;
+    <form id="room-form">
+      <label for="room-ref">Find a passage</label>
+      <div><input id="room-ref" required maxlength="60" placeholder="John 3:16" autocomplete="off">
+      <button type="submit" id="room-read" class="quiet">Read</button></div>
+    </form>
+    <article aria-labelledby="room-title">
+      <h3 id="room-title"></h3>
+      <div id="room-verses"></div>
+    </article>
+    <small>Read privately, then share when ready. Use a separate call for voice.</small>`;
   document.body.append(panel);
   const el = id => panel.querySelector('#room-' + id);
   const say = message => { el('status').textContent = message; };
-  let state = {}, paused = false, busy = false, selected;
+  let state = {}, paused = false, busy = false, selected, displayed;
+  function display(ref, groups) {
+    const verses = document.createDocumentFragment();
+    for (const group of groups) for (const chapter of group.chapters) {
+      for (const verse of chapter.verses) {
+        const line = document.createElement('p');
+        const number = document.createElement('sup');
+        number.textContent = chapter.chapter + ':' + verse.verse;
+        line.append(number, verse.text);
+        verses.append(line);
+      }
+    }
+    el('verses').replaceChildren(verses);
+    el('title').textContent = ref + ' · KJV';
+    el('ref').value = ref;
+    displayed = selected = ref;
+    panel.scrollTop = 0;
+    draw();
+  }
   const link = () => new URL('./',location.href).href + '#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
@@ -98,16 +125,18 @@ export function mountTogether({invitation,current,read,validate}) {
     el('follow').hidden = !room || !latest.reference || latest.mine;
     el('follow').textContent = study?.following ? 'Explore' : paused ? 'Rejoin' : 'Follow';
     el('share').hidden = !room || !selected;
+    el('read').disabled = busy;
     el('share').textContent = selected ? 'Share ' + selected : '';
     for (const b of panel.querySelectorAll('section button')) b.disabled = busy;
     for (const b of document.querySelectorAll('#together-home,.together-reader'))
       b.textContent = study?.following ? 'Following' : 'Together';
   }
   const session = together(async (ref,valid) => {
-    await validate(ref);
+    const groups = await validate(ref);
     if (!valid()) return;
-    panel.close();
-    read(ref);
+    display(ref, groups);
+    say(state.study?.following ? 'Following shared passages.' : 'Reading privately.');
+    if (!panel.open && state.study?.following) read(ref);
   }, s => {
     if (s.error) { say(s.error); return; }
     state = s;
@@ -123,6 +152,19 @@ export function mountTogether({invitation,current,read,validate}) {
     };
   }
   el('close').onclick = () => panel.close();
+  el('form').onsubmit = async event => {
+    event.preventDefault();
+    if (busy) return;
+    const ref = sharedReference(el('ref').value);
+    busy = true; draw();
+    try {
+      await validate(ref);
+      paused = !!state.latest?.reference;
+      await session.read(ref);
+      el('ref').blur();
+    } catch (error) { say(error.message); }
+    finally { busy = false; draw(); }
+  };
   action('start', async () => {
     const key = invitation;
     invitation = null;
@@ -140,8 +182,9 @@ export function mountTogether({invitation,current,read,validate}) {
       say('Open one chapter or select verses from a single chapter to share.');
       return;
     }
-    await validate(ref);
+    const groups = await validate(ref);
     await session.share(ref);
+    display(ref, groups);
     paused = false;
     say('Shared ' + ref + '.');
   });
@@ -150,7 +193,7 @@ export function mountTogether({invitation,current,read,validate}) {
     paused = true; session.explore();
   }
   action('follow', async () => {
-    if (state.study.following) { explore(); panel.close(); }
+    if (state.study.following) { explore(); say('Read privately, then choose Rejoin to catch up.'); }
     else { await session.follow(); paused = false; }
   });
   action('end', async () => {
@@ -158,7 +201,12 @@ export function mountTogether({invitation,current,read,validate}) {
     await session.end(); paused = false; say('Study ended.');
   });
   return { explore, open() {
-    selected = sharedReference(current()); draw();
+    const ref = sharedReference(current());
     if (!panel.open) panel.showModal();
+    draw();
+    if (!displayed || (ref && !state.study?.following && document.querySelector('#dialog[open] .verse') && ref !== displayed)) {
+      const initial = ref || 'James 1:19';
+      session.read(initial).catch(error => say(error.message));
+    }
   }};
 }
