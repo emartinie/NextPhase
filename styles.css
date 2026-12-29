@@ -415,3 +415,17 @@ dialog[data-workspace=true]{top:var(--workspace-top,0px);left:var(--workspace-le
 dialog[data-workspace=true] .panel{height:100%;max-height:100%}
 .layout-check{position:fixed;z-index:30;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));max-width:220px;background:var(--card)}
 .layout-check-readout{position:fixed;z-index:30;inset:64px 8px max(8px,env(safe-area-inset-bottom));margin:0;padding:12px;overflow:auto;white-space:pre-wrap;background:var(--card);color:var(--ink);border:1px solid var(--edge);border-radius:12px;font:12px/1.4 monospace}
+
+#together-home{font-size:14px;padding-inline:10px}
+@media(max-width:520px){.top-inner .brand>span:last-child{display:none}.top-inner{gap:4px;padding-inline:8px}.top-actions{gap:4px}}
+@media(max-width:360px){.top-inner .brand{display:none}.top-actions{width:100%;justify-content:space-between}}
+#study-room{box-sizing:border-box;inset:0;margin:auto;width:min(440px,calc(100vw - 24px));max-height:88dvh;overflow:auto;padding:20px}
+#study-room::backdrop{background:#060d19aa}
+#study-room h2{margin:0;font-size:26px}
+#study-room header,#study-room section{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px}
+#study-room section{justify-content:flex-start}
+#study-room p{font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+#study-room button{min-height:44px;white-space:normal}
+#study-room input{width:100%;font-size:16px}
+#study-room [hidden]{display:none!important}
+.together-reader{margin-block:6px}

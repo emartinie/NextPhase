@@ -1,0 +1,164 @@
+import * as model from './together-model.js';
+export function together(render,notify){
+ const random=()=>crypto.randomUUID().replaceAll('-','');
+ let room='',user='',latest=null,study=model.initialStudy(null),timer,epoch=0,serial=0;
+ const push=()=>notify({room,latest,study});
+ async function api(op,ref){
+ const res=await fetch('https://homegroups-together-study.coralcornbread3.chatgpt.site/study',{credentials:'omit',referrerPolicy:'no-referrer',method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify({op,ref,user,room}),signal:AbortSignal.timeout(12000)});
+ if(!res.ok)throw Error('Connection interrupted. Try again.');
+ const result=await res.json();
+ if(result.error){if(result.error.startsWith('Room full'))stop();throw Error(result.error);}
+ return result;
+ }
+ async function show(ref){
+ const token=++serial;
+ await render(ref,()=>serial===token);
+ }
+ async function refresh(op='poll',ref){
+ const version=epoch;
+ const data=await api(op,ref);
+ if(version!==epoch||latest&&data.sequence<latest.sequence)return;
+ latest=data;
+ const before=study;
+ if(!data.mine && data.reference)study=model.receive(study,data);
+ push();
+ if(before!==study)await show(study.reference);
+ }
+ function stop(){
+ clearInterval(timer);epoch++;serial++;latest=null;room='';study=model.independent(study);
+ push();
+ }
+ return {
+ async start(invite){
+ user=random();
+ if(!invite){invite=(await api('start')).room;localStorage.setItem('hg-'+invite,user)}
+ room=invite;user=localStorage.getItem('hg-'+room)||user;
+ localStorage.setItem('hg-'+room,user);
+ try{await refresh('join')}catch(e){stop();throw e}
+ 
+ clearInterval(timer);timer=setInterval(()=>{if(!document.hidden)refresh().catch(e=>notify({error:e.message}))},4000);
+ },
+ async read(ref){study=model.explore(study,ref);push();await show(ref)},
+ async share(ref){study=model.independent(study);await refresh('share',ref)},
+ async follow(){await refresh();if(!latest?.reference)return;study=model.follow(study,latest);push();await show(study.reference)},
+ explore(){study=model.independent(study);push()},
+ async end(){await api('end');localStorage.removeItem('hg-'+room);stop()},
+ leave:stop
+ };
+}
+
+
+// Weekly readings may repeat the chapter at the end of a same-chapter range.
+export function sharedReference(value) {
+  return value?.trim().replace(/\s+/g, ' ')
+    .replace(/ (\d+):(\d+)\s*[-–—]\s*(\d+):(\d+)$/, (all, start, verse, end, last) =>
+      start === end ? ' ' + start + ':' + verse + '–' + last : all);
+}
+
+export function mountTogether({invitation,current,read,validate}) {
+  const panel = document.createElement('dialog');
+  panel.id = 'study-room';
+  panel.setAttribute('aria-labelledby','room-heading');
+  panel.innerHTML = `
+    <header><h2 id="room-heading">Together</h2><button class="quiet" id="room-close">Close</button></header>
+    <p id="room-info"></p>
+    <section>
+      <button id="room-start"></button>
+      <button id="room-copy" class="quiet">Copy invitation</button>
+      <button id="room-send" class="quiet">Send link</button>
+    </section>
+    <input id="room-link" aria-label="Invitation link" readonly hidden>
+    <p id="room-shared"></p>
+    <section>
+      <button id="room-follow"></button>
+      <button id="room-share"></button>
+      <button id="room-end" class="quiet">End study</button>
+    </section>
+    <p role="status" id="room-status"></p>
+    <p>Only passages you share move the shared position. Close this panel to keep reading. Use a separate call for voice.</p>`;
+  document.body.append(panel);
+  const el = id => panel.querySelector('#room-' + id);
+  const say = message => { el('status').textContent = message; };
+  let state = {}, paused = false, busy = false, selected;
+  const link = () => new URL('./',location.href).href + '#together=' + state.room;
+  function draw() {
+    const { room, latest, study } = state;
+    el('start').hidden = !!room;
+    el('start').textContent = invitation ? 'Join study' : 'Start a study';
+    el('info').textContent = !room ? (invitation ? 'Join this two-person study in this browser?' :
+      'Invite one reader for up to two hours. The first browser to join takes the second seat.') :
+      !latest.joined ? 'Waiting for your partner. Send the invitation privately.' :
+      latest.online ? 'Both readers connected' : 'Your partner is away';
+    el('copy').hidden = !room || latest.joined;
+    el('send').hidden = el('copy').hidden || !navigator.share;
+    if (el('copy').hidden) el('link').hidden = true;
+    el('end').hidden = !room;
+    el('shared').textContent = !room ? '' : !latest.reference ? 'No passage shared yet.' :
+      (latest.mine ? 'You shared ' : study.following ? 'Following ' : 'Shared passage · ') + latest.reference;
+    el('follow').hidden = !room || !latest.reference || latest.mine;
+    el('follow').textContent = study?.following ? 'Explore' : paused ? 'Rejoin' : 'Follow';
+    el('share').hidden = !room || !selected;
+    el('share').textContent = selected ? 'Share ' + selected : '';
+    for (const b of panel.querySelectorAll('section button')) b.disabled = busy;
+    for (const b of document.querySelectorAll('#together-home,.together-reader'))
+      b.textContent = study?.following ? 'Following' : 'Together';
+  }
+  const session = together(async (ref,valid) => {
+    await validate(ref);
+    if (!valid()) return;
+    panel.close();
+    read(ref);
+  }, s => {
+    if (s.error) { say(s.error); return; }
+    state = s;
+    draw();
+  });
+  function action(id, handler) {
+    el(id).onclick = async () => {
+      if (busy) return;
+      busy = true; say(''); draw();
+      try { await handler(); }
+      catch (e) { if (e.name !== 'AbortError') say(e.message || 'Please try again.'); }
+      finally { busy = false; draw(); }
+    };
+  }
+  el('close').onclick = () => panel.close();
+  action('start', async () => {
+    const key = invitation;
+    invitation = null;
+    await session.start(key);
+    say(key ? 'Joined. Choose Follow to open the shared passage.' : 'Study started. Copy the invitation for your partner.');
+  });
+  action('copy', async () => {
+    try { await navigator.clipboard.writeText(link()); say('Invitation copied.'); }
+    catch { el('link').value = link(); el('link').hidden = false; el('link').select(); say('Copy the selected link.'); }
+  });
+  action('send', () => navigator.share({title:'HomeGroups Together',url:link()}));
+  action('share', async () => {
+    const ref = selected;
+    if (!ref || ref.length > 60 || !/^([1-3] |I{1,3} )?[a-zA-Z ]{2,30} [0-9]{1,3}(:[0-9]{1,3}([–-][0-9]{1,3})?)?$/.test(ref)) {
+      say('Open one chapter or select verses from a single chapter to share.');
+      return;
+    }
+    await validate(ref);
+    await session.share(ref);
+    paused = false;
+    say('Shared ' + ref + '.');
+  });
+  function explore() {
+    if (!state.study?.following) return;
+    paused = true; session.explore();
+  }
+  action('follow', async () => {
+    if (state.study.following) { explore(); panel.close(); }
+    else { await session.follow(); paused = false; }
+  });
+  action('end', async () => {
+    if (!confirm('End this study for both readers?')) return;
+    await session.end(); paused = false; say('Study ended.');
+  });
+  return { explore, open() {
+    selected = sharedReference(current()); draw();
+    if (!panel.open) panel.showModal();
+  }};
+}

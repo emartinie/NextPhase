@@ -30,6 +30,23 @@ import { groupInviteToken } from './group-invitations.js';
 const $ = (id) => document.getElementById(id);
 const study = $('study');
 const fellowship = $('fellowship');
+// Remove the invitation before routing, sharing links or saving navigation history.
+const studyInvite = /^#together=([a-f0-9]{32})$/.exec(location.hash)?.[1];
+if (studyInvite) history.replaceState(history.state, '', location.pathname + location.search);
+let togetherPanel;
+async function showTogether() {
+  try {
+    const { mountTogether } = await import('./together.js');
+    togetherPanel ??= mountTogether({
+      invitation: studyInvite,
+      current: () => currentShareContext()?.ref,
+      read: passage, validate: readPassage
+    });
+    togetherPanel.open();
+  } catch {
+    alert('Together could not load. Check your connection and try again.');
+  }
+}
 const dialog = $('dialog');
 const panel = $('panel-body');
 const audio = $('audio');
@@ -1571,7 +1588,11 @@ const views = {
   },
   async reader(target, { data }) {
     const { ref, source } = data;
-    renderReferenceForm(target, ref, (value) => passage(value));
+    target.append(button('Together', showTogether, 'quiet together-reader'));
+    renderReferenceForm(target, ref, (value) => {
+      togetherPanel?.explore();
+      passage(value);
+    });
     target.append(cluster(button('Use this week’s reading', () => passage(defaultRef(), dayRow()?.sefaria_bilingual_link), 'quiet'),
       link('KJV source ↗', passageUrl(ref)), ...(source ? [link('Scheduled bilingual source ↗', source)] : [])));
     const place = node('div', '', 'reader-list');
@@ -1883,4 +1904,5 @@ bindThemeDiagnostic(() => {
   if (frames.at(-1)?.type === 'themeManager') backPanel();
   else open('themeManager', { diagnostic: true });
 });
-boot();
+$('together-home')?.addEventListener('click', showTogether);
+boot().then(() => { if (studyInvite) showTogether(); });
