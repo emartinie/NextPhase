@@ -107,7 +107,7 @@ export function mountTogether({invitation,current,read,validate}) {
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=8d995c2e#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     el('start').hidden = !!room;
