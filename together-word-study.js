@@ -1,7 +1,7 @@
 // Read-only word study. This module deliberately receives no room client or send callback.
 const files = new Map();
 async function data(name) {
-  if (!files.has(name)) files.set(name, fetch('./corpus/together-words/' + name + '.json')
+  if (!files.has(name)) files.set(name, fetch('./corpus/original66/' + name + '.json')
     .then(response => {
       if (!response.ok) throw Error('Word data unavailable');
       return response.json();
@@ -26,24 +26,24 @@ export function wordStudy(panel, hint, validate) {
   const sheet = document.createElement('dialog');
   sheet.id = 'word-study';
   sheet.setAttribute('aria-labelledby','word-title');
-  sheet.innerHTML = '<header><strong>Private word study</strong><button type="button" class="quiet">Close</button></header><h2 id="word-title"></h2><div class="word-body"></div><small>Open Scriptures · STEPBible · Strong’s · <a href="./corpus/together-words/NOTICE.txt" target="_blank" rel="noopener">Sources and licenses</a></small>';
+  sheet.innerHTML = '<header><strong>Private word study</strong><button type="button" class="quiet">Close</button></header><h2 id="word-title"></h2><div class="word-body"></div><small>Open Scriptures · STEPBible · Strong’s · <a href="./corpus/original66/NOTICE.txt" target="_blank" rel="noopener">Sources and licenses</a></small>';
   document.body.append(sheet);
   const body = sheet.querySelector('.word-body');
   sheet.querySelector('button').onclick = () => sheet.close();
   let active = false, lines = [], serial = 0;
   sheet.onclose = () => { serial++; };
-  function renderLine({node,source,key}) {
+  function renderLine({node,source,key,codes}) {
     node.textContent = source;
     if (!active) return;
     const pieces = tokens(source);
-    data('week13').then(mapping => {
+    Promise.resolve().then(() => {
       if (!active || !node.isConnected) return;
-      const codes = mapping[key];
       if (!codes || codes.length !== (pieces.length - 1) / 2) throw Error('Unmatched text');
       const fragment = document.createDocumentFragment();
       pieces.forEach((word,i) => {
         if (!(i % 2)) { fragment.append(word); return; }
         const code = codes[(i-1)/2];
+        if (!code) { fragment.append(word); return; }
         const button = make('button',word,'study-term');
         button.type = 'button';
         button.setAttribute('aria-haspopup','dialog');
@@ -63,14 +63,8 @@ export function wordStudy(panel, hint, validate) {
     body.replaceChildren(make('p',key + ' · Only you see this lookup.'));
     sheet.showModal();
     sheet.scrollTop = 0;
-    if (code==='L'||code==='B') {
-      body.append(make('h3','Hebrew preposition with pronoun'),
-        make('p',code==='L'?'לְ · to or for':'בְּ · in, by or with'),
-        make('p','This grammatical form has no separate Strong’s number in the source.'));
-      return;
-    }
     try {
-      const [lemma,latin,definition,origin,refs] = (await data(code[0]+Math.floor(Number(code.slice(1))/1000)))[code];
+      const [lemma,latin,definition,origin,refs] = (await data(code[0]+Math.floor(Number(code.slice(1))/100)))[code];
       if (ticket!==serial || !sheet.open) return;
       body.append(make('h3','Strong’s ' + code),make('p',lemma+' · '+latin,'word-lemma'),
         make('p',definition.trim()),make('h3','Root or origin'),
@@ -107,7 +101,7 @@ export function wordStudy(panel, hint, validate) {
   }
   return {
     reset() { lines=[];showHint(); },
-    add(node,source,key) { const row={node,source,key};lines.push(row);renderLine(row);showHint(); },
+    add(node,source,key,codes) { const row={node,source,key,codes};lines.push(row);renderLine(row);showHint(); },
     leader(value) {
       if (active===value) return;
       active=value;
