@@ -132,3 +132,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/21 - From Followers to Leaders.md`.
 - Destination: `Book Draft/Working Drafts/Chapter 14 - From Followers to Leaders.md`.
 - All prose retained verbatim; chapter numbering provisional and headings adjusted. Standalone chapter chosen because of length and coherent discipleship theme; final placement and repetition to be reviewed.
+
+## 23 — I Used to Write Like This?
+- Status: Reconciled; approval pending.
+- Original blob: 07a364d534c758c582d3575a785b12cdeb4d133e
+- Preserved source: `Book Draft/Reconciled Content/23 - Chapter- I Used to Write Like This-.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 05 - Home Groups.md`, concluding reflection.
+- All substantive prose retained; heading and two pronouns corrected in imagined address to younger self.
