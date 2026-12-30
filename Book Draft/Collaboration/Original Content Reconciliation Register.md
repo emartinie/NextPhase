@@ -139,3 +139,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/23 - Chapter- I Used to Write Like This-.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 05 - Home Groups.md`, concluding reflection.
 - All substantive prose retained; heading and two pronouns corrected in imagined address to younger self.
+
+## 24 — I Was Wrong
+- Status: Reconciled; approval pending.
+- Original blob: bf0dc7423cedbe1efc7ec2b0c20cd3d53cdecaf5
+- Preserved source: `Book Draft/Reconciled Content/24 - Chapter- I Was Wrong.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 01 - This Book Is About Truth.md`, before concluding invitation.
+- All substantive prose retained; one pronoun correction. Repetition with opening and Chapter Five to refine in narrative development pass.
