@@ -146,3 +146,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/24 - Chapter- I Was Wrong.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 01 - This Book Is About Truth.md`, before concluding invitation.
 - All substantive prose retained; one pronoun correction. Repetition with opening and Chapter Five to refine in narrative development pass.
+
+## 25 — Sustainable Living
+- Status: Reconciled; approval pending.
+- Original blob: a44d1d11654e17706e66ebdd138f9d6466dcea65
+- Preserved source: `Book Draft/Reconciled Content/25 - Sustainable Living.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 07 - Sustainable Living.md`, Wisdom Over Fear before My Home and Your Home.
+- All substantive prose retained; duplicate title removed and two pronouns aligned with direct reader address. Scripture quotation versions and thematic repetition to review later. Approved chapter untouched.
