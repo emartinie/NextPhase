@@ -13,7 +13,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-51 other intake files not yet processed in this pass. No manuscript approvals implied.
+50 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -67,3 +67,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/09 - Chapter 17 – Rebuilding.md`.
 - Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`, Rebuilding section before Purpose and Calling.
 - All prose retained verbatim; heading adjustments only. Potential thematic repetition to be refined at chapter review.
+
+## 10 — The Vision Takes Root
+- Status: Reconciled; approval pending.
+- Original blob: 336d2eec01b51857ef87583a876a8e870f5fee01
+- Preserved source: `Book Draft/Reconciled Content/10 - Chapter 8 – The Vision Takes Root.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 10 - The Farm Becomes the Classroom.md`, The Vision Takes Root section.
+- All prose retained verbatim; headings adjusted. Recovery chronology and overlap with existing chapter to be reviewed by author.
