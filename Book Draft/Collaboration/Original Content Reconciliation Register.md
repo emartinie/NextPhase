@@ -106,3 +106,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 ## Additional first-pass deferrals
 - 15 — The Long Road to Big Whiskers Farm: acquisition and later community development overlap source 07; reconcile together across Chapters Nine and Ten.
 - 16 — Leaving an Inheritance: combines inheritance with courtroom, prison and childhood prayers; split across appropriate chapters during second reconciliation pass.
+
+## 17 — The Blind Years
+- Status: Reconciled; approval pending.
+- Original blob: 275e21a3c3151c28985990b424d43a4860396df2
+- Preserved source: `Book Draft/Reconciled Content/17 - Chapter 17 – The Blind Years.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 02 - Good Kid, Bad Things.md`, The Blind Years section before The Human Condition.
+- All prose retained verbatim; heading adjustments only.
