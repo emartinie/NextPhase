@@ -488,6 +488,14 @@ The next version—if and when it comes—will be stronger. It will combine tech
 
 Because the church was never meant to be a building. It was meant to be a body. And bodies live and breathe—even when scattered.
 
+## Why I Kept Building
+
+Someone I lived with told me she had talked with her therapist about how much time I was spending on HomeGroups. She relayed a response that amounted to asking why the world needed another Bible app. It hurt to hear, especially after she had already told me she disliked the app. I can understand how much time it looked like I was spending in front of a screen. I wished I could show what I was trying to accomplish with it.
+
+I was putting the Torah, Haftarah and Brit Hadashah readings together with a prophetic calendar and an audiovisual Scripture player. I wrote the weekly studies and built a way to generate them as HTML. I wanted people to move through cards with a swipe, open the Scripture in a reader without losing their place, and work through a playlist while the player stayed within reach. I was connecting commentary to the reading and learning how to build the front end and back end of a progressive web app that could work locally.
+
+For months I had been learning, designing, testing, and trying to get the pieces to work together with no budget for that version. I put my time and what resources I had into it because I wanted people to have tools for study and discipleship. I thought about Noah. A hammer and a handful of nails tell you very little about an ark. I believed YHVH was with me through the late nights, including the ones when I couldn't tell why the code had broken.
+
 ## Keeping the App Alive
 
 It wasn’t heroic work. That’s the first thing that has to be said.
