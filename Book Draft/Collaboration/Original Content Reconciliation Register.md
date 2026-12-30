@@ -258,3 +258,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: cac661aa217d36b1311c3522824ea44a064ffcb0
 - Preserved source: `Book Draft/Reconciled Content/08 - Epilogue (Part I) – Looking Back.md`.
 - Destinations and review: Working draft Epilogue — Looking Back carries the notebook, loss, humility, faith and truth reflections. Working draft History Rewritten carries the relationship, travel, farm memories, development of the novel, learning, and healing. Confirm the original wording about travel to the town in the lawyer’s office sentence. The draft retains the office recollection without asserting the travel sequence.
+
+## 07 — The Farm
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 342771660308d5a15b35991d1d49c4e56dece88b
+- Preserved source: `Book Draft/Reconciled Content/07 - Chapter 6 – The Farm.md`.
+- Destinations and review: Expanded Chapter Nine carries acquisition and the farm as community, including the offer and signing in the approved foundation. Working Chapter Thirteen carries the loss of support, debts and liens as the author understood them, repairs and restocking, return of families, campfire conversations, and endurance. The debt account avoids claiming what other people intended.
