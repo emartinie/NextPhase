@@ -120,3 +120,15 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/18 - Chapter 18 – When the World Became Loud.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`, before Awakening.
 - All substantive prose retained; heading adjustments and neutral wording about marital strain, replacing the characterization of spouse's anger with its effect on the marriage. Author may restore specificity at review.
+
+## Additional first-pass deferrals
+- 19 — Shadows and Signs: mountain cabin and family chronology require careful placement.
+- 20 — The Cost of a Vision: acquisition, infrastructure, leadership and losses overlap sources 07 and 15; reconcile together.
+- 22 — HomeGroups Vision 2026: substantial mission statement plus January 2021 accident narrative; separate into appropriate destinations.
+
+## 21 — From Followers to Leaders
+- Status: Reconciled; approval pending.
+- Original blob: b344c87a17f47aff07d0e416a091accec66d6b0c
+- Preserved source: `Book Draft/Reconciled Content/21 - From Followers to Leaders.md`.
+- Destination: `Book Draft/Working Drafts/Chapter 14 - From Followers to Leaders.md`.
+- All prose retained verbatim; chapter numbering provisional and headings adjusted. Standalone chapter chosen because of length and coherent discipleship theme; final placement and repetition to be reviewed.
