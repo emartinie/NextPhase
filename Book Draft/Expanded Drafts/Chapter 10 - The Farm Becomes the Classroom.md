@@ -668,6 +668,12 @@ I wrote down the jobs I needed help with: cashier, hemp grower, groundskeeper, b
 
 There were costs I could put a number on. My notes list $20,000 for the barn, $4,000 to convert to well water, $1,000 apiece for fencing and cameras, $10,000 for dirt work and grass seed, and $2,000 for kitchen appliances and a bedroom. Those expenses were only part of it. We put six figures into the place and then spent another six figures and more. The people who helped could go home at the end of their part of the work. I still had to think about payroll, the next expense, and how to keep the place going. My family loved the farm, and I felt the responsibility for keeping it alive in a way that was peculiar to being the person who had taken it on.
 
+## Practical Work and a Place to Gather
+
+Big Whiskers gave Heritage Financial, HomeGroups, MyAquaFarm, HeritageHemp and Kids2Kids Learning a place to come together. I could see how the tournaments, aquaponics, education and media work might support one another. We built an indoor grow room and showroom with modern lights and experimented with deep-water cultivation, hydroponics and aquaponics. I remember the large inground fish tank as holding about fifty thousand gallons. I designed and sold home aquaponics units made by a friend and mentor in China who had ties to the underground church there.
+
+Sometimes about a hundred people came to the Saturday tournaments. They included children, older people, and people with disabilities. The ponds made room for visiting and remembering as much as for fishing. We held preparedness classes and community meetings, including amateur radio training and emergency communications. I'd gathered a large archive of military and emergency preparedness documents to share. At one meeting, my wife said she had never thought of us as preppers. I was stunned. The radios, documents and training were a part of our life I took for granted, and I realized we understood that part of our life very differently.
+
 ## What I Inherited With the Farm
 
 Looking back, it’s clear that my farm wasn’t just a business—it was prophetic ground. Like Ezekiel standing over the valley of dry bones, I was standing on a piece of land that had seen life, death, and decay. The tournaments, the catfish ponds, the old business models—all of it felt like dry bones waiting for the breath of God.
