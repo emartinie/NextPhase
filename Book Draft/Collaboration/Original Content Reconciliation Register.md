@@ -234,3 +234,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/56 - Losing Little Things.md`.
 - Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`.
 - Coverage and review: Retains the everyday account of aging, including the glasses, knees, soup can, and the closing joke. Placed as a short breather before the chapter’s closing reflection.
+
+## 00 — HomeGroups Book Working Story Body
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: afe63aa09fea40c823a91431d3e56ff727afcb45
+- Preserved source: `Book Draft/Reconciled Content/00 - HomeGroups Book Working Story Body.md`.
+- Destinations and review: Title-only placeholder with no manuscript prose. Preserved unchanged.
