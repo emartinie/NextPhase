@@ -37,3 +37,8 @@ Before substantial writing, revision, reorganization, or research for this book,
 
 ## Living agreement
 Add or revise rules as we learn how to work together more effectively. This document governs the collaboration and is not itself a chapter of the book.
+
+## Manuscript presentation and editorial discretion
+- Keep chapter files clean: manuscript prose only. Store source notes, editorial questions, research and recovery inventories separately in `Collaboration/`.
+- Develop the author's historical writings into polished prose, including reflective connections and literary elaboration, while preserving his intended meaning and voice. Do not invent events or present uncertain details as facts. The author retains final approval.
+- Tell painful experiences truthfully without unnecessary hostility or asking readers, especially the author's children, to take sides.
