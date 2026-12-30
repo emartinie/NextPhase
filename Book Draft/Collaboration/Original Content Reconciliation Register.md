@@ -178,3 +178,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - 33 — Preserve the personal history of online activity while checking the timeline and separating recollections from allegations about institutions or other people.
 - 34 — Preserve the conversation and how it affected the author. Review identifying details, reported speech and diagnostic language before manuscript inclusion.
 - 35 — Keep personal reflections on anger, fear, grief, dissatisfaction and coping. Rework third-party characterizations with the divorce material.
+
+## 36 — Life After Birth
+- Status: Reconciled; approval pending.
+- Original blob: 1af142b3f67b1b4ff7659d15f46e9eff4072683c
+- Preserved source: `Book Draft/Reconciled Content/36 - Life after birth..md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 03 - Everything Changed When I Became a Father.md`, Life After Birth section.
+- Coverage and review: Preserves the father's constant love and the imagined twins talking before birth as a way to think about life after death. The closing questions develop the source’s unfinished analogy.
