@@ -200,6 +200,8 @@ It is easy to blame a spouse or look for something that feels good immediately. 
 
 ## The Voice at the Cabin
 
+I remember what it meant to be invited to see the children again, even with the condition that I bring no beer or cigarettes. The first evening felt almost ordinary. My wife and I grew close again during the visit. Something afterward made me uneasy, and I wondered whether there was something about our separation I didn't understand. I never asked her about it after she came home. At the time I was grateful that the family was together again.
+
 I remember waking during a visit to the mountain cabin and hearing my name. I followed what I thought I heard to the room where my wife was asleep. It shook me, and I kept thinking about it. There were days at the farm and in my marriage when I experienced the strain as spiritual opposition. Later, when she described feeling a new sense of freedom, I wondered whether it was connected to what I had experienced that night. I can tell you what I remember hearing and how I understood it. I'm still careful about what I conclude from it.
 
 I wanted the farm to be a place where people could get ready for emergencies and also find rest, learn together, and regain some hope. The more people came and shared their own lives with me, the more those two kinds of preparation belonged together in my mind.
@@ -240,9 +242,19 @@ I had wanted to give my children a place from which to begin their own lives.
 
 And now I had to consider what I could still give them.
 
+## The Name Jason Gave Me
+
+Months after the divorce, I was still trying to understand the years my children and I had lived through. My friend Jason introduced me to the term *narcissistic abuse*. He talked about manipulation, gaslighting and emotional exploitation. I recognized experiences from my own marriage in what he was describing. I remembered how small I had felt under the constant criticism and how often I had come away from an outburst convinced that my own inadequacy explained it.
+
+I felt angry, sad and relieved at the same time. Finding language for what I'd experienced helped me rebuild my sense of worth. I could expect respect, kindness and empathy in a relationship and set boundaries when I needed them. I was grateful that Jason had given me a place to begin. I hoped that telling what happened to me would do the same for somebody else who was struggling to make sense of their own experience.
+
 ## January 2021
 
 In January 2021, my life was permanently altered by a catastrophic automobile accident. The physical injuries alone were severe, but the accident exposed something even more significant: how quickly every assumption about life, health, work, and the future can disappear. The event left me with a concussion, substantial orthopedic injuries, and little personal memory of the hours immediately following the crash. Much of what occurred had to be reconstructed later through the observations of others, medical records, photographs, and official documentation.
+
+I had worked late on products for a local gas station and was driving my Nissan Sentra at dawn. As I pieced it together later, I fell asleep and hit a tree head-on. Bottles left in the car broke in the crash. I understood that one had struck the back of my head and another had left a jagged piece in the seat. The officers appeared to believe I had been using something, and they took me to jail. My understanding was that the products in the car were lawful and had been tested. I remember trying repeatedly to reach my wife and telling her when she picked me up that I needed the emergency room.
+
+I wanted to drive to the next hospital to avoid the cost of a flight. The doctor was concerned I could lose my leg and told me I might not survive the drive. I took the helicopter.
 
 The experience fundamentally changed the way I think about truth and documentation. Memory is imperfect. Even sincere people remember traumatic events differently. Accurate history often requires gathering independent witnesses, comparing evidence, and allowing the facts to emerge from multiple perspectives rather than relying upon a single narrative. That lesson would later influence both my investigative writing and the design philosophy behind HomeGroups.
 
@@ -251,6 +263,10 @@ The accident also reshaped my understanding of leadership. During recovery I exp
 Recovery required patience, humility, and a willingness to rebuild. Projects that once seemed urgent became secondary to healing, reflection, and reevaluating priorities. Many of the ideas that would later emerge in the HomeGroups project—including better documentation, repeatable systems, long-term knowledge preservation, simplified discipleship, and technology designed to empower rather than complicate—were strengthened by this season of recovery.
 
 Looking back, I no longer view the accident simply as a personal tragedy. It became one of several defining inflection points that redirected both my personal life and my life's work. Rather than ending a vision, it clarified it. The experience reinforced the conviction that our time is limited, that truth deserves careful investigation, that knowledge should be preserved for those who come after us, and that the most enduring work we leave behind is the work that equips others to continue long after we are gone.
+
+## My Son in the Truck
+
+On another occasion, my son was fourteen and riding with me when an officer stopped me over a question of right-of-way. I believed I had completed the two sobriety tests successfully and asked for a breathalyzer. The officer told me he didn't have one and said he was arresting me and taking me to the hospital. I asked what would happen to my son, still in the truck. The officer said he would call someone to stay with him. I still remember looking back after I was handcuffed and seeing my son's face. I had spent years trying to make him feel safe, and that time all I could do was ask someone else to stay with him.
 
 ## After the Setback
 
