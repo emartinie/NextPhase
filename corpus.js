@@ -218,3 +218,43 @@ export const passageUrl = (reference) => `https://www.biblegateway.com/passage/?
 
 
 
+
+import { corpusReference, normalizePassage } from './corpus-reference.js';
+export { corpusReference };
+
+// Use the bundled book key and the reader's validated bounds, never a URL or search query.
+export async function passageReference(input) {
+  const ref = normalizePassage(input);
+  const [group, other] = await readPassage(ref);
+  if (other || group.chapters.length !== 1) throw Error('Choose a single chapter or a verse range within it.');
+  const { chapter, verses } = group.chapters[0];
+  const position = { chapter };
+  // One-chapter books accept an implicit verse (e.g. Jude 5).
+  if (ref.includes(':') || (await load('kjv/' + nameKey(group.book) + '.json')).chapters.length === 1) {
+    position.first = verses[0].verse;
+    position.last = verses.at(-1).verse;
+  }
+  return corpusReference('kjv/' + nameKey(group.book), position);
+}
+
+export async function resolveCorpusReference({ id, position }) {
+  const { chapter, first, last } = position;
+  if (id === 'ancient-library/didache' && chapter === 1 && Object.keys(position).length === 1) {
+    const book = await getAncientText('didache');
+    const source = book.chapters.find(row => row.number === chapter);
+    if (!source?.verses.length) throw Error('Didache 1 unavailable. Please retry.');
+    return { reference: 'Didache 1', groups: [{
+      book: 'Didache', attribution: [book.author, book.originalPublication].join(', ') + '. ' + book.authorityNotice,
+      chapters: [{chapter, verses: source.verses.map(line => ({verse: line.number, text: line.text}))}]
+    }] };
+  }
+  const book = (await load('kjv/books.json')).find(name => id === 'kjv/' + nameKey(name));
+  if (!book || !Number.isSafeInteger(chapter) || chapter < 1 ||
+      Object.keys(position).some(key => !['chapter', 'first', 'last'].includes(key)) ||
+      ((first !== undefined || last !== undefined) &&
+       (!Number.isSafeInteger(first) || !Number.isSafeInteger(last) || first < 1 || last < first)))
+    throw Error('This position cannot be shared yet.');
+  const range = first ? ':' + first + (last === first ? '' : '–' + last) : '';
+  const reference = book + ' ' + chapter + range;
+  return { reference, groups: await readPassage(reference) };
+}

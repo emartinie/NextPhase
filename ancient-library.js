@@ -1,4 +1,4 @@
-import { getAncientCatalog, getAncientText } from './corpus.js';
+import { getAncientCatalog, getAncientText } from './corpus.js?v=reader1';
 import { speechControl } from './learning.js';
 
 const inApp = item => /^In-app (?:reader|collection) available$/.test(item.status);
@@ -14,7 +14,7 @@ function chapterAddress(book, work, volume, chapter, verse, q) {
   return url.href;
 }
 
-export function createAncientViews({ node, text, row, button, cluster, disclosure, link, open }) {
+export function createAncientViews({ togetherButton, corpusReference, node, text, row, button, cluster, disclosure, link, open }) {
   function picker(label, values, initial, action) {
     const field = node('label', label);
     const select = node('select');
@@ -124,6 +124,7 @@ export function createAncientViews({ node, text, row, button, cluster, disclosur
       controls.append(chapterField);
       const previous = button('Previous chapter', () => visit(index - 1));
       const next = button('Next chapter', () => visit(index + 1));
+      const bring = togetherButton(() => corpusReference('ancient-library/' + item.id, {chapter: chapters[index].number}));
       const linkText = node('input');
       linkText.type = 'url';
       linkText.readOnly = true;
@@ -164,6 +165,7 @@ export function createAncientViews({ node, text, row, button, cluster, disclosur
         if (!chapters[position]) return;
         index = position;
         const chapter = chapters[index];
+        bring.hidden = item.id !== 'didache' || chapter.number !== 1;
         chapterPicker.value = String(chapter.number);
         header.textContent = (chapter.divisionTitle || volume?.title || work?.title || item.title) +
           ' · Chapter ' + (chapter.localChapter ?? chapter.sourceChapter ?? chapter.number);
@@ -234,7 +236,7 @@ export function createAncientViews({ node, text, row, button, cluster, disclosur
       const searchDetails = disclosure('Search this text', searchField, searchStatus, results);
       searchDetails.open = Boolean(search.value);
       content.append(text(item.title, 'eyebrow'), header, context, editionDetails, controls,
-        cluster(previous, next, button('Copy chapter link', copyChapter)), copyStatus, linkText,
+        cluster(previous, next, button('Copy chapter link', copyChapter), bring), copyStatus, linkText,
         searchDetails, readHost);
       target.append(content);
       visit(index, data.verse, true);

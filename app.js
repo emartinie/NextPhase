@@ -1,7 +1,7 @@
 import {
-  currentWeek, schedules, getWeek, WEEK_COUNT, LANGUAGES, ORIENTATIONS, nameKey,
+  corpusReference, passageReference, currentWeek, schedules, getWeek, WEEK_COUNT, LANGUAGES, ORIENTATIONS, nameKey,
   getWeeklyText, getCommentary, readPassage, webUrl, passageUrl,
-} from './corpus.js';
+} from './corpus.js?v=reader1';
 import { fixture, members, loadLocal, saveLocal } from './fellowship.js';
 import { mountFellowshipHome } from './fellowship-home.js';
 import { createStudyTools } from './study-tools.js';
@@ -18,7 +18,7 @@ import { createLearningEnrichment } from './learning-enrichment.js';
 import { createTopicalViews } from './learning-topical.js';
 import { createReferenceViews } from './learning-references.js';
 import { createReferenceLibraryViews } from './reference-library.js';
-import { createAncientViews } from './ancient-library.js';
+import { createAncientViews } from './ancient-library.js?v=reader1';
 import { calendarCards, calendarFields, calendarRoute, createCalendarViews } from './calendar.js';
 import { bindWorkspaceSwipe } from './workspace-swipe.js';
 import { createConversationWindow } from './conversation-window.js';
@@ -55,15 +55,20 @@ window.addEventListener('hashchange', async () => {
   togetherPanel?.offer(key);
 });
 let togetherPanel;
-async function showTogether() {
+function togetherButton(prepare) {
+  return button('Bring to Together', () => showTogether({ prepare }), 'quiet bring-together');
+}
+
+async function showTogether({ prepare } = {}) {
   try {
-    const { mountTogether } = await import('./together.js?v=invite29');
+    const { mountTogether } = await import('./together.js?v=reader1');
     togetherPanel ??= mountTogether({
       invitation: studyInvite, resume: resumeStudy,
       current: () => currentShareContext()?.ref,
       read: passage, validate: readPassage
     });
-    togetherPanel.open();
+    if (prepare) await togetherPanel.preview(prepare);
+    else togetherPanel.open();
   } catch {
     alert('Together could not load. Check your connection and try again.');
   }
@@ -1550,7 +1555,7 @@ const views = {
       rememberLearning(frame);
     }
   } }),
-  ...createAncientViews({ node, text, button, row, cluster, disclosure, link, open }),
+  ...createAncientViews({ togetherButton, corpusReference, node, text, button, row, cluster, disclosure, link, open }),
   ...createCalendarViews({ node, text, button, row, cluster, disclosure, link, open, passage,
     supplemental: () => catalog.extra, updateUrl(frame) {
       if (activeFrame(frame)) history.replaceState(history.state, '', excursionUrl(frame.type, frame.data));
@@ -1622,6 +1627,8 @@ const views = {
     try {
       const groups = await readPassage(ref);
       const result = document.createDocumentFragment();
+      if (groups.length === 1 && groups[0].chapters.length === 1)
+        result.append(togetherButton(() => passageReference(currentShareContext()?.ref || ref)));
       for (const group of groups) {
         result.append(node('h3', group.book));
         for (const chapter of group.chapters) {
@@ -1642,7 +1649,7 @@ const views = {
     }
   },
   verse(target, { data }) {
-    target.append(node('h3', data.ref),
+    target.append(node('h3', data.ref), togetherButton(() => passageReference(data.ref)),
       row('Open nearby chapter', 'Read the wider passage', () => passage(data.ref.split(':')[0])),
       row('Reference Library', 'Explore reference material for this verse', () => open('referenceLibrary', { ref: data.ref })),
       row('Word study', 'Hebrew & Greek · KJV word links', () => open('referenceResource', { id: 'bibles-kjv', ref: data.ref, view: 'words' })),
