@@ -400,6 +400,8 @@ But the legacy?
 
 The legacy is still under construction.
 
+A legacy accumulates in the choices we make, the sacrifices we accept, the lessons we pass on, and the ways we love people through difficult seasons. I saw people work hard simply to survive, with little left to pass down after the bills were paid. I wanted my children to see that one generation really could change the story for the next.
+
 ## What Do These Stones Mean?
 
 I think about the question the children of Israel were expected to ask when they saw those twelve stones.
