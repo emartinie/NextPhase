@@ -544,6 +544,8 @@ The kind that keeps a thing alive long enough to become what it was meant to be.
 
 And it isn’t over yet—but it no longer feels impossible.
 
+I had little money for the early HomeGroups idea. I prayed, wrote and sketched ways leaders could connect with people nearby. I wanted someone with a hard question to have a place to ask it, and someone looking for fellowship to be able to find a home gathering on a map, wherever they lived. As I began to see social media as a place to meet and teach people, those sketches gave me something to work toward.
+
 ## Twenty Years Later
 
 
