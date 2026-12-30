@@ -324,3 +324,51 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: bef1a77def3d20776fdd8f06e772c921f43fc127
 - Preserved source: `Book Draft/Reconciled Content/55 - Chapter- July 20,2026- The Day My Bank Account Went to Negative Fifteen Thousand Dollars.md`.
 - Destinations and review: Working Chapter Thirteen preserves the date, approximate balance and inaccessible funds, payroll deductions and what the author recalls being told, mandatory unpaid time off, the truck and loan arrangement, and the perseverance reflection. The draft recounts that day as experienced. Confirm chronology and amounts at review.
+
+## 29 — Covenant Love in Life and Marriage
+- Status: Reconciled; approval pending.
+- Original blob: 5319babc396d68cf05674f21c17e2733e64865ac
+- Preserved source: `Book Draft/Reconciled Content/29 - Interlude – Covenant Love in Life and Marriage.md`.
+- Destinations and review: Working draft History Rewritten, Covenant After Divorce, carries covenant as self-giving and faithfulness, the first marriage and later grace, partnership and intimacy, prayers and plans, and Hosea 2:19. Combined with related sources. Review the scope of private detail.
+
+## 30 — Rebuilding — From Ashes to Blueprint
+- Status: Reconciled; approval pending.
+- Original blob: f8224d8bd3f0ff7be4c4cf8f997ba3f8b0c7edbd
+- Preserved source: `Book Draft/Reconciled Content/30 - Rebuilding – From Ashes to Blueprint.md`.
+- Destinations and review: Working Chapter Thirteen, Responsibilities That Stayed, carries loss of possessions, travel and short-term rentals, the work of repair, return of the fish, garden, grow rooms, families and tournaments, the support of Amy and the continuity of the vision. Verify the order of the reopening and later losses.
+
+## 31 — The Cup and the Wedding Feast
+- Status: Reconciled; approval pending.
+- Original blob: 2838137a21af0e08b11df37749b6f146c3b9c676
+- Preserved source: `Book Draft/Reconciled Content/31 - The Cup and the Wedding Feast.md`.
+- Destinations and review: Expanded Chapter One presents the Passover and wedding cup reading, covenant tables, bridegroom, cross, and distinction between Father, Son and Spirit. Replaced the conflated Gospel quotation with a passage reference and kept seder sequence and betrothal material as analogies for author and historical review.
+
+## 35 — On Anger
+- Status: Reconciled; approval pending.
+- Original blob: 8de8f39095d44934f3f7a7d3b91f5ea9119b2e60
+- Preserved source: `Book Draft/Reconciled Content/35 - On anger.md`.
+- Destinations and review: Working Chapter Thirteen, What Was Under the Anger, carries the author’s observations about hurt, time, disappointed dreams, blame, escapes and unequal social judgments, and the grief underneath his own frustration. The relationship experiences are described in first person.
+
+## 39 — Going Through Divorce
+- Status: Reconciled; approval pending.
+- Original blob: 532f7d855d53705f5c756987615297e2c76aa09b
+- Preserved source: `Book Draft/Reconciled Content/39 - Going through divorce.md`.
+- Destinations and review: Working draft History Rewritten, Covenant After Divorce, carries the analogy between the marriages and the two houses, his Ephraimite identification and grafted branch, and faithfulness, grace and obedience.
+
+## 41 — The Cost of a Vision
+- Status: Reconciled; approval pending.
+- Original blob: 96e2099caa522ea9dc5f850c3f3689732c61115e
+- Preserved source: `Book Draft/Reconciled Content/41 - Chapter – The Cost of a Vision.md`.
+- Destinations and review: Expanded Chapter Nine carries the porch and rejected offer, production plans, Gibson statement as recollection, Piccadilly and Elvis connection, carp meeting, and five-check purchase. Expanded Chapter Ten carries the brands and convictions, and Working Chapter Thirteen carries the sequence of support falling away in substance. Confirm dialogue, production chronology and the touring account.
+
+## 48 — The Farm — Sanctuary and Battleground
+- Status: Reconciled; approval pending.
+- Original blob: 609179b2ed0bb44f7eda8acb97469561fd5fe64f
+- Preserved source: `Book Draft/Reconciled Content/48 - The Farm – Sanctuary and Battleground.md`.
+- Destinations and review: Expanded Chapters Nine and Ten carry acquisition, indoor growing, aquaponics, the inground tank and home units made in China, fishing and inclusion, preparedness archive, radio training and the difference in perspective at the meeting. Confirm tank capacity, turnout and the mentor detail.
+
+## 52 — Love in the Ashes
+- Status: Reconciled; approval pending.
+- Original blob: 439a21107e5accbc1857b0cf873cc198e0446204
+- Preserved source: `Book Draft/Reconciled Content/52 - Chapter- Love in the Ashes.md`.
+- Destinations and review: Working draft History Rewritten, Covenant After Divorce, carries farm decline, companionship, trust, healing and physical closeness, travel and short-term rentals during legal disputes, cost and family circumstances. Recast other people's feelings as the author’s experience and kept intimate wording at memoir level.
