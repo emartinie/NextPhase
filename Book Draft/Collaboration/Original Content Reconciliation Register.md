@@ -306,3 +306,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 200b1628004d1313f3f7302f2e0182b2c04e54cb
 - Preserved source: `Book Draft/Reconciled Content/42 - Chapter  – HomeGroups.org- Church Beyond Walls.md`.
 - Destinations and review: Expanded Chapter Five, Church Beyond Walls, preserves the early online and local group vision, platform claims, leadership tools, Ezekiel 37 logo symbolism, funding and hosting problems, shutdown, and later reflection. Platform availability, dates and descriptions are author recollections for review.
+
+## 47 — Leading Transparently — Burdens and Breakthroughs
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 3f78e9d37047a589411c943cdcb6dd35fcbf7b5d
+- Preserved source: `Book Draft/Reconciled Content/47 - Leading Transparently – Burdens and Breakthroughs.md`.
+- Destinations and review: Expanded Chapter Ten preserves the staffing gaps, planning overload, lesson about hiring and delegation, recorded costs, ongoing investment, and experience of financial and family responsibility. Recast judgments about helpers and relatives as the responsibilities the author experienced. Confirm figures against the original expense records at review.
