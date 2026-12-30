@@ -270,3 +270,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 6634a10b645ba3e50e16f6f617033e1117409398
 - Preserved source: `Book Draft/Reconciled Content/15 - Chapter 13 – The Long Road to Big Whiskers Farm.md`.
 - Destinations and review: Expanded Chapter Nine carries the three years of delays, production interests, plain conversation, acquisition, the mix of agriculture, technology and training already in the approved foundation, the details of families around the ponds, and perseverance.
+
+## 19 — Shadows and Signs
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: b604cd7cd1ac48f18777d77d2e0469aa057fca8b
+- Preserved source: `Book Draft/Reconciled Content/19 - Chapter 19 – Shadows and Signs.md`.
+- Destinations and review: Working Chapter Thirteen, A Mountain Cabin, preserves the reunion, conditions of the visit, quiet and questions, prayer and conscience, uncertainty and hope. Placed with the family memories. Source 49 has additional details requiring separate review.
