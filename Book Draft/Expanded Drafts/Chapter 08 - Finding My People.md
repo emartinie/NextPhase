@@ -106,7 +106,7 @@ But through Travis, I began discovering an entire world of people I hadn't known
 
 Some would describe themselves as Messianic believers. Others would identify with what is commonly called the Hebrew Roots movement. Neither label has ever completely described me, and there is considerable diversity among the people who use those terms.
 
-What mattered to me was discovering people who were asking many of the same questions I had been asking.
+I discovered there were thousands of believers around the world wrestling with the same questions I'd been asking. For years I had wondered whether I would ever meet other people who studied the Bible that way. Travis helped me see how much there was for me to learn from them.
 
 People who wanted to understand the Scriptures as a whole.
 
