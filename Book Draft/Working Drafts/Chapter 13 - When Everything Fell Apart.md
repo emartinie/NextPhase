@@ -28,6 +28,30 @@ As I wrote in another of my old notes, “No one can take away what you put in y
 
 That observation would become much more important to me than I could have anticipated.
 
+## The Work You Love
+
+Years before I left Gibson, I had taken my wife to a class that met over the course of several weeks. As I recall, it was associated with Dan Miller's *48 Days to the Work You Love*. One of the people I attended with was an acquaintance of mine, Michael DelGiorno, who was a radio host in Nashville at the time.
+
+Miller's approach to career development involved more than looking for a better job. It encouraged people to examine their abilities, interests and values before deciding what kind of work they wanted to pursue.
+
+What makes that class particularly significant in the story of my life is the decision I made while attending it.
+
+I wanted to become the Chief Information Officer of Gibson Guitars.
+
+Not simply a CIO somewhere. I had a particular company and a particular position in mind.
+
+And eventually, I became exactly that.
+
+I think it is important to distinguish between recognizing an opportunity when it presents itself and identifying something you want to accomplish long before the opportunity presents itself.
+
+The title I eventually held at Gibson had once been a goal.
+
+I also think it is significant that I took my wife to that class. The decisions I was making about my career were decisions that would affect our lives together.
+
+Years later, I would have to ask myself another version of the same question. Having accomplished the professional goal I had established, what did I want to do with the experience I had acquired?
+
+The work I wanted to do next would not necessarily come with a title.
+
 ## Cashing In My Chips
 
 There was a period when I left Gibson and worked as a consultant in healthcare. I found something particularly rewarding about applying technology in an environment where the work could have consequences for people's lives.
