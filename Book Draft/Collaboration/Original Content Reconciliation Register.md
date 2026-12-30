@@ -300,3 +300,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 77b34d91d479ec27dd3ae18f3b801c4b8b298cb5
 - Preserved source: `Book Draft/Reconciled Content/40 - Moving to KY to stay alive.md`.
 - Destinations and review: Expanded Chapter Five, Why I Kept Building, preserves how the reported remark felt, the app design and technical features, the work and resources involved, the Noah analogy and the sense of calling. Paraphrased the secondhand remark and expressed the app comparisons as firsthand design goals. The source title mentions the Kentucky move, but the source body gives no account of the move itself.
+
+## 42 — HomeGroups.org — Church Beyond Walls
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 200b1628004d1313f3f7302f2e0182b2c04e54cb
+- Preserved source: `Book Draft/Reconciled Content/42 - Chapter  – HomeGroups.org- Church Beyond Walls.md`.
+- Destinations and review: Expanded Chapter Five, Church Beyond Walls, preserves the early online and local group vision, platform claims, leadership tools, Ezekiel 37 logo symbolism, funding and hosting problems, shutdown, and later reflection. Platform availability, dates and descriptions are author recollections for review.
