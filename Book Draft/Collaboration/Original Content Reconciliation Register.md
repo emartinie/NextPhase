@@ -288,3 +288,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 66a9fed3ee2bbbf17ae0be2c6793578a7e610c31
 - Preserved source: `Book Draft/Reconciled Content/50 - Prophetic Calling of the Farm.md`.
 - Destinations and review: Expanded Chapter Ten, What I Inherited With the Farm, preserves Ezekiel 37, families and elders coming together, Saturday tournaments and the Sabbath, tension over catfish and pork, and gradual change through stewardship. Interpretive language remains in the author’s voice.
+
+## 28 — Keeping the App Alive
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 3c3cdebd35fbed5a64f499d59d2c0bdbd123d23d
+- Preserved source: `Book Draft/Reconciled Content/28 - Chapter- Keeping the App Alive.md`.
+- Destinations and review: Expanded Chapter Five carries the technical repair, computer constraints, timing and incremental return of features. Expanded Chapter Ten carries revival, Sabbath and feast gatherings, covenant and Revelation readings and historical Q-era reflections, presented as the author’s interpretation. Working Chapter Thirteen carries Big Whiskers, the brands, partnerships, the legal and travel context, and the redefinition of business and ministry. Chronology remains for author review.
