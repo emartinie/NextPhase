@@ -240,3 +240,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: afe63aa09fea40c823a91431d3e56ff727afcb45
 - Preserved source: `Book Draft/Reconciled Content/00 - HomeGroups Book Working Story Body.md`.
 - Destinations and review: Title-only placeholder with no manuscript prose. Preserved unchanged.
+
+## 16 — Leaving an Inheritance
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 4eb568ffabc600323838e6ea935532e400434592
+- Preserved source: `Book Draft/Reconciled Content/16 - Chapter 15 – Leaving an Inheritance.md`.
+- Destinations and review: Expanded Chapters Two and Twelve. Chapter Two carries the courtroom prayer and sentencing, prison routines and questions, childhood note and prayer for wisdom, and the classroom of silence. Chapter Twelve carries work and survival, providing a material foundation, integrity, curiosity, faith, courage, truth and changing what the next generation inherits. The childhood note and the courtroom prayer remain as remembered in the source.
