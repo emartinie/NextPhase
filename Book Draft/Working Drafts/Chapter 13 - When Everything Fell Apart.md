@@ -198,6 +198,12 @@ I used to think of anger as something I could see clearly in other people. The s
 
 It is easy to blame a spouse or look for something that feels good immediately. I thought about the different judgments people make about reaching for social media, pornography, or attention outside a marriage, and about what those habits can help a person avoid facing. When I sat with my own frustration, I often found sadness underneath it. It mattered that I deal with the hurt before I took it out on people who had nothing to do with it. I still ask myself whether I'm angry, grieving, or confused about what I'm feeling. The answer changes what I do next.
 
+## The Voice at the Cabin
+
+I remember waking during a visit to the mountain cabin and hearing my name. I followed what I thought I heard to the room where my wife was asleep. It shook me, and I kept thinking about it. There were days at the farm and in my marriage when I experienced the strain as spiritual opposition. Later, when she described feeling a new sense of freedom, I wondered whether it was connected to what I had experienced that night. I can tell you what I remember hearing and how I understood it. I'm still careful about what I conclude from it.
+
+I wanted the farm to be a place where people could get ready for emergencies and also find rest, learn together, and regain some hope. The more people came and shared their own lives with me, the more those two kinds of preparation belonged together in my mind.
+
 ## Remembering the Good
 
 There is something I want to preserve from my earlier writings about my marriage.
