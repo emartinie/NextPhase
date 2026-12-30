@@ -441,3 +441,127 @@ Today, I find myself asking a slightly different question.
 Not simply what happened to me, or even why.
 
 But what kind of man those experiences have helped me become—and what kind of man I still have the opportunity to be.
+
+## The Prayer and the Silence
+
+#### One Prayer
+
+As I stood in the courtroom, I closed my eyes and prayed the simplest prayer I knew.
+
+"Not my will, but Thine be done."
+
+I didn't pray it because I expected a miracle.
+
+I didn't pray it because I thought the charges would disappear.
+
+I prayed it because I had reached the end of myself.
+
+Nothing changed in the courtroom.
+
+No dramatic reversal.
+
+No last-minute rescue.
+
+I was sentenced.
+
+Looking back, however, I now realize that while my circumstances remained the same, something inside me had already begun to change.
+
+#### Learning Time Again
+
+Prison altered my relationship with time.
+
+Outside, every day had been filled with appointments, deadlines, responsibilities, and distractions.
+
+Inside, time slowed to a pace I had never experienced.
+
+Hours stretched.
+
+Days blended together.
+
+Simple routines became the structure of life.
+
+Meals.
+
+Count.
+
+Lights out.
+
+Visitors.
+
+Everything happened according to someone else's schedule.
+
+At first it felt like punishment.
+
+Eventually it became a gift.
+
+For the first time in my life, I had uninterrupted space to think.
+
+#### Questions Worth Asking
+
+Silence has a way of exposing questions you've successfully avoided.
+
+Mine weren't merely about prison.
+
+They were about life.
+
+About purpose.
+
+About God.
+
+About truth.
+
+Did truth exist independently of what people believed?
+
+Could suffering have meaning?
+
+Was obedience valuable even when it produced no visible reward?
+
+Those questions became my companions.
+
+I didn't emerge with all the answers.
+
+I emerged with better questions.
+
+#### Remembering an Earlier Prayer
+
+While reflecting on those years, I remembered something from childhood.
+
+A small piece of paper had survived decades of moves, failures, successes, and even prison.
+
+It recorded that as a young boy I had asked Jesus into my heart.
+
+I don't remember that day.
+
+But I do remember another prayer from later in childhood.
+
+After hearing the story of Solomon, I prayed for wisdom.
+
+Not success.
+
+Not wealth.
+
+Wisdom.
+
+At the time I probably didn't understand what I was asking.
+
+Today I recognize that wisdom often arrives through experiences we would never willingly choose.
+
+#### The Gift of Silence
+
+Prison didn't become the defining chapter of my life.
+
+It became the classroom.
+
+The silence stripped away distractions.
+
+It forced me to confront who I was apart from my career, possessions, accomplishments, and reputation.
+
+Many people think freedom begins when prison ends.
+
+For me, a different kind of freedom began while I was still behind those walls.
+
+It began with surrender.
+
+It grew through questions.
+
+And it continues every time I choose truth over comfort.
