@@ -662,6 +662,12 @@ Because even when visions change...
 
 The person they shape remains.
 
+## What It Took to Keep the Farm Running
+
+I wrote down the jobs I needed help with: cashier, hemp grower, groundskeeper, baitfish and aquaponics manager, events and media manager, property and office manager, pond manager, and someone to run tournaments. I had relied on friends, relatives and partners for some of those jobs. When they could no longer cover the work I was counting on, I couldn't yet afford to fill the positions. I had lists of tasks spread across boards, milestones, projects and roadblocks. Writing a schedule and deciding what needed my attention first thing in the morning helped me see what I could realistically take on. I was learning that hiring for a defined role could be easier than asking friends and family to work together. I kept telling myself to do what I did best and try to delegate the rest.
+
+There were costs I could put a number on. My notes list $20,000 for the barn, $4,000 to convert to well water, $1,000 apiece for fencing and cameras, $10,000 for dirt work and grass seed, and $2,000 for kitchen appliances and a bedroom. Those expenses were only part of it. We put six figures into the place and then spent another six figures and more. The people who helped could go home at the end of their part of the work. I still had to think about payroll, the next expense, and how to keep the place going. My family loved the farm, and I felt the responsibility for keeping it alive in a way that was peculiar to being the person who had taken it on.
+
 ## What I Inherited With the Farm
 
 Looking back, it’s clear that my farm wasn’t just a business—it was prophetic ground. Like Ezekiel standing over the valley of dry bones, I was standing on a piece of land that had seen life, death, and decay. The tournaments, the catfish ponds, the old business models—all of it felt like dry bones waiting for the breath of God.
