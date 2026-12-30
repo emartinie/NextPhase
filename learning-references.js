@@ -168,7 +168,7 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
     },
 
     async intertext(target, { data }) {
-      const entries = (await getIntertext()).map(entry => ({ ...entry, witness: witnessText(entry.nt?.text),
+      const entries = (await getIntertext()).map((entry,i) => ({ ...entry, comparison:String(i+1), witness: witnessText(entry.nt?.text),
         fallback: witnessText(entry.ot?.masoretic?.text || entry.ot?.lxx?.text).ref }));
       const books = [...new Set(entries.map(item => item.witness.book).filter(Boolean))];
       const [bookField, picker] = selectField('New Testament book', [['', 'All books'], ...books.map(book => [book, book])]);
@@ -178,7 +178,7 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
       const status = text('');
       status.setAttribute('role', 'status');
       let visible = pageSize;
-      let expanded = Boolean(input.value);
+      let expanded = Boolean(input.value || data.comparison);
       function witness(label, value) {
         const block = node('div', '', 'reference-witness');
         block.append(node('h4', label + (value?.ref ? ' · ' + value.ref : '')),
@@ -187,7 +187,7 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
       }
       function render() {
         const query = searchText(input.value);
-        const filtered = entries.filter(item => (!picker.value || item.witness.book === picker.value) &&
+        const filtered = entries.filter(item => (!data.comparison || item.comparison===data.comparison) && (!picker.value || item.witness.book === picker.value) &&
           searchText(item.witness.ref || item.nt?.text).includes(query));
         const shown = filtered.slice(0, visible);
         list.replaceChildren(...shown.map(item => {
@@ -196,6 +196,7 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
             node('h4', 'New Testament witness'), text(item.witness.text || 'No New Testament text is supplied for this entry.', 'source-copy'),
             witness('Masoretic witness', item.ot?.masoretic), witness('Septuagint witness', item.ot?.lxx));
           details.open = expanded;
+          if(!data.comparison)entry.append(button('Open this comparison',()=>open('intertext',{comparison:item.comparison}),'quiet'));
           entry.append(node('h3', item.witness.ref || item.fallback || 'Source comparison'), details);
           if (item.witness.ref) entry.append(button('Open passage', () => open('reader', { ref: item.witness.ref }), 'quiet'));
           return entry;
@@ -203,11 +204,12 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
         status.textContent = filtered.length + ' comparisons · showing ' + shown.length;
         more.hidden = shown.length >= filtered.length;
       }
-      function filter() { visible = pageSize; render(); }
+      function filter() { data.comparison=''; data.from=''; visible = pageSize; render(); }
       const expand = button('Expand shown witnesses', () => {
         expanded = !expanded;
         expand.textContent = expanded ? 'Collapse shown witnesses' : 'Expand shown witnesses';
-        list.querySelectorAll('details').forEach(details => { details.open = expanded; });
+        list.querySelectorAll('details').forEach(details => { details.open = expanded;
+          if(!data.comparison)entry.append(button('Open this comparison',()=>open('intertext',{comparison:item.comparison}),'quiet')); });
       });
       if (expanded) expand.textContent = 'Collapse shown witnesses';
       const columns = button('Side-by-side layout', () => {
@@ -238,6 +240,7 @@ export function createReferenceViews({ node, text, button, row, cluster, disclos
         const ref = Object.keys(translation).find(key => searchText(key) === searchText(first));
         const entry = ref ? translation[ref] : null;
         picker.value = ref ?? '';
+        if(ref)data.ref=ref;
         results.replaceChildren();
         if (!entry) {
           results.append(text('The original collection has no sample for this reference.'));

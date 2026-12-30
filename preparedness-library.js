@@ -72,6 +72,7 @@ export function createLibraryViews({ node, text, button, cluster, disclosure, li
         if (start + pageSize < matches.length) pager.append(button('Next records', () => turn(1)));
       }
       function update() {
+        data.folder=folder.value;data.category=category;
         page = 0;
         render();
       }

@@ -285,7 +285,8 @@ export function createLearningViews({ node, text, button, row, cluster, disclosu
       const completed = new Set((Array.isArray(saved.completedSteps) ? saved.completedSteps : [])
         .filter(id => steps.some(step => step.id === id)));
       let current = Number.isInteger(saved.currentStepIndex) ? Math.min(steps.length - 1, Math.max(0, saved.currentStepIndex)) : 0;
-      let reviewing = false;
+      if(data.step&&steps.some(s=>s.id===data.step))current=steps.findIndex(s=>s.id===data.step);
+      let reviewing = Boolean(data.step);
       let confirming = false;
       const progress = node('progress');
       progress.max = steps.length;
@@ -328,6 +329,7 @@ export function createLearningViews({ node, text, button, row, cluster, disclosu
         progressText.textContent = completed.size + ' of ' + steps.length + ' steps completed';
         const finished = completed.size === steps.length;
         const step = steps[current];
+        data.step=step.id;
         const heading = node('h3', finished && !reviewing ? 'Journey complete' : step.title);
         heading.tabIndex = -1;
         main.replaceChildren();

@@ -85,18 +85,19 @@ export function createTopicalViews({ node, text, button, row, cluster, disclosur
           if (!key || !Object.hasOwn(originsNotes, key)) return null;
           const { title, html } = originsNotes[key];
           const label = key === 'overview' ? 'Quick overview' : 'Learn more';
-          const control = button(label, () => open('originsDetail', { title, html }));
+          const control = button(label, () => open('originsDetail', { key, title, html }));
           control.setAttribute('aria-label', key === 'overview' ? label : label + ': ' + title);
           return control;
         },
       }));
     },
 
-    originsDetail(target, { data }) {
+    async originsDetail(target, { data }) {
+      if(data.key) data=(await getTopicalTeachings()).originsNotes[data.key];
       target.append(node('h3', data.title), importLegacy(data.html));
     },
 
-    async assessments(target) {
+    async assessments(target,{data}) {
       const books = groupQuestions(await getAssessmentQuestions());
       if (!books.size) {
         target.append(text('The question bank is empty.'));
@@ -130,6 +131,7 @@ export function createTopicalViews({ node, text, button, row, cluster, disclosur
       function render() {
         const items = books.get(bookPicker.value).get(chapterPicker.value);
         const item = items[index];
+        data.questionId=item.id;
         progress.max = items.length;
         progress.value = index + 1;
         status.textContent = 'Question ' + (index + 1) + ' of ' + items.length;
@@ -157,7 +159,13 @@ export function createTopicalViews({ node, text, button, row, cluster, disclosur
       target.append(text('Practice questions from the original New Testament Notes. Recall an answer, then reveal the source answer to check yourself.'),
         pickers, progress, status, question, cluster(reveal, chapterLink), answer,
         source, cluster(previous, next));
+      const requested=data.questionId;
       chooseBook();
+      if(requested) for(const [book,chapters] of books)for(const [chapter,questions] of chapters){
+        const found=questions.findIndex(item=>item.id===requested);
+        if(found<0)continue;
+        bookPicker.value=book;chooseBook();chapterPicker.value=chapter;index=found;render();return;
+      }
     },
   };
 }

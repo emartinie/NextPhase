@@ -239,14 +239,17 @@ export async function passageReference(input) {
 
 export async function resolveCorpusReference({ id, position }) {
   const { chapter, first, last } = position;
-  if (id === 'ancient-library/didache' && chapter === 1 && Object.keys(position).length === 1) {
-    const book = await getAncientText('didache');
-    const source = book.chapters.find(row => row.number === chapter);
-    if (!source?.verses.length) throw Error('Didache 1 unavailable. Please retry.');
-    return { reference: 'Didache 1', groups: [{
-      book: 'Didache', attribution: [book.author, book.originalPublication].join(', ') + '. ' + book.authorityNotice,
-      chapters: [{chapter, verses: source.verses.map(line => ({verse: line.number, text: line.text}))}]
-    }] };
+  if (id.startsWith('ancient-library/')) {
+    if(Object.keys(position).some(k=>!['chapter','part','work','volume','first','last'].includes(k)) ||
+       !Number.isSafeInteger(chapter)||chapter<1 ||
+       [first,last,position.part].some(v=>v!==undefined&&(!Number.isSafeInteger(v)||v<1)) ||
+       last!==undefined&&(!first||last<first))throw Error('Invalid literary position.');
+    const {ancientPosition,ancient}=await import('./shared-locations.js');
+    const ref=await ancientPosition({book:id.split('/').slice(1).join('/'),work:position.work,
+      volume:position.volume,chapter,verse:first,occurrence:(position.part??1)-1});
+    const text=await ancient(ref+(last&&last!==first?'–'+last:''));
+    return {reference:text.ref,groups:[{book:text.book,attribution:text.attribution,
+      chapters:[{chapter,verses:text.lines.map(line=>({verse:line.number,text:line.text}))}]}]};
   }
   const book = (await load('kjv/books.json')).find(name => id === 'kjv/' + nameKey(name));
   if (!book || !Number.isSafeInteger(chapter) || chapter < 1 ||

@@ -411,7 +411,7 @@ export function createCalendarViews({ node, text, button, row, cluster, disclosu
     },
     sukkotCount: (target, frame) => countView(target, frame, 'sukkot', 7),
     omerCount: (target, frame) => countView(target, frame, 'omer', 49),
-    async sacredTime(target) {
+    async sacredTime(target,frame) {
       const { metadata, entries } = await getCalendar();
       const search = Object.assign(node('input'), { type: 'search', placeholder: 'Creation, Passover, Temple, Sinai' });
       const searchLabel = node('label', 'Search Sacred Time');
@@ -423,7 +423,7 @@ export function createCalendarViews({ node, text, button, row, cluster, disclosu
       const status = text('');
       status.setAttribute('role', 'status');
       const results = node('div', '', 'calendar-results');
-      const openEntries = new Set();
+      const openEntries = new Set([frame.data.countDay].filter(Boolean));
       let timeline = true;
       const timelineButton = button('Timeline', () => { timeline = true; refresh(); }, 'pill');
       const listButton = button('List', () => { timeline = false; refresh(); }, 'pill');
@@ -446,8 +446,10 @@ export function createCalendarViews({ node, text, button, row, cluster, disclosu
           const details = disclosure(entry.title, researchEntry(entry));
           details.firstElementChild.append(node('small', [dateSummary(entry), sourceLens(entry)].join(' · ')));
           details.open = openEntries.has(entry.id);
+          if(details.open && frame.data.countDay===entry.id)requestAnimationFrame(()=>{if(details.isConnected)details.scrollIntoView({block:'center'});});
           details.addEventListener('toggle', () => {
-            if (details.open) openEntries.add(entry.id);
+            if (details.open) {openEntries.add(entry.id);frame.data.countDay=entry.id;}
+            else if(frame.data.countDay===entry.id){frame.data.countDay='';openEntries.delete(entry.id);}
             else openEntries.delete(entry.id);
           });
           return details;

@@ -9,7 +9,9 @@ position.section = 'changed';
 assert.equal(address.position.section,'introduction');
 assert.throws(() => corpusReference('../private'));
 await assert.rejects(resolveCorpusReference(address));
-await assert.rejects(resolveCorpusReference(corpusReference('ancient-library/didache',{chapter:2})));
+assert.equal((await resolveCorpusReference(corpusReference('ancient-library/didache',{chapter:2}))).reference,'Didache 2');
+assert.equal((await resolveCorpusReference(corpusReference('ancient-library/jubilees',{chapter:1,first:7}))).reference,'Jubilees 1:7');
+await assert.rejects(resolveCorpusReference(corpusReference('ancient-library/didache',{chapter:999})));
 await assert.rejects(passageReference('Acts 21–22'));
 await assert.rejects(passageReference('Acts 21; Numbers 6'));
 for (const [input, label] of [['Acts 21:23-21:26','Acts 21:23–26'],['Numbers 6:13-21','Numbers 6:13–21'],
