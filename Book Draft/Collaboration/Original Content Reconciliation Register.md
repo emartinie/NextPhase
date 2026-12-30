@@ -403,7 +403,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/Sustainable Living - Original Website Page.md`.
 - Destinations and review: Expanded Chapter Seven, What I Put on the Website, carries the original message, research context, scriptural reasoning, habits and family documents, downloads and resource categories, church and civic concerns, and the emphasis on fellowship. Historical statistics, promotional size claims and resource names remain in the unchanged website original for review.
 
-## Current checkpoint
+## Previous checkpoint
 
 The branch inventory at the start of this session contained 19 reconciled originals and 40 intake files. This session reconciled 36 more, including a title-only placeholder. GitHub shows all 36 moves with zero changes to the archived source files, for a total of 55 preserved originals. Four intake files remain. The twelve approved chapters were unchanged during this session. Earlier deferral entries capture the historical workflow and are superseded by later reconciled entries for the same source.
 
@@ -413,3 +413,31 @@ The branch inventory at the start of this session contained 19 reconciled origin
 | 38 — The Quiet Side of the Bed | The draft combines general reflection, specific scenes and a series of hypothetical dialogues. Identify the scenes that happened and the ones intended as illustrations before first-person memoir placement. |
 | 44 — Rewritten Narrative – The Original Vision of HomeGroups.org | The map and original HomeGroups vision, context for early Facebook activity, the Qmers and the prayer for wisdom partly overlap existing expanded material. The remaining direct quotations and posts, personal allegations, crash and separate traffic-stop accounts need provenance or author confirmation. In particular, confirm whether the tree crash is the January 2021 accident in source 22 and which details are independently documented or personally remembered. |
 | 54 — Making love | Confirm whether the detailed intimacy writing belongs in this autobiography or should be reserved in Next Book, and which level of detail fits the intended audience. |
+
+## 34 - Narcissistic abuse
+- Status: Reconciled; manuscript approval pending.
+- Original blob: b1cbff2281c48e571a3776f98a6e8dcb0e1876cb
+- Preserved source: `Book Draft/Reconciled Content/34 - Narcissistic abuse.md`.
+- Destinations and review: Working Chapter Thirteen, The Name Jason Gave Me. Eddie confirmed the marriage, divorce and recovery experiences are his. Jason introduced the concept. The section recounts Eddie's experience and interpretation in first person.
+
+## 38 - Chapter- The Quiet Side of the Bed
+- Status: Reconciled; manuscript approval pending.
+- Original blob: 5f2497b315f2655a699322892baa2c59964f1811
+- Preserved source: `Book Draft/Reconciled Content/38 - Chapter- The Quiet Side of the Bed.md`.
+- Destinations and review: The Quiet Side of the Bed, a working chapter in the autobiography. Eddie confirmed the underlying scenes happened. The draft retains the alternate conversation structures. Wording of dialogue is literary reconstruction pending line review.
+
+## 44 - Rewritten Narrative – The Original Vision of HomeGroups.org
+- Status: Reconciled; manuscript approval pending.
+- Original blob: 1a06c7b75c98ed7c729d579770f0224dfeb784dc
+- Preserved source: `Book Draft/Reconciled Content/44 - Rewritten Narrative – The Original Vision of HomeGroups.org.md`.
+- Destinations and review: Expanded Chapters Five and Six and Working Chapter Thirteen. Eddie confirmed that the tree crash and the January 2021 accident are one event. The draft distinguishes the reconstructed crash chronology from his recollection, keeps the stop with his son a separate event, and carries the cabin, leadership and intimacy themes in Chapter Thirteen. Historical posts, motives and exact quotations are preserved in the original for editorial review. Draft treatment paraphrases recollections and does not assert suspicions as established facts.
+
+## 54 - Making love
+- Status: Reconciled; manuscript approval pending.
+- Original blob: 15f05f3bec344ed1fd2a3d69b2db35b6b1aff871
+- Preserved source: `Book Draft/Reconciled Content/54 - Making love.md`.
+- Destinations and review: Learning Intimacy, a working chapter in this autobiography per Eddie's direction. Preserves the personal, scriptural and practical reflections on one flesh, sexual connection, holding, consent, presence and kissing. Recasts universal claims about bodily responses as personal observations and preserves the original wording unchanged in the archive.
+
+## Current checkpoint
+
+All 59 originals are reconciled. The four newly reconciled sources were verified byte for byte in Reconciled Content before removing their intake copies. The twelve approved drafts are unchanged. Original Content is empty after the final four removals. Reconciliation is complete and manuscript approval remains pending.
