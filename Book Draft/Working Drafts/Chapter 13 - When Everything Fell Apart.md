@@ -122,6 +122,18 @@ I had wanted to give my children a place from which to begin their own lives.
 
 And now I had to consider what I could still give them.
 
+## January 2021
+
+In January 2021, my life was permanently altered by a catastrophic automobile accident. The physical injuries alone were severe, but the accident exposed something even more significant: how quickly every assumption about life, health, work, and the future can disappear. The event left me with a concussion, substantial orthopedic injuries, and little personal memory of the hours immediately following the crash. Much of what occurred had to be reconstructed later through the observations of others, medical records, photographs, and official documentation.
+
+The experience fundamentally changed the way I think about truth and documentation. Memory is imperfect. Even sincere people remember traumatic events differently. Accurate history often requires gathering independent witnesses, comparing evidence, and allowing the facts to emerge from multiple perspectives rather than relying upon a single narrative. That lesson would later influence both my investigative writing and the design philosophy behind HomeGroups.
+
+The accident also reshaped my understanding of leadership. During recovery I experienced firsthand how dependent we become upon family, medical professionals, friends, and complete strangers during moments of crisis. Leadership is not merely directing others; it is creating systems, documentation, and tools that allow people to help one another effectively when life becomes difficult or unpredictable.
+
+Recovery required patience, humility, and a willingness to rebuild. Projects that once seemed urgent became secondary to healing, reflection, and reevaluating priorities. Many of the ideas that would later emerge in the HomeGroups project—including better documentation, repeatable systems, long-term knowledge preservation, simplified discipleship, and technology designed to empower rather than complicate—were strengthened by this season of recovery.
+
+Looking back, I no longer view the accident simply as a personal tragedy. It became one of several defining inflection points that redirected both my personal life and my life's work. Rather than ending a vision, it clarified it. The experience reinforced the conviction that our time is limited, that truth deserves careful investigation, that knowledge should be preserved for those who come after us, and that the most enduring work we leave behind is the work that equips others to continue long after we are gone.
+
 ## Rebuilding
 
 There is a difference between starting over and rebuilding.
