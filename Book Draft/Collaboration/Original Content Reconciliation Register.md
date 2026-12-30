@@ -192,3 +192,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/37 - How much I have always loved my firstborn daughter.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 03 - Everything Changed When I Became a Father.md`, To My Firstborn Daughter section.
 - Coverage and review: Preserves the direct-address poem and its memories, pride, grief, promise of availability, hopes for family and home, and love for both children. Corrected a spelling error and one garbled phrase. Review the prediction about the daughter’s future family.
+
+## Additional first-pass placement notes
+- 38–39 — Pair the marriage narrative and the divorce/covenant analogy with 29. Confirm relationship chronology and the author’s intended level of intimacy.
+- 40 — Compare the Kentucky move chronology with Chapter Thirteen. Preserve the app description and personal reaction to a reported therapist comment while reviewing what may be quoted.
+- 41 — Reconcile with 07, 15 and 20, including the real estate and TV pilot chronology, names, and costs.
+- 42 and 44 — Reconcile the app’s origin, launch platforms, shutdown and logo with the account in Chapter Five and source 22.
+- 43 — Keep textual transmission and the author’s theological conclusions distinguishable. Verify the scope of the Ein Gedi comparison, the historical claims about letter sequences, the Microsoft anecdote and the divine-name discussion before using them as factual support.
