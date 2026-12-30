@@ -294,3 +294,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 3c3cdebd35fbed5a64f499d59d2c0bdbd123d23d
 - Preserved source: `Book Draft/Reconciled Content/28 - Chapter- Keeping the App Alive.md`.
 - Destinations and review: Expanded Chapter Five carries the technical repair, computer constraints, timing and incremental return of features. Expanded Chapter Ten carries revival, Sabbath and feast gatherings, covenant and Revelation readings and historical Q-era reflections, presented as the author’s interpretation. Working Chapter Thirteen carries Big Whiskers, the brands, partnerships, the legal and travel context, and the redefinition of business and ministry. Chronology remains for author review.
+
+## 40 — Moving to KY to stay alive
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 77b34d91d479ec27dd3ae18f3b801c4b8b298cb5
+- Preserved source: `Book Draft/Reconciled Content/40 - Moving to KY to stay alive.md`.
+- Destinations and review: Expanded Chapter Five, Why I Kept Building, preserves how the reported remark felt, the app design and technical features, the work and resources involved, the Noah analogy and the sense of calling. Paraphrased the secondhand remark and expressed the app comparisons as firsthand design goals. The source title mentions the Kentucky move, but the source body gives no account of the move itself.
