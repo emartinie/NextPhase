@@ -13,7 +13,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-53 other intake files not yet processed in this pass. No manuscript approvals implied.
+52 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -49,3 +49,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/05 - Chapter 5 – Purpose and Calling.md`.
 - Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`, Purpose and Calling section before What Remains.
 - Complete source prose retained with heading adjustments. Placement connects career, loss, and enduring calling. No new factual claims.
+
+## 06 — Technology, Communication, and the Opportunity Before Us
+- Status: Reconciled; approval pending.
+- Original blob: 73ee66be76f5b9d1e73c97f945b72c25f8c9a835
+- Preserved source: `Book Draft/Reconciled Content/06 - Technology, Communication, and the Opportunity Before Us.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 05 - Home Groups.md`, before What Scripture Is About.
+- All original prose retained verbatim; heading level adjusted. Broad historical claims remain subject to author review and eventual fact-checking.
