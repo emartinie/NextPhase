@@ -113,3 +113,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/17 - Chapter 17 – The Blind Years.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 02 - Good Kid, Bad Things.md`, The Blind Years section before The Human Condition.
 - All prose retained verbatim; heading adjustments only.
+
+## 18 — When the World Became Loud
+- Status: Reconciled; approval pending.
+- Original blob: 8ee1254227ac909206af7fbbc0dbb16fe37d53d0
+- Preserved source: `Book Draft/Reconciled Content/18 - Chapter 18 – When the World Became Loud.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`, before Awakening.
+- All substantive prose retained; heading adjustments and neutral wording about marital strain, replacing the characterization of spouse's anger with its effect on the marriage. Author may restore specificity at review.
