@@ -206,3 +206,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/45 - Chapter- The Awakening Within the Awakening.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`.
 - Coverage and review: Introduces the Qmers, the fifty-day count and the author’s prayers for the Q team, patriots and leaders. Frames the prophetic connection as what the author believed at the time.
+
+## 46 — Building a Global Enterprise
+- Status: Reconciled; approval pending.
+- Original blob: 651605123bfc96cc19dc3bb8f8bdea6088f7e138
+- Preserved source: `Book Draft/Reconciled Content/46 - Chapter- Building a Global Enterprise.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 04 - The Reward of Coming Home.md`.
+- Coverage and review: Preserves the Gibson SAP rollout, regions, platform, integration counts, trust, conference questions, go-live and link to HomeGroups. Review the location and application counts and whether the quoted questions are verbatim.
