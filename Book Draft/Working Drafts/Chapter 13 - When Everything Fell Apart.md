@@ -362,6 +362,36 @@ Looking back, I no longer wish every hardship had been avoided.
 
 Many of them became the very tools God used to reshape my life.
 
+## Rebuilding the Work
+
+The same covenant truths that rebuilt my heart also rebuilt my work.
+
+When I had nothing left but vision, God reminded me: vision is enough to start over.
+
+I didn’t just rebuild businesses; I redefined what business meant to me.
+
+•	Big Whiskers had been about tournaments, catfish, and media deals before. Now it became about community, about people finding joy, healing, and connection through the simplest things—fishing, gathering, learning.
+
+•	HomeGroups stopped being just a website or an app. It became a blueprint for biblical fellowship, stripped of denominational walls.
+
+•	My network of brands—from Heritage Health to MyAquaFarm—shifted from scattered efforts to a unified purpose: serving, teaching, and equipping others for what’s coming.
+
+During this season, I also revisited the hard lessons of leadership:
+
+•	Delegation is essential, but it’s only safe when people share the vision.
+
+•	Partnership is a covenant too—and just like in marriage, the wrong partner can destroy everything.
+
+•	Obedience is success. When God says to walk, you walk—even if the road costs you everything.
+
+Every project, every brand, every late-night strategy session was filtered through the same question: “Does this honor the covenant? Does this move the Kingdom forward?”
+
+Even while traveling with Amy, planning lawsuits, or scraping to keep the farm alive, I kept planting seeds—spiritually and literally. I held onto the promises. I trusted the plan—not a political one, but God’s.
+
+Because rebuilding isn’t just about restoring what was lost.
+
+It’s about building what should have been there all along.
+
 ## Purpose and Calling
 
 For much of my life, I thought purpose was something you eventually discovered.
