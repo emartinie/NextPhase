@@ -425,3 +425,9 @@ I still consider myself a student.
 Not because I doubt that truth exists—
 
 but because I believe truth is worthy of a lifetime of pursuit.
+
+## The Awakening Within the Awakening
+
+While my personal life was coming apart, I was trying to understand what I was seeing in the wider world. At the time, I saw the Q posts through a biblical lens. When the posts quoted Scripture, I took it as confirmation of something I had believed for years about a spiritual awakening. The posts, the clues people called breadcrumbs, and the work of following those clues seemed to me to fit that picture.
+
+During the fifty days I counted toward Pentecost, I prayed for the people I understood to be behind Q, for those who called themselves patriots, and for elected leaders I believed were willing to stand against evil. I called those prayers my Qmers, a play on the biblical counting of the Omer. What I wanted to trust through all of it was God’s plan.
