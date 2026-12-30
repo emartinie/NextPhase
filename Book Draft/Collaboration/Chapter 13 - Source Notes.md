@@ -17,3 +17,13 @@ Working draft, December 30, 2026. The author has authorized editorial synthesis,
 - Approved chapters 4 and 12 provide narrative continuity. No approved chapter changed.
 
 Further source recovery remains outstanding, including the rest of the storytelling board, attachments and other boards. The present chapter is a first integration, not an exhaustive recovery.
+
+## The Work You Love — addition, December 30, 2026
+
+- Author's direct recollection today: attended a several-week class with his wife and acquaintance Michael DelGiorno; decided there to become CIO of Gibson Guitars.
+- [Trello career-development list card](https://trello.com/c/iLIBaEEj) — list title references 48 Days To The Work You Love; card last activity 2022-02-25. Not proof of attendance.
+- [Dan Miller's history of 48 Days](https://www.48days.com/the-48-days-story/) — confirms Nashville radio connection and career-development approach.
+- [2015 seminar description](https://www.48days.com/the-all-new-48-days-to-the-work-you-love-seminar/) — describes six-session revised program; not evidence of the exact format attended by Eddie.
+- [Earlier seminar interview](https://jmlalonde.com/leadership-insights-interview-with-dan-miller/) — describes an earlier twelve-session workshop.
+- [DelGiorno's Nashville career](https://barrettmedia.com/2023/03/28/michael-delgiorno-out-at-supertalk-99-7-wtn/) — joined WWTN in 2007, departed March 2023.
+- Exact class date, venue, instructor and attendance records not independently located. Program identification is probable, phrased as recollection. No claim that DelGiorno taught the class or that Miller personally led it. Reflective prose is editorial synthesis for author approval.
