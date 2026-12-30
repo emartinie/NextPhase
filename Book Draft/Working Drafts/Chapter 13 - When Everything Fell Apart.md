@@ -246,6 +246,22 @@ For a time, it felt like I was holding the farm together alone. Partners and fri
 
 Families began returning. Around the campfire, conversations about fishing gave way to questions about faith, purpose and the losses people had carried with them. I had learned how to build organizations in my corporate years. The farm taught me more about endurance and how to help people find hope when circumstances change. I came to measure what I had built by what people were still able to carry forward after the losses.
 
+## Responsibilities That Stayed
+
+As arrangements with the seller and a number of friends and potential partners fell apart, I found myself carrying more of the farm work. The breakdown of my marriage changed what I thought I could count on as well. I had to reckon with how much of the vision I could keep going and with who I was when the support I had expected was gone.
+
+Rebuilding didn’t start with hammers or blueprints—it started in my heart. After the farm was stripped bare and my possessions reduced to a storage unit’s worth of memories, it would have been easy to just walk away. My faith and Amy's companionship helped me look at what remained and believe I could begin again.
+
+Amy and I spent those months traveling, staying in Airbnbs, piecing together what was left of my life. We laughed, prayed, grew close and began to heal. Every trip back to the farm was a reminder that I hadn’t lost the vision; it was just waiting for a new foundation to be laid.
+
+When partnerships and friendships fell away, I had to learn who I was without them and what was still worth carrying forward. For me, the farm was more than land—it was a sanctuary, a place where people could gather, learn, and heal. It had been tarnished, but its purpose wasn’t gone.
+
+I started small—cleaning up what was left, hauling debris, putting order to chaos. Each task felt like a declaration: You can take my things, but you can’t take my calling. Slowly, plans took shape. Amy’s presence reminded me that rebuilding is not just about property; it’s about the people who believe in you when the world thinks you’re done.
+
+The fish came back. The garden started again. The grow rooms lit up like hope itself. Families began to fish at the ponds, laughter returned to the tournaments, and even with fewer hands to help, I felt stronger than ever because I wasn’t doing it for money—I was doing it for purpose.
+
+Rebuilding wasn’t instant, but it was relentless. It was covenant in action: faithfulness to a vision that refused to die.
+
 ## Rebuilding
 
 There is a difference between starting over and rebuilding.
