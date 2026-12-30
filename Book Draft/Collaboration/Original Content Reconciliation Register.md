@@ -168,3 +168,13 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/27 - Chapter-The Inheritance I Never Had.md`.
 - Destination: Expanded Chapter Twelve, What I Hoped to Hand Down and What I Could Still Give.
 - Coverage: no material or practical inheritance, Gibson career and household economics, hopes for both children and especially for his son, specific property and imagined handover, loss and prior homelessness, daily calls and visits, rebuilding, and character as inheritance. Corrected pronouns and framed family history as personal aspiration. Review daily call frequency and overlapping passages in the narrative pass.
+
+## Deferred for cross-source review
+- 28 — Keep the app repair account with the later HomeGroups chronology. Compare the embedded farm revival, covenant and leadership sections with sources 10, 13, 30 and 47 before moving the original.
+- 29 — Reconcile covenant and the marriage and later relationship reflections together with 39, 51 and 52. Review intimate and third-party details before reuse.
+- 30 — Verify the order of the farm cleanup, returning fish and tournaments, travel, and the later loss against the other farm accounts.
+- 31 — Separate the author’s reading of the cup from the historical claims about seder sequence and ancient wedding customs. The quotation labeled Luke 22:20 blends wording from different Gospel accounts.
+- 32 — Audit the long covenant interlude against Chapters One, Eight and Ten and source 31.
+- 33 — Preserve the personal history of online activity while checking the timeline and separating recollections from allegations about institutions or other people.
+- 34 — Preserve the conversation and how it affected the author. Review identifying details, reported speech and diagnostic language before manuscript inclusion.
+- 35 — Keep personal reflections on anger, fear, grief, dissatisfaction and coping. Rework third-party characterizations with the divorce material.
