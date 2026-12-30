@@ -134,6 +134,12 @@ Recovery required patience, humility, and a willingness to rebuild. Projects tha
 
 Looking back, I no longer view the accident simply as a personal tragedy. It became one of several defining inflection points that redirected both my personal life and my life's work. Rather than ending a vision, it clarified it. The experience reinforced the conviction that our time is limited, that truth deserves careful investigation, that knowledge should be preserved for those who come after us, and that the most enduring work we leave behind is the work that equips others to continue long after we are gone.
 
+## After the Setback
+
+For a time, it felt like I was holding the farm together alone. Partners and friends drifted away, my marriage was unraveling, and debts and liens I hadn't understood came into view. I cleaned up, repaired fences and restocked the ponds. I still believed in what we had tried to build there.
+
+Families began returning. Around the campfire, conversations about fishing gave way to questions about faith, purpose and the losses people had carried with them. I had learned how to build organizations in my corporate years. The farm taught me more about endurance and how to help people find hope when circumstances change. I came to measure what I had built by what people were still able to carry forward after the losses.
+
 ## Rebuilding
 
 There is a difference between starting over and rebuilding.
