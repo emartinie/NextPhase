@@ -153,3 +153,11 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/25 - Sustainable Living.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 07 - Sustainable Living.md`, Wisdom Over Fear before My Home and Your Home.
 - All substantive prose retained; duplicate title removed and two pronouns aligned with direct reader address. Scripture quotation versions and thematic repetition to review later. Approved chapter untouched.
+
+## 26 — Finding My People
+- Status: Reconciled; approval pending.
+- Original blob: 980baf256f56a1607970273a5ef9a184860d6003
+- Preserved source: `Book Draft/Reconciled Content/26 - Finding My People.md`.
+- Destinations: Expanded Chapter Eight, Finding My People, and existing Approved Chapter Nine, The Long Road to Big Whiskers, Melissa, and Seeking Confirmation.
+- Coverage: independent study and isolation, Travis and the equipment purchase, international fellowship, conferences, the Florida trip, the signed books, church app inquiries, Whole Bible Community, HomeGroups platform growth, the Facebook teaching community, the farm vision, three years of negotiations, prayer and proposal, and purchase funds. Existing Chapter Nine uses paraphrase for the source dialogue and describes the contribution without characterizing its terms.
+- Author review: confirm the timing of the separation and reunion relative to the Florida gathering, and the transition from the backyard homestead to looking for a farm. Chapter Eight retains the approved account of who first drew attention to purchasing a farm. The two author-supplied social URLs are retained in the archived source as reference links.
