@@ -413,3 +413,15 @@ We can begin in our own homes.
 But we don't have to end there.
 
 And we don't have to do it alone.
+
+## What I Put on the Website
+
+When I wrote an early Sustainable Living page, preparedness was showing up everywhere, from disaster warnings and political coverage to discussions in churches and online. I had spent years watching and collecting information and wanted to give it away. I wrote urgently in those days. I was concerned about the distance between what Christians professed and how we lived in our homes, how we shared resources, and how we helped our neighbors. I had been drawn into research about groups and events I thought were hidden from public view, and those conversations influenced how I wrote. The better question for me was what our Creator had already asked of us.
+
+I used Ephesians 5 to talk about waking up, the Emmaus story in Luke 24 to talk about hearts burning at the Scriptures, and Second Corinthians 3 to talk about the Spirit writing on people's hearts. Isaiah 61 put good news, healing and comfort for the bereaved at the center of what I wanted people to prepare for. In Nehemiah I saw people rebuilding something together. In Deuteronomy 22 I saw a person stop and help with a neighbor's fallen animal. I also thought about the contrast in Deuteronomy 32 between depending on God and depending on what we have made for ourselves. Proverbs points to ants gathering food in season, a household that saves provisions, and the prudent person who takes shelter when danger approaches. Hosea's warning about a lack of knowledge made me want to help people learn and teach others.
+
+The practical advice was to start where you are with what you have. Know where your household's valuable papers and useful supplies are. Give them a place you can reach easily. A bag can be more useful than a junk drawer when you need to leave in a hurry. Changing those habits is easier when people can learn together.
+
+I organized downloads on food and water, exercise, herbs, canning and storage, homesteading, disasters, off-grid living, family documents, shelters, and general preparedness. I linked to other resources, including public archives, health texts and solar cooking information. Some downloads were so large I suggested using the connection at a public library. Over and above those files, I wanted people to use the website and the app to study Scripture and then form groups that could put what they learned into practice.
+
+I wrote about religious participation and the condition of churches in America, and I contrasted those figures with reports about other religious communities. I also worried about constitutional freedoms and the ability of a household to grow its own food. My concern was that fear would lead people to think only about getting away or storing supplies. I wanted people to pray for redemption, help one another where they lived, and practice the kind of faith that could hold a household and a community together.
