@@ -86,7 +86,15 @@ Whether that chapter ultimately ended the way I once imagined is almost secondar
 
 Its greatest gift was reminding me that my story wasn't over.
 
-### Bashert and the Search for Our Counterpart
+### Covenant After Divorce
+
+Going through divorce changed the way I read the passages about covenant. My first wife had grown up going to church. I had spent years away from church before returning after prison. In our different backgrounds I saw a personal analogy for Judah and scattered Israel. I understood myself more as an Ephraimite, like the wild branch Paul describes being grafted in. When I thought I was learning what remarriage might mean through my later relationship, I thought about what it might feel like to be welcomed back into covenant through Yeshua. That was a comparison I made as I tried to understand my life and the Scripture together.
+
+I had written that covenant mattered in marriage, friendships and partnerships because it asked me to give of myself. The pain of a promise breaking had made that real to me. With Amy I experienced the grace of feeling understood, sharing prayer, meals, quiet mornings, laughter and tears, and finding closeness again. She joined me at a farm where the ponds and signs still stood but much of the activity had fallen quiet. Later, with lawsuits still unresolved, we traveled through the central and eastern United States and stayed in short-term rentals. The road was expensive. Family circumstances changed and our rhythm changed with them.
+
+Hosea's picture of God betrothing His people forever came to mean more to me in those years. I understood obedience as one way love expresses itself, and faithfulness as something I had to practice through loss. I had seen a relationship bring joy and healing even when its future turned out differently from what I had imagined. I could also see why I kept turning to the promises Scripture describes between the Creator and His people.
+
+## Bashert and the Search for Our Counterpart
 
 One of the most beautiful concepts I've encountered in Jewish tradition is the idea of bashert (sometimes discussed alongside zivug), the belief that every person has a divinely appointed counterpart.
 
