@@ -536,3 +536,11 @@ So I will begin this book where my search began: with questions, with Scripture,
 This book is about truth.
 
 It is also about what truth ought to do to the person who seeks it.
+
+## The Cup and the Wedding Feast
+
+I read the cup in Luke 22:20 in the light of the Passover story, where the Creator promises to redeem His people in Exodus 6:6–7. I associate that cup with what is called the Cup of Redemption in the seder. When Yeshua speaks of drinking the fruit of the vine again in the Father's Kingdom, I think of the cup of praise and the Wedding Supper of the Lamb in Revelation 19:6–9. For me the pattern runs through shared tables: Abraham feeding his visitors, Israel's elders eating in the presence of God at Sinai, and Yeshua sharing bread and wine with His disciples. The blood of the Passover lamb points me toward deliverance and the renewal of covenant.
+
+I've also encountered accounts of a cup of wine shared at betrothal. That image helps me think about Yeshua as Bridegroom, preparing a place and promising to return. I hear the meal as an invitation to the bride and understand His death as the price He paid. The image has meaning to me even as the history of particular customs and words deserves careful examination.
+
+When Yeshua says the Father is greater than He is in John 14:28, or that He came to do the will of the One who sent Him in John 6:38, I pay attention to the distinction. I see the Father directing the plan, the Son obeying and mediating the covenant, and the Spirit sealing the promise. I look forward to the shared table that Revelation describes as the fulfillment of that story.
