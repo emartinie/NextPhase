@@ -537,6 +537,16 @@ This book is about truth.
 
 It is also about what truth ought to do to the person who seeks it.
 
+## The Covenant Thread
+
+I understand the word testament in terms of covenant. Scripture tells of covenants involving Adam, Noah, Abraham, Moses and David, and I see them as part of the story that leads to the New Covenant. The writers we read in the New Testament already knew the Torah and the Prophets. I read John the Baptizer and Yeshua against that background, as voices in a long line calling people back to the faithfulness our Creator asks of us. The Hebrew name Yeshua brings salvation and the promises to Israel to mind for me. The history of how that name came into English is one of the reasons I pay attention to translation.
+
+I believe faith comes first. I see the Passover and the deliverance from Egypt before I see Israel receiving the sacrificial instructions in the wilderness. In my reading, the offerings belonged to a people already brought into relationship with God. I understand Yeshua as the Passover Lamb and His death as paying a penalty. The gift comes first. Obedience is one way I recognize what is happening in me afterward.
+
+I understand Sabbath as a sign of covenant, much like a ring can be a sign of marriage. Baptism and circumcision also make me think about how Scripture gives visible signs to relationships and promises. Yeshua said the Sabbath was made for humankind and called Himself Lord of it. I look back to the day set apart at creation, and I see no passage that moves the Sabbath to another day.
+
+Jeremiah's account distinguishes between Israel and Judah. Israel receives a certificate of divorce, and Judah's unfaithfulness is also addressed. The promise in Jeremiah 31 names both houses. I read Paul's grafting image in Romans 11 with that distinction in mind, and I read his words about partial blindness and the fullness of the nations as part of that same story. For me it helps explain how the nations enter the picture through Messiah as the scattered are restored. When Yeshua prays about the cup in Gethsemane, I also think about the cup in Numbers 5. I see a picture of Him bearing the judgment of the unfaithful bride so she can be restored.
+
 ## The Cup and the Wedding Feast
 
 I read the cup in Luke 22:20 in the light of the Passover story, where the Creator promises to redeem His people in Exodus 6:6–7. I associate that cup with what is called the Cup of Redemption in the seder. When Yeshua speaks of drinking the fruit of the vine again in the Father's Kingdom, I think of the cup of praise and the Wedding Supper of the Lamb in Revelation 19:6–9. For me the pattern runs through shared tables: Abraham feeding his visitors, Israel's elders eating in the presence of God at Sinai, and Yeshua sharing bread and wine with His disciples. The blood of the Passover lamb points me toward deliverance and the renewal of covenant.
