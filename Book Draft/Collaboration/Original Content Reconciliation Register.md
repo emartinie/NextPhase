@@ -185,3 +185,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/36 - Life after birth..md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 03 - Everything Changed When I Became a Father.md`, Life After Birth section.
 - Coverage and review: Preserves the father's constant love and the imagined twins talking before birth as a way to think about life after death. The closing questions develop the source’s unfinished analogy.
+
+## 37 — To My Firstborn Daughter
+- Status: Reconciled; approval pending.
+- Original blob: 6f1bc071a6472edf819c20cc9f1af514c3fedd67
+- Preserved source: `Book Draft/Reconciled Content/37 - How much I have always loved my firstborn daughter.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 03 - Everything Changed When I Became a Father.md`, To My Firstborn Daughter section.
+- Coverage and review: Preserves the direct-address poem and its memories, pride, grief, promise of availability, hopes for family and home, and love for both children. Corrected a spelling error and one garbled phrase. Review the prediction about the daughter’s future family.
