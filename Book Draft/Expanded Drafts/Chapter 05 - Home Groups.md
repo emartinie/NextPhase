@@ -855,3 +855,7 @@ Love one another.
 Help the next person follow Messiah a little more faithfully than they could yesterday.
 
 If HomeGroups accomplishes that—even for a small number of people—it will have fulfilled its purpose.
+
+## Why I Wanted Homes on the Map
+
+I used to lie awake thinking about people who had drifted away from church and people who still sat in a pew every week and felt alone. I kept coming back to Ezekiel's dry bones. I wanted tools that would help people find one another again. I drew up a map of home gatherings and imagined someone in a new town using it to find people to pray with. I wanted leaders to have help teaching and seekers to be able to ask difficult questions without having to join a party or agree to a denomination's position first. I prayed, made sketches and began building with what I had. In those years, the work and the online posting cost me time and money. I did it because I believed the church needed relationships sturdy enough to survive disagreements.
