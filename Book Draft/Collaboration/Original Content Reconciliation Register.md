@@ -276,3 +276,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: b604cd7cd1ac48f18777d77d2e0469aa057fca8b
 - Preserved source: `Book Draft/Reconciled Content/19 - Chapter 19 – Shadows and Signs.md`.
 - Destinations and review: Working Chapter Thirteen, A Mountain Cabin, preserves the reunion, conditions of the visit, quiet and questions, prayer and conscience, uncertainty and hope. Placed with the family memories. Source 49 has additional details requiring separate review.
+
+## 20 — The Cost of a Vision
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: e5ffced4b201543750b08a8bc7e422169a14b105
+- Preserved source: `Book Draft/Reconciled Content/20 - Chapter 20 – The Cost of a Vision.md`.
+- Destinations and review: Expanded Chapter Nine carries the negotiations, visits, reality television and five-check offer. Expanded Chapter Ten carries investment and maintenance, financial and emotional responsibility, volunteers and partners, delegation and reflection.
