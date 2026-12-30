@@ -13,7 +13,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-47 other intake files not yet processed in this pass. No manuscript approvals implied.
+46 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -95,3 +95,14 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/13 - Chapter 11 – Prophecy in Motion.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 10 - The Farm Becomes the Classroom.md`, Prophecy in Motion section following Returning to the Roots.
 - All prose retained verbatim; headings adjusted. Covenant and prophecy reflections overlap with Chapter One and preceding section; refine repetition and placement at review.
+
+## 14 — The Awakening Within
+- Status: Reconciled; approval pending.
+- Original blob: 017196ff39906c151e895114eb7db7238106cdd7
+- Preserved source: `Book Draft/Reconciled Content/14 - Chapter 12 – The Awakening Within.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`, following Awakening.
+- All prose retained verbatim; heading adjustments only.
+
+## Additional first-pass deferrals
+- 15 — The Long Road to Big Whiskers Farm: acquisition and later community development overlap source 07; reconcile together across Chapters Nine and Ten.
+- 16 — Leaving an Inheritance: combines inheritance with courtroom, prison and childhood prayers; split across appropriate chapters during second reconciliation pass.
