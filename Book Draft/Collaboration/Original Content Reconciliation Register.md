@@ -12,7 +12,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-54 other intake files not yet processed in this pass. No manuscript approvals implied.
+53 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -41,3 +41,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/04 - Chapter 4 – The Human Condition.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 02 - Good Kid, Bad Things.md`, The Human Condition section.
 - Complete source prose retained, with punctuation and heading adjustments and clarification of yetzer hara (evil inclination) and yetzer hatov (good inclination). Prison recollections remain author-sourced. No new events added.
+
+## 05 — Purpose and Calling
+- Status: Reconciled; approval pending.
+- Original blob: b54eec9b23154098615b1dd03a1ac603ab626099
+- Preserved source: `Book Draft/Reconciled Content/05 - Chapter 5 – Purpose and Calling.md`.
+- Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`, Purpose and Calling section before What Remains.
+- Complete source prose retained with heading adjustments. Placement connects career, loss, and enduring calling. No new factual claims.
