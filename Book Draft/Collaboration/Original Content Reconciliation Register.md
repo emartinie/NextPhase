@@ -12,10 +12,18 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-57 other intake files not yet processed in this pass. No manuscript approvals implied.
+56 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
 - Original blob: fc9f81224faee981753e9413f8f6fca0f06a5fe3
 - Preserved source: `Book Draft/Reconciled Content/Anyone-Can-Start-a-Bible-Study.md`.
 - Only heading hierarchy and opening date phrasing adjusted in the destination. No substantive omissions. Manuscript approval remains separate.
+
+## 02 — The Silence Years
+- Status: Reconciled; manuscript approval pending.
+- Original blob: 0ca62509e11f8770595c13d2a1f5dda0e2fe518a
+- Preserved source: `Book Draft/Reconciled Content/02 - Chapter 16 – The Silence Years.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 02 - Good Kid, Bad Things.md`, The Silence Years section.
+- Coverage: courtroom in 2000, explanations, regrets, hopes, division of life, search changing the author, truth as Someone to know, deepening ongoing search.
+- Editorial decision: place with the incarceration narrative in Chapter Two rather than original numbering. Reflective distinction between knowledge and relationship is proposed prose; no new events or dialogue added. Original approved chapter preserved; draft disclaimer omitted from expanded copy.
