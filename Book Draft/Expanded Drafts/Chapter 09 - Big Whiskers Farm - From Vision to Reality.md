@@ -122,6 +122,14 @@ And I will always be grateful to my wife for bringing the property to my attenti
 
 Both women belong in the story of how Big Whiskers came into my life.
 
+## The Conversation on the Porch
+
+When my offer was rejected, I drove to the farm anyway. On the porch, I heard that the producers were worried I would disrupt the filming schedule. I told them I was willing to protect whatever parts of the production needed protecting, and that I was serious about buying.
+
+On speakerphone I heard a claim that Gibson was involved in funding a stage. I was meeting with the CEO every week and told them I would have expected to hear about a deal that close to home. Around a week later, over lunch at Piccadilly, I heard about Gary's work as an Elvis performer and his connection with members of Elvis's band. Finding that overlap between the worlds I had been working in and the people at the farm felt providential to me.
+
+I remember sitting through a long meeting about invasive carp and hearing figures of fifty thousand dollars come up. Afterward I made the offer I had been working toward for three years.
+
 ## Five Checks
 
 Even with the financial opportunity before us, there was still the matter of actually acquiring the property.
