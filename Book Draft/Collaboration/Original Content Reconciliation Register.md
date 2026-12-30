@@ -252,3 +252,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: acc1ad518347a6689a3421afe98486c8e83e9f13
 - Preserved source: `Book Draft/Reconciled Content/22 - HomeGroups Vision 2026.md`.
 - Destinations and review: Expanded Chapter Five carries the complete Twenty Years Later account of mission, investigation, Scripture, technology, AI, discipleship, community, leadership and success. Working Chapter Thirteen carries the accident, recovery, memory and recordkeeping, and its effect on leadership and project design. Confirm placement relative to the other losses and recovery episodes.
+
+## 08 — Epilogue (Part I) — Looking Back
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: cac661aa217d36b1311c3522824ea44a064ffcb0
+- Preserved source: `Book Draft/Reconciled Content/08 - Epilogue (Part I) – Looking Back.md`.
+- Destinations and review: Working draft Epilogue — Looking Back carries the notebook, loss, humility, faith and truth reflections. Working draft History Rewritten carries the relationship, travel, farm memories, development of the novel, learning, and healing. Confirm the original wording about travel to the town in the lawyer’s office sentence. The draft retains the office recollection without asserting the travel sequence.
