@@ -35,7 +35,8 @@ const statusNames = { pending: 'Awaiting response', declined: 'Declined', playin
 export function createGameView({ node, text, button, cluster, row, disclosure, members, passage }) {
   const saved = readGames();
 
-  return function games(target, { data: { scope } }) {
+  return function games(target, { data }) {
+    const {scope}=data;
     const invites = saved[scope] ??= [];
     let selected = null;
     const top = node('p', 'Local demo · invitations and turns stay in this browser.', 'subtle');
@@ -60,6 +61,7 @@ export function createGameView({ node, text, button, cluster, row, disclosure, m
 
     function move(where, match = selected) {
       selected = match;
+      if(match?.type)data.game=match.type;
       where();
       const scroll = display.closest('.panel-body');
       if (scroll) scroll.scrollTop = 0;
@@ -81,8 +83,11 @@ export function createGameView({ node, text, button, cluster, row, disclosure, m
       const form = node('form');
       const recipient = options('Participant', members.map(({ id, name }) => [id, name]));
       const game = options('Game', Object.entries(GAMES).map(([id, { name }]) => [id, name]));
-      const names = text('');
+      if(data.game&&Object.hasOwn(GAMES,data.game))game.select.value=data.game;
+      data.game=game.select.value;
+      const names = text(GAMES[data.game]?.summary||'');
       game.select.addEventListener('change', () => {
+        data.game=game.select.value;
         names.textContent = GAMES[game.select.value]?.summary || '';
       });
       form.append(recipient.field, game.field, names, node('button', 'Send demo invitation', 'button primary'));

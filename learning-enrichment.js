@@ -23,6 +23,7 @@ export function createLearningEnrichment({ node, text, button, cluster, disclosu
       const alphabet = await getAlphabetLab();
       const position = { hebrew: 0, greek: 0 };
       let language = data.language === 'greek' ? 'greek' : 'hebrew';
+      if(alphabet[language][Number(data.letter)-1])position[language]=Number(data.letter)-1;
       let paleo = false;
       let stopPlayback;
       const title = node('h3');
@@ -45,6 +46,7 @@ export function createLearningEnrichment({ node, text, button, cluster, disclosu
         status.textContent = '';
         const letters = alphabet[language];
         const current = letters[position[language]];
+        data.language=language;data.letter=String(position[language]+1);
         glyph.textContent = language === 'hebrew' ? (paleo ? current.paleo : current.letter) : current.upper + ' ' + current.lower;
         glyph.lang = language === 'hebrew' ? (paleo ? 'phn' : 'he') : 'el';
         glyph.dir = language === 'hebrew' ? 'rtl' : 'ltr';
@@ -204,7 +206,7 @@ export function createLearningEnrichment({ node, text, button, cluster, disclosu
       renderLanguage();
     },
 
-    async visualTeachings(target) {
+    async visualTeachings(target,{data}) {
       const { presentations } = await getVisualTeachings();
       const categories = [...new Set(presentations.map(item => item.category))];
       if (!categories.length) {
@@ -257,6 +259,7 @@ export function createLearningEnrichment({ node, text, button, cluster, disclosu
         closePlayer?.();
         index = i;
         const item = matches[i];
+        data.presentation=item.title;
         title.textContent = item.title;
         position.textContent = (index + 1) + ' of ' + matches.length + ' · ' + item.category;
         previous.disabled = index === 0;
@@ -282,7 +285,10 @@ export function createLearningEnrichment({ node, text, button, cluster, disclosu
 
       picker.addEventListener('change', filter);
       target.append(field, current, actions, player, cluster(previous, next), browse);
+      const selected=presentations.find(item=>item.title===data.presentation);
+      if(selected)picker.value=selected.category;
       filter();
+      if(selected)select(matches.indexOf(selected));
     },
   };
 }

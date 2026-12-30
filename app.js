@@ -1,25 +1,26 @@
+import {supported, cardAddress, ancient} from './shared-locations.js';
 import {
   corpusReference, passageReference, currentWeek, schedules, getWeek, WEEK_COUNT, LANGUAGES, ORIENTATIONS, nameKey,
   getWeeklyText, getCommentary, readPassage, webUrl, passageUrl,
-} from './corpus.js?v=reader1';
+} from './corpus.js?v=whole1';
 import { fixture, members, loadLocal, saveLocal } from './fellowship.js';
 import { mountFellowshipHome } from './fellowship-home.js';
 import { createStudyTools } from './study-tools.js';
 import { createPeopleViews } from './people.js';
 import { initAppearance, bindThemeDiagnostic, createThemeView } from './theme-manager.js';
-import { createGameView } from './games.js';
+import { createGameView } from './games.js?v=whole1';
 import { createPreparednessViews } from './preparedness.js';
 import { createCommonGroundViews } from './common-ground.js';
-import { createLibraryViews } from './preparedness-library.js';
-import { createMapViews } from './preparedness-map.js';
+import { createLibraryViews } from './preparedness-library.js?v=whole1';
+import { createMapViews } from './preparedness-map.js?v=whole1';
 import { createRadioViews } from './preparedness-radio.js';
-import { articleLocation, articleUrl, createLearningViews } from './learning.js';
-import { createLearningEnrichment } from './learning-enrichment.js';
-import { createTopicalViews } from './learning-topical.js';
-import { createReferenceViews } from './learning-references.js';
+import { articleLocation, articleUrl, createLearningViews } from './learning.js?v=whole1';
+import { createLearningEnrichment } from './learning-enrichment.js?v=whole1';
+import { createTopicalViews } from './learning-topical.js?v=whole1';
+import { createReferenceViews } from './learning-references.js?v=whole1';
 import { createReferenceLibraryViews } from './reference-library.js';
-import { createAncientViews } from './ancient-library.js?v=reader1';
-import { calendarCards, calendarFields, calendarRoute, createCalendarViews } from './calendar.js';
+import { createAncientViews } from './ancient-library.js?v=whole1';
+import { calendarCards, calendarFields, calendarRoute, createCalendarViews } from './calendar.js?v=whole1';
 import { bindWorkspaceSwipe } from './workspace-swipe.js';
 import { createConversationWindow } from './conversation-window.js';
 import { audioSession } from './audio-session.js';
@@ -61,11 +62,11 @@ function togetherButton(prepare) {
 
 async function showTogether({ prepare } = {}) {
   try {
-    const { mountTogether } = await import('./together.js?v=reader1');
+    const { mountTogether } = await import('./together.js?v=whole1');
     togetherPanel ??= mountTogether({
       invitation: studyInvite, resume: resumeStudy,
       current: () => currentShareContext()?.ref,
-      read: passage, validate: readPassage
+      read: ref=>openSharedLocation({type:'reader',data:{ref}}), validate: readPassage, navigate: openSharedLocation, titles: panelNames
     });
     if (prepare) await togetherPanel.preview(prepare);
     else togetherPanel.open();
@@ -385,6 +386,10 @@ function renderStudy() {
     daily.append(button('Calendar', () => open('calendar'), 'quiet today-calendar'));
   }
   inner.append(daily);
+  const shareDay=togetherButton(async()=>({location:await cardAddress('days',{day:active.day},week)}));
+  shareDay.className='quiet bring-day';
+  shareDay.textContent='Bring day '+active.day+' schedule to Together';
+  daily.append(shareDay);
 
   const stack = node('div', '', 'stack');
   const referenceRows = [['Torah', data.torah_reading], ['Prophets / Writings', data.haftarah_prophets_writings], ['New Testament', data.new_testament]];
@@ -587,7 +592,24 @@ async function openLinkedStudyCard() {
   open(type, data);
 }
 
+let receiving=false;
+async function openSharedLocation({type,data}) {
+  const target={...data};
+  if(target.week && week!==target.week){
+    const url=new URL(location.href);
+    url.searchParams.set('week',target.week);
+    url.searchParams.delete('study');
+    history.replaceState(history.state,'',url);
+    await applyRoute();
+    if(!active?.content)throw Error('Weekly study unavailable.');
+  }
+  if(type==='days' && target.day) setDay(target.day);
+  if(type==='games')target.scope=threadKey();
+  receiving=true;
+  try { open(type,target); } finally { receiving=false; }
+}
 function open(type, data = {}, restoredFrame) {
+  if(!receiving && !restoredFrame)togetherPanel?.explore();
   if (!active?.content || pendingClose) return;
   if(firebaseCommunication&&type==='fellowshipInvitations'){
     const show=()=>{conversationActivity.showList();stopFellowshipPilot?.showGroupInvitations?.();};
@@ -770,6 +792,26 @@ function renderPanel(frame) {
         renderPanel(frame);
       }));
     });
+  }
+  if(supported.has(frame.type) || ['ancientRead'].includes(frame.type)){
+    const strip=cluster();
+    strip.classList.add('location-actions');
+    if(supported.has(frame.type))strip.append(togetherButton(async()=>{
+      let data=frame.type==='days'?{day:active.day}:frame.data;
+      if(['article','learningArticle'].includes(frame.type)){
+        const anchors=[...panel.querySelectorAll('[data-research-anchor],[data-article-anchor]')];
+        const top=panel.getBoundingClientRect().top;
+        const section=anchors.filter(e=>e.getBoundingClientRect().top<=top+80).at(-1);
+        if(section)data={...data,anchor:section.dataset.researchAnchor||section.dataset.articleAnchor};
+      }
+      return {location:await cardAddress(frame.type,data,week)};
+    }));
+    const resume=button('Together',()=>showTogether(),'quiet');
+    resume.classList.add('return-study');
+    resume.hidden=!togetherPanel?.active();
+    strip.append(resume);
+    panel.querySelector(':scope > .location-actions')?.remove();
+    panel.prepend(strip);
   }
   frame.refresh?.();
   if (frame.content) rememberLearning(frame);
@@ -1615,10 +1657,17 @@ const views = {
   async reader(target, { data }) {
     const { ref, source } = data;
     target.append(button('Together', showTogether, 'quiet together-reader'));
-    renderReferenceForm(target, ref, (value) => {
-      togetherPanel?.explore();
-      passage(value);
-    });
+    const lookup=renderReferenceForm(target, ref, async value => {
+      try {
+        const literary=await ancient(value);
+        if(!target.isConnected)return;
+        if(literary)open('ancientRead',literary.route.data);
+        else passage(value);
+      } catch(e){
+        lookup.setCustomValidity(e.message);lookup.reportValidity();
+      }
+    },'Bible or Ancient Library reference');
+    lookup.oninput=()=>lookup.setCustomValidity('');
     target.append(cluster(button('Use this week’s reading', () => passage(defaultRef(), dayRow()?.sefaria_bilingual_link), 'quiet'),
       link('KJV source ↗', passageUrl(ref)), ...(source ? [link('Scheduled bilingual source ↗', source)] : [])));
     const place = node('div', '', 'reader-list');

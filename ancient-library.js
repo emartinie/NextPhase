@@ -86,6 +86,10 @@ export function createAncientViews({ togetherButton, corpusReference, node, text
         chapter.divisionId === data.work && String(chapter.localChapter) === String(data.chapter));
       let index = requested >= 0 ? requested : chaptersByNumber.get(String(data.chapter)) ?? 0;
 
+      if(data.occurrence!==undefined){
+        const match=chapters.filter(c=>String(c.number)===String(data.chapter))[data.occurrence];
+        if(match)index=chapters.indexOf(match);
+      }
       const content = node('div', '', 'learning-article');
       const readHost = node('div', '', 'learning-stack');
       const verseList = node('article', '', 'ancient-verses');
@@ -124,7 +128,11 @@ export function createAncientViews({ togetherButton, corpusReference, node, text
       controls.append(chapterField);
       const previous = button('Previous chapter', () => visit(index - 1));
       const next = button('Next chapter', () => visit(index + 1));
-      const bring = togetherButton(() => corpusReference('ancient-library/' + item.id, {chapter: chapters[index].number}));
+      const bring = togetherButton(() => corpusReference('ancient-library/'+item.id,{
+        ...(work?{work:work.id}:{}),...(volume?{volume:volume.id}:{}),
+        chapter:chapters[index].number,...(data.verse?{first:Number(data.verse)}:{}),
+        part:chapters.slice(0,index+1).filter(c=>c.number===chapters[index].number).length
+      }));
       const linkText = node('input');
       linkText.type = 'url';
       linkText.readOnly = true;
@@ -165,7 +173,7 @@ export function createAncientViews({ togetherButton, corpusReference, node, text
         if (!chapters[position]) return;
         index = position;
         const chapter = chapters[index];
-        bring.hidden = item.id !== 'didache' || chapter.number !== 1;
+        bring.hidden = false;
         chapterPicker.value = String(chapter.number);
         header.textContent = (chapter.divisionTitle || volume?.title || work?.title || item.title) +
           ' · Chapter ' + (chapter.localChapter ?? chapter.sourceChapter ?? chapter.number);
@@ -188,7 +196,7 @@ export function createAncientViews({ togetherButton, corpusReference, node, text
             if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
             event.preventDefault();
             history.replaceState(history.state, '', address(line.number));
-            focusVerse(line.number);
+            data.verse=String(line.number); focusVerse(line.number);
           });
           paragraph.append(anchor, node('span', line.text));
           paragraph.dataset.verse = String(line.number);

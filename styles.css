@@ -479,3 +479,13 @@ dialog[data-workspace=true] .panel{height:100%;max-height:100%}
 #word-study summary{padding:11px 2px;cursor:pointer;border-top:1px solid #8293a744}
 #word-study small{display:block;margin-top:16px;font-size:14px}
 #word-study a{color:inherit;text-decoration:underline}
+
+/* Shared locations are opt-in. Keep local navigation and room controls distinct. */
+.location-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.location-actions:has(> [hidden]:only-child){display:none}
+.location-actions button,.today .bring-day,#room-verses button.quiet{white-space:normal;min-height:44px}
+#room-catalog{margin:12px 0;border-block:1px solid #8293a766;padding:10px 0}
+#room-catalog summary{cursor:pointer;font-weight:650;line-height:1.65}
+#room-catalog label{display:block;margin:12px 0}
+#room-catalog :is(input,select){display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;margin:5px 0;padding:10px;border-radius:10px}
+#room-share,#room-follow,#room-title{max-width:100%;overflow-wrap:anywhere}

@@ -206,7 +206,7 @@ export function createMapViews({ node, text, button, cluster, disclosure, link, 
     const [zoneField, zoneSelect] = optionFilter(radio ? 'Zone' : 'Area',
       { '': 'All areas', ...(radio ? zones : Object.fromEntries(Object.keys(places).map(key => [key, zones[key]]))) },
       filters.zone, zone => {
-        filters.zone = zone;
+        data.zone=filters.zone = zone;
         viewport = Object.hasOwn(places, zone) ? { center: places[zone], width: 250 } : overview;
         update();
       });
@@ -312,7 +312,7 @@ export function createMapViews({ node, text, button, cluster, disclosure, link, 
             notice.textContent = 'Your location is outside the three example areas. Choose one manually.';
             return;
           }
-          filters.zone = zoneSelect.value = area;
+          data.zone=filters.zone = zoneSelect.value = area;
           viewport = { center: places[area], width: 250 };
           notice.textContent = 'Showing the ' + zones[area] + ' area. Your coordinates were not saved.';
           update();
