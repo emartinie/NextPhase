@@ -264,3 +264,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 342771660308d5a15b35991d1d49c4e56dece88b
 - Preserved source: `Book Draft/Reconciled Content/07 - Chapter 6 – The Farm.md`.
 - Destinations and review: Expanded Chapter Nine carries acquisition and the farm as community, including the offer and signing in the approved foundation. Working Chapter Thirteen carries the loss of support, debts and liens as the author understood them, repairs and restocking, return of families, campfire conversations, and endurance. The debt account avoids claiming what other people intended.
+
+## 15 — The Long Road to Big Whiskers Farm
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 6634a10b645ba3e50e16f6f617033e1117409398
+- Preserved source: `Book Draft/Reconciled Content/15 - Chapter 13 – The Long Road to Big Whiskers Farm.md`.
+- Destinations and review: Expanded Chapter Nine carries the three years of delays, production interests, plain conversation, acquisition, the mix of agriculture, technology and training already in the approved foundation, the details of families around the ponds, and perseverance.
