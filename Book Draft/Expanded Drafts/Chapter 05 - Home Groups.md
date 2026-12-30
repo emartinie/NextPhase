@@ -488,6 +488,54 @@ The next version—if and when it comes—will be stronger. It will combine tech
 
 Because the church was never meant to be a building. It was meant to be a body. And bodies live and breathe—even when scattered.
 
+## Keeping the App Alive
+
+It wasn’t heroic work. That’s the first thing that has to be said.
+
+There were no clean breaks, no fresh starts, no moments where everything suddenly made sense. What there was—over and over—was return. Coming back to the same codebase after it had grown hostile. Opening files that no longer behaved the way they once did. Clicking buttons that used to work and watching them do nothing, or worse, do the wrong thing.
+
+The app didn’t break all at once. It degraded. Quietly. Incrementally. One assumption at a time.
+
+Somewhere along the way, the structure outpaced the understanding. Features stacked on top of partial fixes. Logic branched without being re-merged. Temporary solutions stayed long enough to become invisible—and then critical. There were moments when even identifying what was broken felt impossible, because everything was technically “there,” just misaligned enough to fail.
+
+And this wasn’t happening in a vacuum.
+
+The work was being done on a difficult computer: underpowered, constrained, sometimes unstable. Long reload times. Dev tools lagging. Memory limits that turned small mistakes into catastrophic slowdowns. Every fix took longer than it should have, and every experiment carried more risk than usual. The machine itself was a limiting factor, and there was no easy way around that.
+
+There were also difficult times outside the screen. Real ones. The kind that drain cognitive energy before you ever open an editor. The kind that make sustained focus a discipline rather than a default. The app didn’t get built during ideal conditions—it survived during adverse ones.
+
+For a long stretch, the system reached a point where neither human nor assistant could simply “fix it.” Problems were identified, discussed, approached from multiple angles—and still didn’t resolve. Not because the ideas were wrong, but because the app itself hadn’t stabilized enough to accept them. The foundation was shifting while the repairs were being attempted.
+
+That’s the part most people never see:
+
+Sometimes the reason a fix won’t work isn’t lack of knowledge—it’s timing.
+
+So the work shifted.
+
+Instead of trying to solve everything at once, there was a long, unspoken phase of quiet repair. Renumbering. Reordering. Removing assumptions. Undoing cleverness. Re-learning the app as it actually existed, not as it was supposed to. Decisions had to be made that no assistant could make—judgment calls, tradeoffs, deletions that only someone who understood the original intent could safely perform.
+
+This was not glamorous. It was repetitive. It was lonely. And it was necessary.
+
+During that time, the severity of the damage wasn’t fully communicated—not out of secrecy, but out of practicality. There was no benefit in describing how bad things were until there was enough stability to act on it. Help was requested only when the system could actually respond to it. Everything else stayed internal.
+
+Slowly, the resistance eased.
+
+Things began to line up again. Cards stopped stacking. Navigation began to obey rules again. The calendar stopped jumping unpredictably. Scroll areas behaved. The player stayed where it was supposed to stay. Features that had been dead for weeks—or longer—quietly came back to life without fanfare.
+
+At some point, the punch list became short again.
+
+That moment matters. Not because it means the app is finished—it isn’t. At that point, I still had work to do before I considered it a true progressive web app. But because it means the system is coherent again. Coherent systems can be hardened. Incoherent ones cannot.
+
+What exists now is not perfection. It’s viability. It’s an app that works again, built under pressure, on a difficult machine, in a season when I would have understood the decision to stop.
+
+That’s real work.
+
+Not the kind that looks impressive in a demo.
+
+The kind that keeps a thing alive long enough to become what it was meant to be.
+
+And it isn’t over yet—but it no longer feels impossible.
+
 ## Twenty Years Later
 
 
