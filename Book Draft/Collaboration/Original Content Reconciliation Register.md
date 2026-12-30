@@ -227,3 +227,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/53 - Chapter 14 – History Rewritten.md`.
 - Destination: `Book Draft/Working Drafts/History Rewritten.md`.
 - Coverage and review: Preserves the novel’s origin, memory-loss premise, themes and closing reflection. The chapter number is provisional pending placement with the epilogue.
+
+## 56 — Losing Little Things
+- Status: Reconciled; approval pending.
+- Original blob: 3e23e3bf11f0820c9e4bb15871a3b29469f8de37
+- Preserved source: `Book Draft/Reconciled Content/56 - Losing Little Things.md`.
+- Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`.
+- Coverage and review: Retains the everyday account of aging, including the glasses, knees, soup can, and the closing joke. Placed as a short breather before the chapter’s closing reflection.
