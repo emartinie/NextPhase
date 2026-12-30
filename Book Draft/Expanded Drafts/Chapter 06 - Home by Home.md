@@ -426,6 +426,16 @@ Not because I doubt that truth exists—
 
 but because I believe truth is worthy of a lifetime of pursuit.
 
+## The Years I Spent Posting
+
+Around 2008 I set up about fifty private Facebook groups. I had been reluctant to get on Facebook at all. Once I was there, I saw an opportunity to share documents and films and to discuss issues I felt were being ignored. I wrote about Agenda 21, the Federal Reserve, the possibility of a dollar collapse, and corruption in both parties. I circulated claims about the CIA, Al-Qaeda and the September 11 attacks. At the time I often felt sure that what I was seeing confirmed things I had already said. People close to me thought I had gone too far. I sometimes lost friends and sometimes heard from people who encouraged me to keep writing.
+
+In the Patriot Party conversations I argued about taxes, the Tea Party, the power of banks and lobbyists, and government involvement in choices about health, food, schooling and family life. I thought the way race and class were discussed in the media pulled people apart. I wanted nations to cooperate while retaining their sovereignty. I had worked across borders and could see the value of that cooperation even while I objected to centralized control. I was calling for the Federal Reserve to be ended, and some of what I wrote then was much more certain and severe than the questions that led me into those discussions.
+
+When the anonymous posts signed Q appeared in late 2017, I was skeptical at first. Over time I took their wording and timing as signs of a military intelligence effort and interpreted posts signed Q+ as coming from the president. That was what I believed I was seeing. The posts asked people to look for clues, read and talk to one another. The work some of us called being digital soldiers made me feel less alone. I connected the call for unity with what I had already been saying about HomeGroups and the church, and with Ezekiel's scattered bones coming together and Jeremiah's description of inherited lies. I wanted that work to mean standing for truth and loving people. My faith was in God through all of it.
+
+I had prayed for wisdom as a boy after hearing about Solomon in Awana. When I wrote about that prayer in my journals, I wondered how it had shaped the way I pursued these questions. My journals during the divorce also kept returning to how leadership asks for sacrifice, how intimacy asks for vulnerability, and how fighting for a marriage changes you even if it ends. I felt hurt when the things I wrote went unread. Writing helped me remember what I was learning, including the things I still had to sort out for myself.
+
 ## The Awakening Within the Awakening
 
 While my personal life was coming apart, I was trying to understand what I was seeing in the wider world. At the time, I saw the Q posts through a biblical lens. When the posts quoted Scripture, I took it as confirmation of something I had believed for years about a spiritual awakening. The posts, the clues people called breadcrumbs, and the work of following those clues seemed to me to fit that picture.
