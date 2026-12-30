@@ -213,3 +213,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/46 - Chapter- Building a Global Enterprise.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 04 - The Reward of Coming Home.md`.
 - Coverage and review: Preserves the Gibson SAP rollout, regions, platform, integration counts, trust, conference questions, go-live and link to HomeGroups. Review the location and application counts and whether the quoted questions are verbatim.
+
+## Additional first-pass placement notes, farm and personal material
+- 47 — Audit budgets and staffing notes against the farm investment accounts. Recast judgments about named relatives and coworkers as the author’s experience of the workload.
+- 48–50 — Compare the acquisition, facilities, rebuilding, cabin experience, and Ezekiel 37 reflection against 07, 15, 19, 20, 30 and 41. Distinguish events the author experienced from spiritual interpretation and third-party accounts.
+- 51–52 — Place the Jewish tradition of bashert and the relationship account with sources 29, 38 and 39. Review dialogue, chronology and intimate detail with the author.
+- 54 — Retain the private source pending a decision about the intended audience and which intimate reflections belong in the manuscript.
+- 55 — Financial chronology and identifiable family details need author review before repeating them in another public repository file.
