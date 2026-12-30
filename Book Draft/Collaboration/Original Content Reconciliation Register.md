@@ -246,3 +246,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 4eb568ffabc600323838e6ea935532e400434592
 - Preserved source: `Book Draft/Reconciled Content/16 - Chapter 15 – Leaving an Inheritance.md`.
 - Destinations and review: Expanded Chapters Two and Twelve. Chapter Two carries the courtroom prayer and sentencing, prison routines and questions, childhood note and prayer for wisdom, and the classroom of silence. Chapter Twelve carries work and survival, providing a material foundation, integrity, curiosity, faith, courage, truth and changing what the next generation inherits. The childhood note and the courtroom prayer remain as remembered in the source.
+
+## 22 — HomeGroups Vision 2026
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: acc1ad518347a6689a3421afe98486c8e83e9f13
+- Preserved source: `Book Draft/Reconciled Content/22 - HomeGroups Vision 2026.md`.
+- Destinations and review: Expanded Chapter Five carries the complete Twenty Years Later account of mission, investigation, Scripture, technology, AI, discipleship, community, leadership and success. Working Chapter Thirteen carries the accident, recovery, memory and recordkeeping, and its effect on leadership and project design. Confirm placement relative to the other losses and recovery episodes.
