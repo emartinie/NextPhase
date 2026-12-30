@@ -537,6 +537,14 @@ This book is about truth.
 
 It is also about what truth ought to do to the person who seeks it.
 
+## Why the Text Matters to Me
+
+I used to think about the lengths people went to just to compare copies of Scripture. Then I read about researchers using X-ray tomography to read a charred scroll from En Gedi without unrolling it. I was struck by reports that the surviving passage of Leviticus agreed with the traditional Hebrew text. I had also heard a story about Microsoft's difficulty rendering Biblical Hebrew with its marks and accents. It made me think about the difference between making the characters appear on screen and understanding what readers and copyists had preserved.
+
+I have spent time thinking about claims of patterns in the Hebrew letters themselves. One claim that caught my attention was that, at regular letter intervals, the outer books of the Torah point inward with the Hebrew word for instruction and the middle book contains a sequence spelling the Creator's name. I have also been struck by chiasms, recurring language, numbers, and connections across books written by different people in different centuries. Those patterns contributed to my conviction that Scripture comes from beyond the human circumstances in which it was written. I still want to examine what each example can actually establish.
+
+The question of the Creator's name belongs here for me too. Many translations print LORD or use a title where the Hebrew has the four letters YHVH. I have looked to the writings of rabbis and sages for clues about what was said aloud and why those sources are so rare. I respect the attention Jehovah's Witnesses give to the name and to studying Scripture. I remain unconvinced that Jehovah gives its original sound. This is one of the places where looking at a translation sends me back to questions the translation alone cannot settle.
+
 ## The Covenant Thread
 
 I understand the word testament in terms of covenant. Scripture tells of covenants involving Adam, Noah, Abraham, Moses and David, and I see them as part of the story that leads to the New Covenant. The writers we read in the New Testament already knew the Torah and the Prophets. I read John the Baptizer and Yeshua against that background, as voices in a long line calling people back to the faithfulness our Creator asks of us. The Hebrew name Yeshua brings salvation and the promises to Israel to mind for me. The history of how that name came into English is one of the reasons I pay attention to translation.
