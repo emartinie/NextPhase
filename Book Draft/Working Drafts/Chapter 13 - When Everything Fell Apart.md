@@ -192,6 +192,12 @@ Not because it solved every problem.
 
 Because it reminded me that even in seasons of uncertainty, God often meets us in the quiet places before He changes the visible ones.
 
+## What Was Under the Anger
+
+I used to think of anger as something I could see clearly in other people. The strain of my marriage and the work of recovering from it left me thinking more about my own reactions. I remembered long periods when I seldom felt angry, and other times when the resentment and frustration felt like I was looking at my life through glass. I had to ask how much of that feeling was grief over time I couldn't recover, the person I had once expected to become, or dreams I had put off out of fear.
+
+It is easy to blame a spouse or look for something that feels good immediately. I thought about the different judgments people make about reaching for social media, pornography, or attention outside a marriage, and about what those habits can help a person avoid facing. When I sat with my own frustration, I often found sadness underneath it. It mattered that I deal with the hurt before I took it out on people who had nothing to do with it. I still ask myself whether I'm angry, grieving, or confused about what I'm feeling. The answer changes what I do next.
+
 ## Remembering the Good
 
 There is something I want to preserve from my earlier writings about my marriage.
