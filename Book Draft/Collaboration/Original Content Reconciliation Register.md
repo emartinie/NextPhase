@@ -12,7 +12,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-55 other intake files not yet processed in this pass. No manuscript approvals implied.
+54 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -34,3 +34,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/03 - Chapter- Project Uplift – A Vision for Transformation.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 05 - Home Groups.md`, Project Uplift section.
 - Complete source prose retained with minor first-person transitions. No implementation or date asserted.
+
+## 04 — The Human Condition
+- Status: Reconciled; approval pending.
+- Original blob: 9edca6dbc6cefd186e604cf347a2066b8f774df2
+- Preserved source: `Book Draft/Reconciled Content/04 - Chapter 4 – The Human Condition.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 02 - Good Kid, Bad Things.md`, The Human Condition section.
+- Complete source prose retained, with punctuation and heading adjustments and clarification of yetzer hara (evil inclination) and yetzer hatov (good inclination). Prison recollections remain author-sourced. No new events added.
