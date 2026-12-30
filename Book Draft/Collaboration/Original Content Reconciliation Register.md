@@ -13,7 +13,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-52 other intake files not yet processed in this pass. No manuscript approvals implied.
+51 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -56,3 +56,14 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/06 - Technology, Communication, and the Opportunity Before Us.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 05 - Home Groups.md`, before What Scripture Is About.
 - All original prose retained verbatim; heading level adjusted. Broad historical claims remain subject to author review and eventual fact-checking.
+
+## Deferred sources — first pass
+- 07 — The Farm: multiple chronological stages, acquisition, community, loss and rebuilding; retain in Original Content for cross-chapter reconciliation.
+- 08 — Epilogue (Part I): combines concluding reflections with relationship history and History Rewritten; retain in Original Content for careful placement.
+
+## 09 — Rebuilding
+- Status: Reconciled; approval pending.
+- Original blob: 1e31077df66dcc589efd23ff1e71bebd5282f5d5
+- Preserved source: `Book Draft/Reconciled Content/09 - Chapter 17 – Rebuilding.md`.
+- Destination: `Book Draft/Working Drafts/Chapter 13 - When Everything Fell Apart.md`, Rebuilding section before Purpose and Calling.
+- All prose retained verbatim; heading adjustments only. Potential thematic repetition to be refined at chapter review.
