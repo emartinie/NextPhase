@@ -402,3 +402,14 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 1c02acd9a7814c16481ab14e030c2fd930d1ef10
 - Preserved source: `Book Draft/Reconciled Content/Sustainable Living - Original Website Page.md`.
 - Destinations and review: Expanded Chapter Seven, What I Put on the Website, carries the original message, research context, scriptural reasoning, habits and family documents, downloads and resource categories, church and civic concerns, and the emphasis on fellowship. Historical statistics, promotional size claims and resource names remain in the unchanged website original for review.
+
+## Current checkpoint
+
+The branch inventory at the start of this session contained 19 reconciled originals and 40 intake files. This session reconciled 36 more, including a title-only placeholder. GitHub shows all 36 moves with zero changes to the archived source files, for a total of 55 preserved originals. Four intake files remain. The twelve approved chapters were unchanged during this session. Earlier deferral entries capture the historical workflow and are superseded by later reconciled entries for the same source.
+
+| Source remaining in Original Content | Author decision or evidence needed |
+| --- | --- |
+| 34 — Narcissistic abuse | The narrator switches between Eddie and Jason, including in the conclusions about whose marriage and recovery are being described. Confirm who experienced each part. |
+| 38 — The Quiet Side of the Bed | The draft combines general reflection, specific scenes and a series of hypothetical dialogues. Identify the scenes that happened and the ones intended as illustrations before first-person memoir placement. |
+| 44 — Rewritten Narrative – The Original Vision of HomeGroups.org | The map and original HomeGroups vision, context for early Facebook activity, the Qmers and the prayer for wisdom partly overlap existing expanded material. The remaining direct quotations and posts, personal allegations, crash and separate traffic-stop accounts need provenance or author confirmation. In particular, confirm whether the tree crash is the January 2021 accident in source 22 and which details are independently documented or personally remembered. |
+| 54 — Making love | Confirm whether the detailed intimacy writing belongs in this autobiography or should be reserved in Next Book, and which level of detail fits the intended audience. |
