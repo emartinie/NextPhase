@@ -282,3 +282,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: e5ffced4b201543750b08a8bc7e422169a14b105
 - Preserved source: `Book Draft/Reconciled Content/20 - Chapter 20 – The Cost of a Vision.md`.
 - Destinations and review: Expanded Chapter Nine carries the negotiations, visits, reality television and five-check offer. Expanded Chapter Ten carries investment and maintenance, financial and emotional responsibility, volunteers and partners, delegation and reflection.
+
+## 50 — Prophetic Calling of the Farm
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: 66a9fed3ee2bbbf17ae0be2c6793578a7e610c31
+- Preserved source: `Book Draft/Reconciled Content/50 - Prophetic Calling of the Farm.md`.
+- Destinations and review: Expanded Chapter Ten, What I Inherited With the Farm, preserves Ezekiel 37, families and elders coming together, Saturday tournaments and the Sabbath, tension over catfish and pork, and gradual change through stewardship. Interpretive language remains in the author’s voice.
