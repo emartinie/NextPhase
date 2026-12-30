@@ -13,7 +13,7 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Existing approved chapter preserved. Its editorial appendix is excluded from the expanded manuscript; its original notes remain in the approved file.
 
 ## Remaining
-49 other intake files not yet processed in this pass. No manuscript approvals implied.
+48 other intake files not yet processed in this pass. No manuscript approvals implied.
 
 ## Working draft — Anyone Can Start a Bible Study
 - Status: Reconciled; complete prose integrated into Expanded Chapter One between Why I began building HomeGroups and The kind of invitation I want to make.
@@ -81,3 +81,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Preserved source: `Book Draft/Reconciled Content/11 - Chapter 9 – Returning to the Roots.md`.
 - Destination: `Book Draft/Expanded Drafts/Chapter 10 - The Farm Becomes the Classroom.md`, Returning to the Roots section.
 - All prose retained verbatim, headings adjusted. Chronology of renewed study and overlap with earlier theological material subject to chapter review.
+
+## 12 — Awakening
+- Status: Reconciled; approval pending.
+- Original blob: c52bca9216d4664e8e2e37767cdb69e4c90d1aac
+- Preserved source: `Book Draft/Reconciled Content/12 - Chapter 10 – Awakening.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`, Awakening section.
+- All prose retained verbatim; headings adjusted. Political/spiritual distinctions are author's reflections; no new factual assertions. Chronological transition subject to author review.
