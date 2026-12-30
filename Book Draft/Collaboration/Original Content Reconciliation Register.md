@@ -199,3 +199,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - 41 — Reconcile with 07, 15 and 20, including the real estate and TV pilot chronology, names, and costs.
 - 42 and 44 — Reconcile the app’s origin, launch platforms, shutdown and logo with the account in Chapter Five and source 22.
 - 43 — Keep textual transmission and the author’s theological conclusions distinguishable. Verify the scope of the Ein Gedi comparison, the historical claims about letter sequences, the Microsoft anecdote and the divine-name discussion before using them as factual support.
+
+## 45 — The Awakening Within the Awakening
+- Status: Reconciled; approval pending.
+- Original blob: 02045abf273264493384b6764d255a7d59c90ddb
+- Preserved source: `Book Draft/Reconciled Content/45 - Chapter- The Awakening Within the Awakening.md`.
+- Destination: `Book Draft/Expanded Drafts/Chapter 06 - Home by Home.md`.
+- Coverage and review: Introduces the Qmers, the fifty-day count and the author’s prayers for the Q team, patriots and leaders. Frames the prophetic connection as what the author believed at the time.
