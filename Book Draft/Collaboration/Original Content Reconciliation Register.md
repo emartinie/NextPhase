@@ -318,3 +318,9 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: bb4409102c27e938937bcb7ebd90e3bf36ad1441
 - Preserved source: `Book Draft/Reconciled Content/51 - Bashert, Soulmates, and the Search for Our Counterpart.md`.
 - Destinations and review: Working draft History Rewritten preserves the teachings the author encountered, their extension to friends and mentors, his speculative theory including the seven-facet example, his long search, and the later relationship. Jewish tradition and personal speculation are identified as such. Review details about the other person’s feelings and travel.
+
+## 55 — The Day My Bank Account Went Negative
+- Status: Reconciled; approval pending where prose was added.
+- Original blob: bef1a77def3d20776fdd8f06e772c921f43fc127
+- Preserved source: `Book Draft/Reconciled Content/55 - Chapter- July 20,2026- The Day My Bank Account Went to Negative Fifteen Thousand Dollars.md`.
+- Destinations and review: Working Chapter Thirteen preserves the date, approximate balance and inaccessible funds, payroll deductions and what the author recalls being told, mandatory unpaid time off, the truck and loan arrangement, and the perseverance reflection. The draft recounts that day as experienced. Confirm chronology and amounts at review.
