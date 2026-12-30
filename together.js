@@ -1,4 +1,6 @@
-import { getAncientText } from './corpus.js';
+import { corpusReference, resolveCorpusReference } from './corpus.js?v=reader1';
+import { normalizePassage as sharedReference } from './corpus-reference.js';
+export { sharedReference };
 const pilot = 'Didache 1';
 import { wordStudy } from './together-word-study.js?v=invite29';
 import { portions, transliterate } from './together-languages.js';
@@ -87,12 +89,6 @@ export function together(render,notify){
 
 
 // Weekly readings may repeat the chapter at the end of a same-chapter range.
-export function sharedReference(value) {
-  return value?.trim().replace(/\s+/g, ' ')
-    .replace(/ (\d+):(\d+)\s*[-–—]\s*(\d+):(\d+)$/, (all, start, verse, end, last) =>
-      start === end ? ' ' + start + ':' + verse + '–' + last : all);
-}
-
 export function mountTogether({invitation,resume,current,read,validate}) {
   const panel = document.createElement('dialog');
   panel.id = 'study-room';
@@ -169,13 +165,7 @@ export function mountTogether({invitation,resume,current,read,validate}) {
   };
   async function resource(ref) {
     if (ref !== pilot) return validate(ref);
-    const book = await getAncientText('didache');
-    const first = book.chapters.find(chapter => chapter.number === 1);
-    if (!first?.verses.length) throw Error('Didache 1 unavailable. Please retry.');
-    return [{
-      book: 'Didache', attribution: [book.author,book.originalPublication].join(', ') + '. ' + book.authorityNotice,
-      chapters: [{chapter:1, verses:first.verses.map(line=>({verse:line.number,text:line.text}))}]
-    }];
+    return (await resolveCorpusReference(corpusReference('ancient-library/didache', {chapter: 1}))).groups;
   }
   let hasOriginal = false;
   let pending = resume && invitation !== resume.room ? invitation : null;
@@ -253,7 +243,7 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     panel.scrollTop = 0;
     draw();
   }
-  const link = () => new URL('./',location.href).href + '?v=invite29#together=' + state.room;
+  const link = () => new URL('./',location.href).href + '?v=reader1#together=' + state.room;
   function draw() {
     const { room, latest, study } = state;
     // The host leads until the first share. After that, the latest sender leads.
@@ -379,7 +369,25 @@ export function mountTogether({invitation,resume,current,read,validate}) {
     draw();
     panel.scrollTop=0;
   }
-  return { explore, offer, open() {
+  async function preview(prepare) {
+    if (!panel.open) panel.showModal();
+    if (busy || pending) {
+      say('Finish the current action, then try again.');
+      return;
+    }
+    busy = true;
+    selected = null;
+    explore();
+    draw();
+    try {
+      const { reference } = await resolveCorpusReference(await prepare());
+      paused = !!state.latest?.reference && !state.latest.mine;
+      await session.read(reference);
+      say(state.room ? 'Reading privately. Choose Share when ready.' : 'Reading privately. Start or join a study to share.');
+    } catch (error) { say(error.message); }
+    finally { busy = false; draw(); }
+  }
+  return { explore, offer, preview, open() {
     const ref = sharedReference(current());
     if (!panel.open) panel.showModal();
     draw();
