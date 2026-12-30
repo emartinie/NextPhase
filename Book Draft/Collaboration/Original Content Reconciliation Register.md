@@ -220,3 +220,10 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - 51–52 — Place the Jewish tradition of bashert and the relationship account with sources 29, 38 and 39. Review dialogue, chronology and intimate detail with the author.
 - 54 — Retain the private source pending a decision about the intended audience and which intimate reflections belong in the manuscript.
 - 55 — Financial chronology and identifiable family details need author review before repeating them in another public repository file.
+
+## 53 — History Rewritten
+- Status: Reconciled; approval pending.
+- Original blob: 85cb6a724251e7b10081c54e1143b4cc779865d6
+- Preserved source: `Book Draft/Reconciled Content/53 - Chapter 14 – History Rewritten.md`.
+- Destination: `Book Draft/Working Drafts/History Rewritten.md`.
+- Coverage and review: Preserves the novel’s origin, memory-loss premise, themes and closing reflection. The chapter number is provisional pending placement with the epilogue.
