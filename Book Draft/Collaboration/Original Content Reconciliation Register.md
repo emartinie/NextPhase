@@ -372,3 +372,33 @@ Initial intake inventory: 58 files (00–56 plus Sustainable Living - Original W
 - Original blob: 439a21107e5accbc1857b0cf873cc198e0446204
 - Preserved source: `Book Draft/Reconciled Content/52 - Chapter- Love in the Ashes.md`.
 - Destinations and review: Working draft History Rewritten, Covenant After Divorce, carries farm decline, companionship, trust, healing and physical closeness, travel and short-term rentals during legal disputes, cost and family circumstances. Recast other people's feelings as the author’s experience and kept intimate wording at memoir level.
+
+## 32 — The Covenant Thread
+- Status: Reconciled; approval pending.
+- Original blob: e544340fbe2c0871af933e6a02c5e1a407d780c5
+- Preserved source: `Book Draft/Reconciled Content/32 - Interlude- The Covenant Thread.md`.
+- Destinations and review: Expanded Chapter One carries covenant succession, the prophets and John, Hebrew naming and translation, Passover and sacrifices, Sabbath and signs, grace and obedience, the two houses, grafting, and Numbers 5. Expanded Chapter Six carries Facebook, Q and Q+ as what the author believed at the time, Ezekiel, Jeremiah, watchman and unity. Exact prophet counts and the precise date claimed for an English sound remain in the original for checking.
+
+## 33 — Digital Soldier
+- Status: Reconciled; approval pending.
+- Original blob: e1664227da28cd9355a4a70849eb74910a8b0edc
+- Preserved source: `Book Draft/Reconciled Content/33 - Digital Soldier.md`.
+- Destinations and review: Expanded Chapters Five, Six and Thirteen carry the early private groups, Patriot Party positions, claims as things the author circulated at the time, encouragement and criticism, Ezekiel logo, cabin and spiritual interpretation, childhood prayer, and journals on leadership and intimacy. The original preserves journal and post formulations. Verify quotations against original posts if used verbatim.
+
+## 43 — The Accuracy of the Bible
+- Status: Reconciled; approval pending.
+- Original blob: c92663b46a7391ff745db849cfb56826ae011f3f
+- Preserved source: `Book Draft/Reconciled Content/43 - The accuracy of the Bible is mind blowing..md`.
+- Destinations and review: Expanded Chapter One, Why the Text Matters to Me, covers the move from manuscript comparison to tomography, En Gedi and Leviticus, Hebrew letter patterns, the font anecdote, chiasms and textual correspondences, the translation and pronunciation question, and respect and disagreement with Jehovah’s Witnesses. Numerical and technical claims remain in the original for verification; the draft recounts them as material the author encountered.
+
+## 49 — Spiritual Warfare on the Land
+- Status: Reconciled; approval pending.
+- Original blob: a38e73a10437fd0c7bd5cc5c65b80465174caf69
+- Preserved source: `Book Draft/Reconciled Content/49 - Spiritual Warfare on the Land.md`.
+- Destinations and review: Working Chapter Thirteen, The Voice at the Cabin, preserves the recalled voice and search, the author’s interpretation of oppression and release, and the farm as a place of safety and renewal. Treat what the other person reported as recollection and verify it at author review.
+
+## Sustainable — Sustainable Living — Original Website Page
+- Status: Reconciled; approval pending.
+- Original blob: 1c02acd9a7814c16481ab14e030c2fd930d1ef10
+- Preserved source: `Book Draft/Reconciled Content/Sustainable Living - Original Website Page.md`.
+- Destinations and review: Expanded Chapter Seven, What I Put on the Website, carries the original message, research context, scriptural reasoning, habits and family documents, downloads and resource categories, church and civic concerns, and the emphasis on fellowship. Historical statistics, promotional size claims and resource names remain in the unchanged website original for review.
