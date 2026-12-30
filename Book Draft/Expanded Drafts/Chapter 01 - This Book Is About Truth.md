@@ -23,21 +23,21 @@ I don't remember deciding to search for truth. I only remember realizing I could
 
 When I was seventeen, I began carrying a notebook wherever I went. It was not a collection of poetry or stories. It was a collection of questions. I wanted to understand God, life, and how the same world could be so beautiful and so broken.
 
-I thought there must be someone who had already figured it out. Perhaps there was a teacher I had not yet encountered, a book I had not yet read, or a church whose understanding would bring everything together. I did not yet appreciate how often the discovery of an answer would reveal questions I had never known enough to ask.
+I thought there must be someone who had already figured it out. Perhaps there was a teacher I had not yet encountered, a book I had not yet read, a church, or a philosophy whose understanding would bring everything together. Instead, every answer seemed to produce three more questions. Rather than discouraging me, it pulled me deeper.
 
-That was part of the education. I read Scripture, philosophy, and science. I listened. The more I learned, the more I recognized how much there was still to learn.
+That was part of the education. I read Scripture, philosophy, and science. I listened more than I spoke. The more I learned, the more I recognized how much there was still to learn.
 
 Sometimes my questions were mistaken for rebellion. But there is a difference between wanting to destroy something and wanting to understand what it is made of. If I asked why we believed something, it was not necessarily because I wanted to stop believing it. I wanted to know whether there was a reason to believe it beyond the fact that someone had told me to.
 
-I wanted a faith that could accommodate difficult questions, and I wanted knowledge that had a purpose. Neither seemed sufficient without the other. Knowledge could tell me a great deal about the world without telling me what I ought to do with my life. Faith, if I refused to examine what I believed, could become a way of avoiding the very questions I needed to ask.
+I wasn't interested in blind faith. I wanted a faith that welcomed difficult questions, a mind that wasn't afraid of mystery, and knowledge that had a purpose. Neither seemed sufficient without the other. Knowledge could tell me a great deal about the world without telling me what I ought to do with my life. Faith, if I refused to examine what I believed, could become a way of avoiding the very questions I needed to ask.
 
-One saying stayed with me over the years: “An educated man should know something about everything, and everything about something.” I cannot confidently attribute it, but its meaning became important to me. I wanted to develop a depth of understanding in particular areas without losing my curiosity about everything else.
+One saying stayed with me over the years: “An educated man should know something about everything, and everything about something.” I cannot confidently attribute it, but its meaning became important to me. It became a personal compass. I wanted to develop a depth of understanding in particular areas without losing my curiosity about everything else. Learning wasn't about collecting information. It was about becoming a more complete human being.
 
-That desire helps explain why the chapters of my life may appear so different from one another. A prison cell, a corporate boardroom, a farm, and a Bible study do not ordinarily appear to belong to the same educational program. Yet each became part of mine. There were things I learned through studying that I could not have learned through employment, and things I learned through responsibility for other people that no amount of reading could have taught me.
+That desire helps explain why the chapters of my life may appear so different from one another. A prison cell, churches, corporate boardrooms, a farm, and a Bible study do not ordinarily appear to belong to the same educational program. Yet each became part of mine. There were things I learned through studying that I could not have learned through employment, and things I learned through responsibility for other people that no amount of reading could have taught me.
 
 I would eventually spend much of my professional life helping people make information accessible and useful. I would also spend years trying to make Scripture accessible to people who wanted to study it. Those pursuits were not as unrelated as they might seem. In both cases, having information was only the beginning. What mattered was whether someone could find it, understand it, connect it to what they already knew, and do something meaningful with it.
 
-Looking back, I can see that my education was never confined to a particular institution or profession. It continued through friendships, business, failure, and success. Each season taught me something the previous one could not.
+Looking back, I can see that my education was never confined to a particular institution or profession. It continued through technology, friendships, business, failure, and success. Truth revealed itself in unexpected places. Each season taught me something the previous one could not.
 
 The notebook was a beginning, not a conclusion. And I am still asking questions.
 
