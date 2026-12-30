@@ -100,7 +100,7 @@ One of the most beautiful concepts I've encountered in Jewish tradition is the i
 
 In one version of the tradition I encountered, before a person is born, their soul is announced in heaven, and their future spouse—their bashert—is identified. The idea rests on the belief that every individual has a unique purpose and destiny, and that discovering one's counterpart is part of fulfilling that purpose.
 
-Another tradition pictures it this way: that when a soul is created, it is divided into two halves. Each half is sent into the world in a different body, and throughout life we search for the other half. Whether taken literally or symbolically, it is a profound picture of longing, purpose, and connection.
+Another tradition pictures a soul dividing into two halves when it is created. Each half is sent into the world in a different body, and throughout life we search for the other half. Whether taken literally or symbolically, it is a profound picture of longing, purpose, and connection.
 
 The concept extends beyond marriage. Many believe that bashert also applies to life's deepest friendships, partnerships, mentors, and companions. It reminds us that meaningful relationships may not be accidental but part of a much larger story unfolding over time.
 
