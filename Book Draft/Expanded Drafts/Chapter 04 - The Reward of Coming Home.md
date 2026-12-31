@@ -84,6 +84,34 @@ Looking back, the project taught me something far more important than SAP. Leade
 
 It shaped how I build businesses. It shaped how I approach leadership. And today, it shapes how I'm building HomeGroups.
 
+## The Promotion I Wasn't Ready For
+
+Long before I became Chief Information Officer, I was promoted to Global Director. I had ambitions, and I certainly wanted to advance professionally. But there was something unusual about that promotion. Nobody asked me whether I wanted it. I was told.
+
+The company had a need, and I was given the responsibility of fulfilling it. Professionally, it represented an extraordinary opportunity. Personally, I already understood what it was going to cost me. I wanted to become CIO, but that didn't mean I wanted the responsibility at that particular moment in my life. I was still raising my children.
+
+I absolutely loved Gibson Guitars. I don't want anyone reading this to misunderstand that. I loved the company, the work, the challenges, and the opportunities I had been given. But I loved my children more.
+
+What made the situation so difficult was that I also knew how desperately Gibson needed me. I don't say that because I believe I was indispensable. Would Gibson have survived without me? Of course it would have. But I firmly believe the company was better off because I was there. I think many of the people who worked alongside me would tell you the same thing.
+
+There is a tremendous satisfaction in knowing that your abilities are making a meaningful difference. But there is also a tremendous burden that comes with knowing how many people depend on you. The more capable I became of solving problems, the more problems became my responsibility.
+
+## The Weight of Global Responsibility
+
+My responsibilities didn't end with the successful implementation of a system. Every accomplishment became another ongoing responsibility. Building a global infrastructure was one thing. Maintaining it, protecting it, supporting it, and continually adapting it to the changing needs of an international corporation was another.
+
+Behind every system were people whose ability to perform their jobs depended upon it. Behind those people were manufacturing operations, financial obligations, business relationships, and commitments to customers. Technology was woven into virtually every aspect of the company's ability to conduct business.
+
+What made my responsibilities particularly demanding was the accumulation of them. The introduction of something new didn't necessarily eliminate my responsibility for what already existed. I was responsible for keeping the company operational in the present while simultaneously preparing it for the future.
+
+When your responsibilities become global, the concept of a workday begins to disappear. The end of the business day in Nashville doesn't mean the end of the business day elsewhere in the world. Somewhere, someone is just beginning their day. The workday never really ended. It simply moved around the world.
+
+I carried most of that burden internally. I made a conscious effort not to bring the emotional weight of my professional responsibilities into my home. My family didn't need to experience my frustrations simply because I had experienced them. I took considerable pride in my ability to maintain my patience, my temperament, and my composure regardless of what was happening professionally. I deliberately protected my family from that stress.
+
+But while I could control my temperament, I couldn't control when my phone rang or when another email arrived. I was working while driving home, and I continued working after I arrived. Coming through the front door no longer meant that my professional responsibilities were behind me. My phone was always ringing, and my email notifications were always sounding.
+
+My willingness to be available to my children never changed. Neither did my love for them or my patience with them. What diminished greatly was the quality of the time I could spend with them. I wanted to give Gibson the best of me, and I wanted to give my children the best of me. I was discovering how difficult it was to give both the uninterrupted attention they deserved.
+
 ## What I Was Working For
 
 I had known instability for much of my childhood. I knew what it was like to have your circumstances change without warning, to lose the place you called home, and to wonder what tomorrow might bring. I wanted something different for my children. I wanted them to have security. I wanted them to have opportunities. I wanted them to grow up with a freedom from worry that I hadn't always enjoyed myself.
