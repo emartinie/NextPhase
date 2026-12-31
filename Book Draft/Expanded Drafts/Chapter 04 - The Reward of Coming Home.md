@@ -10,6 +10,20 @@ But every advancement in my career also represented another opportunity to provi
 
 That was the balance I spent those years trying to maintain.
 
+## The Man I Was Trying to Be
+
+Before I describe the life I was building for my family, I think it is important to acknowledge something about myself. I was a good man striving to become a better man, but I was far from a perfect man.
+
+I took great pride in my honesty, effectiveness, accountability, responsibility, and transparency. These were qualities I valued not only in my professional life but also in my marriage and in my responsibilities as a father. I made a conscious effort to live according to those principles.
+
+But possessing those qualities did not mean I possessed all the wisdom necessary to manage every aspect of my life. Being responsible did not necessarily mean I understood every need. Being honest did not necessarily mean I understood every perspective. Being effective in my professional responsibilities did not necessarily mean I was equally effective in every aspect of my personal relationships.
+
+There were things I could have done better. There were things I wish I had understood sooner. And there were opportunities to demonstrate greater compassion and understanding that I failed to recognize.
+
+As I tell the story of my career, my marriage, and my experiences as a father, I don't want my accomplishments to obscure my shortcomings. Nor do I want my shortcomings to obscure the sincerity of my intentions.
+
+I am not writing this book to convince anyone that I was a perfect husband, a perfect father, or even a perfect leader. I am writing about the man I was, the man I wanted to become, and the things I learned along the way.
+
 ## The Opportunities of a Lifetime
 
 Working at Gibson was unlike working at most companies. Gibson wasn't simply a manufacturer. It was a name associated with some of the greatest musicians in history, a company whose instruments had helped shape the sound of generations. And being part of that world opened doors. I traveled internationally, including trips to China, Japan, and Amsterdam. I met some of the most famous people in the world. I had opportunities to attend concerts, parties, and events that many people would have considered once-in-a-lifetime experiences.
