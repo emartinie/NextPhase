@@ -158,6 +158,18 @@ Sometimes that meant declining invitations. Sometimes it meant getting on a plan
 
 Of all those choices, the last one was often the easiest.
 
+## What I Failed to See
+
+One of my greatest regrets from those years has little to do with my professional accomplishments. It has to do with what I failed to recognize within my own home.
+
+There were behaviors in my marriage that I found increasingly difficult to understand. I often saw anger, criticism, and hostility, and I responded internally to what I perceived. What I wish I had been better at recognizing was the hurting person behind those behaviors.
+
+I cannot count the number of times I have wished I could go back with the understanding I have today. Not to pretend that everything was acceptable, nor to rewrite the experiences of those years, but to approach those circumstances with greater understanding and compassion.
+
+I was professionally capable of looking beyond the symptoms of extraordinarily complicated problems to investigate their underlying causes. Yet within my own marriage, I sometimes struggled to look beyond the behavior that was directly in front of me.
+
+I cannot know whether a greater understanding on my part would have changed the outcome. But I wish I had been better at recognizing her pain and finding ways to help.
+
 ## The Life I Was Building
 
 Looking back at my years at Gibson, I can see how much of my life revolved around trying to honor two commitments. I wanted to be the best professional I could be. And I wanted to be the best daddy I could be. Those commitments sometimes competed for my time, but they weren't enemies. My work helped me provide for my family.
