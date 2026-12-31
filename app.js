@@ -1801,7 +1801,19 @@ const views = {
     if (!target.childElementCount) target.append(text('This week has no supplemental editorial content.'));
   },
   listen(target) {
-    const playlist = active.content.sections?.audio_playlist ?? active.content.audio_playlist ?? [];
+    const tracks = active.content.sections?.audio_playlist ?? active.content.audio_playlist ?? [];
+    // Keep the original passage IDs. Legacy ESV hosts no longer serve valid HTTPS.
+    const playlist = tracks.flatMap(track => {
+      const match = webUrl(track.src).match(/^https:\/\/audio\.esv(?:bible)?\.org\/hw\/(?:mq\/)?([\d,\.mp-]+)$/);
+      if (!match) return [track];
+      const parts = match[1].split(',').map(id => id.replace(/\.mp3?$/, ''));
+      if (!parts.every(id => /^\d{8}-\d{8}$/.test(id))) return [track];
+      return parts.map((id, i) => ({
+        ...(i === 0 ? track : {}),
+        label: parts.length === 1 ? track.label : (track.label || 'Reading') + ' · ' + (i + 1) + '/' + parts.length,
+        src: 'https://audio.esv.org/hw/mq/' + id + '.mp3',
+      }));
+    });
     const queue = playlist.map(track => {
       const sources = {};
       for (const [language, legacyField] of Object.entries({english:'src', hebrew:'heb', greek:'grk'})) {
